@@ -5,7 +5,7 @@ param(
   [string]$Priority = '0.8'
 )
 $ErrorActionPreference = 'Stop'
-if ($Url -notmatch '^https://thepatchgg\.github\.io/[^\s]+$') { throw 'Expected a Patch site URL.' }
+if ($Url -notmatch '^https://thepatchgg\.github\.io/[^\s]*$') { throw 'Expected a Patch site URL.' }
 $sitemapPath = Join-Path (Split-Path -Parent $PSScriptRoot) 'sitemap.xml'
 [xml]$sitemap = Get-Content -Raw -LiteralPath $sitemapPath
 $ns = 'http://www.sitemaps.org/schemas/sitemap/0.9'
