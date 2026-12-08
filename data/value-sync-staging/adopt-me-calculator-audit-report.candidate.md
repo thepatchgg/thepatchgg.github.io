@@ -1,10 +1,10 @@
 # Calculator Audit Report
 
-- Date: 2026-11-12
-- Tracker pet rows parsed: 806
-- Local calculator pets considered: 763
-- Non-benchmark local pets: 662
-- Non-benchmark pets matched to tracker feed: 653
+- Date: 2026-12-08
+- Tracker pet rows parsed: 813
+- Local calculator pets considered: 765
+- Non-benchmark local pets: 664
+- Non-benchmark pets matched to tracker feed: 655
 - Non-benchmark pets manually resolved: 9
 - Non-benchmark pets still unmatched: 0
 
@@ -12,31 +12,31 @@
 
 | Pet | Patch default | Tracker FR | Delta % | Patch no-pot | Tracker no-pot |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Velocirooster | 10 | 6 | 66.7% | 9 | 5.25 |
-| Orchid Butterfly | 59 | 119 | -50.4% | 57 | 117 |
-| Bush Elephant | 10.5 | 21 | -50% | 9.5 | 20 |
-| Alpaca | 12 | 24 | -50% | 11 | 23 |
-| Siamese Cat | 12.5 | 24.5 | -49% | 11.5 | 22.75 |
-| Monkey King | 21.5 | 39 | -44.9% | 21 | 67 |
-| Giant Panda | 114 | 200 | -43% | 112 | 199 |
-| Winged Tiger | 10.5 | 17 | -38.2% | 9.5 | 16 |
-| Hedgehog | 59 | 95 | -37.9% | 57.5 | 93.5 |
-| Black-Chested Pheasant | 8 | 12.5 | -36% | 7.25 | 11.5 |
+| Frostbite Bear | 34 | 13.5 | 151.9% | 32.5 | 12.5 |
+| Velocirooster | 10 | 4.5 | 122.2% | 9 | 3.75 |
+| Alpaca | 12 | 39.5 | -69.6% | 11 | 38.5 |
+| Siamese Cat | 12.5 | 26.5 | -52.8% | 11.5 | 24.5 |
+| Bush Elephant | 10.5 | 22 | -52.3% | 9.5 | 21 |
+| Orchid Butterfly | 59 | 110 | -46.4% | 57 | 108 |
+| Field Mouse | 8.25 | 5.75 | 43.5% | 7.5 | 5 |
+| Balloon Unicorn | 125 | 210 | -40.5% | 123 | 208 |
+| Hot Doggo | 27.5 | 45 | -38.9% | 26.5 | 44 |
+| Black-Chested Pheasant | 8 | 13 | -38.5% | 7.25 | 12 |
+| Chocolate Chip Bat Dragon | 66.5 | 48 | 38.5% | 64.5 | 46 |
+| Mini Pig | 31 | 50 | -38% | 29.5 | 48 |
+| African Wild Dog | 115 | 182 | -36.8% | 113 | 180 |
+| Vampire Dragon | 13 | 9.5 | 36.8% | 12 | 8.5 |
+| Monkey King | 21.5 | 33 | -34.8% | 21 | 65 |
+| Jellyfish | 8.25 | 12.5 | -34% | 7.5 | 11.5 |
+| Giant Panda | 114 | 172 | -33.7% | 112 | 171 |
+| Arctic Reindeer | 73.5 | 55 | 33.6% | 74 | 55.5 |
 | Pink Cat | 6.75 | 10 | -32.5% | 6 | 9 |
-| Hot Doggo | 27.5 | 40.5 | -32.1% | 26.5 | 39.5 |
-| Border Collie | 11 | 16 | -31.2% | 10 | 15 |
-| Mini Pig | 31 | 44.5 | -30.3% | 29.5 | 43 |
-| Owlbear | 7 | 5.4 | 29.6% | 6.25 | 4.65 |
-| African Wild Dog | 115 | 158 | -27.2% | 113 | 156 |
-| Candyfloss Chick | 16.25 | 22 | -26.1% | 15.25 | 21 |
-| Balloon Unicorn | 125 | 168 | -25.6% | 123 | 166 |
-| Queen Bee | 2.2 | 2.95 | -25.4% | 1.5 | 2.25 |
-| Jellyfish | 8.25 | 11 | -25% | 7.5 | 10 |
-| Diamond Butterfly | 51 | 67 | -23.9% | 50 | 67 |
-| Field Mouse | 8.25 | 6.75 | 22.2% | 7.5 | 6 |
-| Dragon | 1 | 0.84 | 19% | 0.3 | 0.14 |
-| Shrew | 6.5 | 8 | -18.8% | 5 | 6.5 |
-| Shark Puppy | 11 | 13.5 | -18.5% | 10 | 12.5 |
+| Hedgehog | 59 | 85.5 | -31% | 57.5 | 84 |
+| Candyfloss Chick | 16.25 | 23.5 | -30.9% | 15.25 | 22.5 |
+| Dragonfruit Fox | 3.2 | 2.45 | 30.6% | 2.5 | 1.75 |
+| Blazing Lion | 171 | 136 | 25.7% | 172 | 137 |
+| Dalmatian | 82 | 65.5 | 25.2% | 80.5 | 64 |
+| Silverback Gorilla | 10 | 8 | 25% | 9 | 7 |
 
 ## Manual Edge-Case Resolutions
 

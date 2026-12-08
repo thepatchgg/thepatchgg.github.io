@@ -1,3 +1,4 @@
+param([string[]]$OnlySlugs = @())
 $repoRoot = Split-Path -Parent $PSScriptRoot
 $valuesPath = Join-Path $repoRoot "data\adopt-me-values.json"
 $profilesPath = Join-Path $repoRoot "data\adopt-me-benchmark-profiles.json"
@@ -1131,7 +1132,7 @@ $($faqMarkup -join "`r`n")
 "@
 
   $pageWritePath = Join-Path $petsDir ("{0}.html" -f $pet.slug)
-  for ($writeAttempt = 0; $writeAttempt -lt 4; $writeAttempt++) {
+  for ($writeAttempt = 0; $writeAttempt -lt 4 -and ($OnlySlugs.Count -eq 0 -or $OnlySlugs -contains $pet.slug); $writeAttempt++) {
     try {
       Set-Content -LiteralPath $pageWritePath -Value $html -Encoding UTF8 -ErrorAction Stop
       break

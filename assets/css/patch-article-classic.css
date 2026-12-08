@@ -15,6 +15,7 @@
 .tag{background:rgba(39,40,49,.9);border:1px solid rgba(255,255,255,.08);padding:3px 9px;border-radius:999px;font-size:.7rem;color:#d7dbea}
 .hero-card{background:rgba(25,25,31,.84);border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:22px;margin-top:26px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;box-shadow:inset 0 1px 0 rgba(255,255,255,.03)}
 .pet-spotlight{background:linear-gradient(180deg,rgba(46,46,57,.98),rgba(34,34,43,.98));border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.pet-spotlight{min-width:0;overflow-wrap:anywhere}
 .pet-spotlight .pet-name{font-size:1.03rem;font-weight:850;color:#f7f8fd}
 .pet-spotlight .pet-rarity{font-size:.7rem;font-weight:800;padding:3px 9px;border-radius:6px;display:inline-block;width:fit-content}
 .leg{background:#ffb15f;color:#17120b}

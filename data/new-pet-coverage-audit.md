@@ -1,26 +1,38 @@
 # New Pet Coverage Audit
 
-- Date: 2026-09-20
-- Pets checked: Cattuccino, Catte, Matcha Cat, Pain au Chat
+- Date: 2026-12-08
+- Pets checked: Pupcicle, Tilcayo, Hooray, Strawberry Hatchlings, Clockwork Mouse, Teddy Bear Friend, Ezo Flying Squirrel
 
 | Pet | Article | Home | Hub | Catalog | Legacy Calc | Benchmark | Override | Pet Page Data | Pet Page | Image |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Cattuccino | Yes | Yes | Yes | Yes | No | No | No | Yes | Yes | Yes |
-| Catte | Yes | Yes | Yes | Yes | No | No | No | Yes | Yes | Yes |
-| Matcha Cat | Yes | Yes | Yes | Yes | No | No | No | Yes | Yes | Yes |
-| Pain au Chat | Yes | Yes | Yes | Yes | No | No | No | Yes | Yes | Yes |
+| Pupcicle | Yes | Yes | Yes | Yes | No | No | No | Yes | Yes | Yes |
+| Tilcayo | Yes | Yes | Yes | Yes | No | No | No | Yes | Yes | Yes |
+| Hooray | Yes | Yes | Yes | Yes | No | No | No | Yes | Yes | Yes |
+| Strawberry Hatchlings | Yes | Yes | Yes | Yes | No | No | No | Yes | Yes | Yes |
+| Clockwork Mouse | Yes | Yes | Yes | Yes | No | No | No | Yes | Yes | Yes |
+| Teddy Bear Friend | Yes | Yes | Yes | Yes | No | No | No | Yes | Yes | Yes |
+| Ezo Flying Squirrel | Yes | Yes | Yes | Yes | No | No | No | Yes | Yes | Yes |
 
 ## Notes
 
-- **Cattuccino**
-  - Article hits: adopt-me-cat-cafe-notes-guide.html
+- **Pupcicle**
+  - Article hits: adopt-me-slushie-party-guide.html
   - Missing: legacy calculator dataset, benchmark layer, override layer
-- **Catte**
-  - Article hits: adopt-me-cat-cafe-notes-guide.html
+- **Tilcayo**
+  - Article hits: adopt-me-gingerbread-mansion-guide.html
   - Missing: legacy calculator dataset, benchmark layer, override layer
-- **Matcha Cat**
-  - Article hits: adopt-me-cat-cafe-notes-guide.html
+- **Hooray**
+  - Article hits: adopt-me-gingerbread-mansion-guide.html
   - Missing: legacy calculator dataset, benchmark layer, override layer
-- **Pain au Chat**
-  - Article hits: adopt-me-cat-cafe-notes-guide.html
+- **Strawberry Hatchlings**
+  - Article hits: adopt-me-christmas-mistletoe-mimics-guide.html
+  - Missing: legacy calculator dataset, benchmark layer, override layer
+- **Clockwork Mouse**
+  - Article hits: adopt-me-christmas-mistletoe-mimics-guide.html
+  - Missing: legacy calculator dataset, benchmark layer, override layer
+- **Teddy Bear Friend**
+  - Article hits: adopt-me-christmas-mistletoe-mimics-guide.html
+  - Missing: legacy calculator dataset, benchmark layer, override layer
+- **Ezo Flying Squirrel**
+  - Article hits: adopt-me-christmas-mistletoe-mimics-guide.html
   - Missing: legacy calculator dataset, benchmark layer, override layer

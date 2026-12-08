@@ -10,12 +10,11 @@ Refresh the tracker-backed long-tail value layer on a fixed schedule, generate a
 
 ## Schedule
 
-Run this process `2x per week`.
+Run this process within the consolidated Friday afternoon publisher. See `WEEKLY_PUBLISH_WORKFLOW.md` for the December 8, 2026 owner authorization and release-time deferral rules.
 
 Recommended cadence:
 
-- Tuesday morning
-- Friday morning
+- Friday at 3 p.m. America/New_York; defer to one dated follow-up when the official release is later.
 
 ## Source Of Truth Split
 
@@ -50,7 +49,7 @@ The recurring process should be treated as `audit-only` by default.
 
 It should not automatically publish value changes.
 
-Only promote candidate files into production after a human review.
+The owner has authorized agent-reviewed, fresh-source long-tail promotions in the consolidated publisher. Preserve staging for unsupported changes and require two current independent sources for benchmark/spotlight changes.
 
 ## Safe Publishing Rule
 
@@ -118,7 +117,7 @@ If you are an AI agent:
 - use this file as the value-refresh playbook
 - do not invent values
 - do not auto-edit the benchmark layer without explicit confirmation
-- do not promote audit-only candidate files into production without explicit confirmation
+- follow the owner's December 8 authorization for reviewed fresh-source long-tail promotions; leave unsupported candidates pending
 - summarize:
   - whether fetch used fresh or cached source
   - tracker match counts

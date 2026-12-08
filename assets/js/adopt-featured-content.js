@@ -1,5 +1,8 @@
 (function () {
   const updates = [
+{"href":"/articles/adopt-me-christmas-mistletoe-mimics-guide.html","featured":true,"contexts":{"home":{"tag":"Christmas: Mistletoe Mimics","badgeLabel":"Latest","badgeTone":"new","title":"Christmas: Mistletoe Mimics guide","excerpt":"Winter pets, Gingerbread prices, and the Toy Store hide-and-seek minigame. Strawberry Hatchlings, Clockwork Mouse, Teddy Bear Friend, Ezo Flying Squirrel.","meta":["December 5, 2026","Update guide"]},"hub":{"tag":"Christmas: Mistletoe Mimics","badgeLabel":"Latest","badgeTone":"new","title":"Christmas: Mistletoe Mimics guide","excerpt":"Winter pets, Gingerbread prices, and the Toy Store hide-and-seek minigame. Strawberry Hatchlings, Clockwork Mouse, Teddy Bear Friend, Ezo Flying Squirrel.","meta":["December 5, 2026","Update guide"]}}},
+{"href":"/articles/adopt-me-gingerbread-mansion-guide.html","featured":true,"contexts":{"home":{"tag":"Gingerbread Mansion","badgeLabel":"Catch up","badgeTone":"new","title":"Gingerbread Mansion guide","excerpt":"The 10,000 Bucks house, Tilcayo, Hooray, and Advent Calendar rewards. Tilcayo, Hooray.","meta":["November 27, 2026","Update guide"]},"hub":{"tag":"Gingerbread Mansion","badgeLabel":"Catch up","badgeTone":"new","title":"Gingerbread Mansion guide","excerpt":"The 10,000 Bucks house, Tilcayo, Hooray, and Advent Calendar rewards. Tilcayo, Hooray.","meta":["November 27, 2026","Update guide"]}}},
+{"href":"/articles/adopt-me-slushie-party-guide.html","featured":true,"contexts":{"home":{"tag":"Slushie Party","badgeLabel":"Catch up","badgeTone":"new","title":"Slushie Party guide","excerpt":"Pupcicle, 15 Bucks cups, flavor effects, and the Slushie Journal. Pupcicle.","meta":["November 13, 2026","Update guide"]},"hub":{"tag":"Slushie Party","badgeLabel":"Catch up","badgeTone":"new","title":"Slushie Party guide","excerpt":"Pupcicle, 15 Bucks cups, flavor effects, and the Slushie Journal. Pupcicle.","meta":["November 13, 2026","Update guide"]}}},
     { href: "/articles/adopt-me-quality-of-life-improvements-guide.html", featured: true, contexts: { home: { tag: "Quality of Life", badgeLabel: "Latest", badgeTone: "new", title: "Quality of Life Improvements guide &mdash; Pet Paints, building tools, and Trading Hub changes", excerpt: "The November 20 update adds Pet Paints, building controls, profile tools, remote Trading Hub listings, and XP Potion names.", meta: ["November 20, 2026", "Live guide"] }, hub: { tag: "Weekly Update", badgeLabel: "Latest", badgeTone: "new", title: "Quality of Life Improvements Guide", excerpt: "Open the November 20 guide for Pet Paints, Natural Color, building controls, and Trading Hub changes.", meta: ["November 20", "Live guide"] } } },
 {
   "href": "/articles/adopt-me-lightning-dimension-guide.html",
@@ -599,11 +602,11 @@
   const heroCtas = {
     home: {
       href: updates[0].href,
-      labelHtml: "Read the Lightning Dimension guide &#8594;"
+      labelHtml: "Read the Mistletoe Mimics guide &#8594;"
     },
     hub: {
       href: updates[0].href,
-      labelHtml: "Open Lightning Dimension guide &#8594;"
+      labelHtml: "Open Mistletoe Mimics guide &#8594;"
     }
   };
 

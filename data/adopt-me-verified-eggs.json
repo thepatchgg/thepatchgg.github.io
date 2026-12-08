@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-08",
+  "updatedAt": "2026-12-08",
   "source": "Curated The Patch egg dataset focused on verified benchmark-relevant hatches and major egg metadata.",
   "notes": [
     "This file intentionally tracks verified benchmark-relevant hatches instead of claiming every hatchable pet in every historical egg.",
@@ -259,7 +259,7 @@
       "status": "available",
       "released": "Sep 2025",
       "img": "f/fa/Basic_Egg.png",
-      "notes": "Ticket-stall hatch pool snapshot reviewed April 10, 2026. Confirm the current in-game pool and odds before spending; November 2026 pet eligibility has not been independently verified.",
+      "notes": "Hooray (Ultra Rare) confirmed in the November 27, 2026 official notes. Individual odds were not published; older pool odds are a dated snapshot, not a current per-pet guarantee.",
       "benchmarkPets": []
     },
     {
@@ -269,7 +269,7 @@
       "status": "available",
       "released": "Sep 2025",
       "img": "6/6d/Crystal_Egg.png",
-      "notes": "Ticket-stall hatch pool snapshot reviewed April 10, 2026. Confirm the current in-game pool and odds before spending; November 2026 pet eligibility has not been independently verified.",
+      "notes": "Hooray (Ultra Rare) confirmed in the November 27, 2026 official notes. Individual odds were not published; older pool odds are a dated snapshot, not a current per-pet guarantee.",
       "benchmarkPets": []
     },
     {
@@ -459,7 +459,7 @@
       "status": "available",
       "released": "Sep 2026",
       "img": "/assets/eggs/gemstone.webp",
-      "notes": "Current Star Rewards egg released September 11, 2026. Adopt Me published the 0.05% Amethyst Penguin chance, but did not publish individual rates for the other ten pets.",
+      "notes": "Tilcayo (Legendary) added November 27, 2026. Combined Legendary tier is 9.95%; Tilcayo's individual odds are unpublished. Amethyst Penguin remains a separate 0.05% chase.",
       "benchmarkPets": []
     },
     {

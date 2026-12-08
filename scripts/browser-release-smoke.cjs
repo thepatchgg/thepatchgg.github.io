@@ -6,9 +6,12 @@ const { chromium } = require(process.env.PATCH_PLAYWRIGHT_MODULE || 'playwright'
 const root = path.resolve(__dirname, '..');
 const out = path.resolve(root, '_release-evidence');
 fs.mkdirSync(out, { recursive: true });
-const article = '/articles/adopt-me-lightning-dimension-guide.html';
+const article = '/articles/adopt-me-christmas-mistletoe-mimics-guide.html';
 const routes = ['/', '/adopt-me.html', article, '/pets/thunderfisher.html', '/pets/electric-hornet.html', '/pets/haetyphoon.html', '/pets/flash-weasel.html', '/articles/adopt-me-pet-encyclopedia.html', '/pet-value-calculator.html', '/neon-calculator.html', '/articles/adopt-me-egg-guide.html', '/egg-value-calculator.html', '/articles/adopt-me-pet-value-list-2026.html', '/market-movers.html', '/inventory-planner.html'];
 let server, testBrowser;
+routes.push('/articles/adopt-me-gingerbread-mansion-guide.html', '/articles/adopt-me-slushie-party-guide.html');
+const releasePets = ['Pupcicle','Tilcayo','Hooray','Strawberry Hatchlings','Clockwork Mouse','Teddy Bear Friend','Ezo Flying Squirrel'];
+for (const name of releasePets) routes.push('/pets/'+name.toLowerCase().replaceAll(' ','-')+'.html');
 async function main() {
   let base = process.argv[2];
   if (!base) {
@@ -38,13 +41,21 @@ async function main() {
     if(route==='/' || route==='/adopt-me.html') assert(await page.locator('a[href="'+article+'"]').count()>=2,'Hero and tile must route to Lightning: '+route);
     if(route.includes('encyclopedia')) {
       await page.locator('#catalog-grid a').first().waitFor();
-      for(const name of ['Thunderfisher','Electric Hornet','Haetyphoon','Flash Weasel']) {
+      for(const name of [...releasePets,'Thunderfisher','Electric Hornet','Haetyphoon','Flash Weasel']) {
         await page.locator('#search-input').fill(name);
         assert((await page.locator('#catalog-grid').innerText()).includes(name),name+' encyclopedia');
       }
     }
     if(route==='/pet-value-calculator.html') {
       await page.locator('#give-grid .slot').first().waitFor();
+      for(const name of releasePets) {
+        await page.locator('#give-grid .slot.empty').first().click();
+        await page.locator('#picker-search').fill(name);
+        assert((await page.locator('#picker-grid').innerText()).includes(name),name+' calculator search');
+        await page.locator('#picker-grid .pet-tile').first().click();
+        assert((await page.locator('#v-label').innerText()).includes('PENDING'),name+' must remain unpriced');
+        await page.locator('#clear-btn').click();
+      }
       for(const name of ['Thunderfisher','Electric Hornet','Haetyphoon','Flash Weasel']) {
         await page.locator('#give-grid .slot.empty').first().click();
         await page.locator('#picker-search').fill(name);
@@ -94,6 +105,7 @@ async function main() {
   for(const route of ['/',article,'/pet-value-calculator.html','/articles/adopt-me-egg-guide.html']) {
     await page.goto(base+route,{waitUntil:'networkidle'});
     const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1);
+    if(overflow) console.log(await page.evaluate(()=>Array.from(document.querySelectorAll('body *')).filter(e=>e.getBoundingClientRect().right>innerWidth+1).map(e=>({tag:e.tagName,cls:e.className,width:e.getBoundingClientRect().width,right:e.getBoundingClientRect().right}))));
     assert(!overflow,'Mobile horizontal overflow: '+route);
     await page.screenshot({path:path.join(out,(route==='/'?'home':path.basename(route,'.html'))+'-mobile.png')});
   }

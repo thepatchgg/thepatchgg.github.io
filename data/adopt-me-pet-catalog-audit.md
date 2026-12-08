@@ -2,8 +2,8 @@
 
 - Date: 2026-11-12
 - Tracker pet rows parsed: 806
-- Catalog entries: 773
-- Entries with verified rarity: 773
+- Catalog entries: 780
+- Entries with verified rarity: 780
 - Entries still marked for review: 0
 
 ## Notes
@@ -16,3 +16,8 @@
 ## Remaining Review Entries
 
 All catalog entries matched either the cached tracker dataset or the benchmark fallback.
+
+## December 8 official coverage
+
+Seven pets added with official rarity, local art and unpriced discovery pages. Market values remain pending.
+

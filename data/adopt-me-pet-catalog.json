@@ -1,8 +1,69 @@
 {
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-08",
   "entries": [
-    {"slug":"blue-cat","name":"Blue Cat","rarity":"u","image":"/assets/pets/blue-cat.webp","benchmark":false},
-    {"slug":"pink-dog","name":"Pink Dog","rarity":"u","image":"/assets/pets/pink-dog.webp","benchmark":false},
+    {
+      "slug": "pupcicle",
+      "name": "Pupcicle",
+      "rarity": "ur",
+      "image": "/assets/pets/pupcicle.png",
+      "benchmark": false
+    },
+    {
+      "slug": "tilcayo",
+      "name": "Tilcayo",
+      "rarity": "l",
+      "image": "/assets/pets/tilcayo.png",
+      "benchmark": false
+    },
+    {
+      "slug": "hooray",
+      "name": "Hooray",
+      "rarity": "ur",
+      "image": "/assets/pets/hooray.png",
+      "benchmark": false
+    },
+    {
+      "slug": "strawberry-hatchlings",
+      "name": "Strawberry Hatchlings",
+      "rarity": "l",
+      "image": "/assets/pets/strawberry-hatchlings.png",
+      "benchmark": false
+    },
+    {
+      "slug": "clockwork-mouse",
+      "name": "Clockwork Mouse",
+      "rarity": "c",
+      "image": "/assets/pets/clockwork-mouse.png",
+      "benchmark": false
+    },
+    {
+      "slug": "teddy-bear-friend",
+      "name": "Teddy Bear Friend",
+      "rarity": "u",
+      "image": "/assets/pets/teddy-bear-friend.png",
+      "benchmark": false
+    },
+    {
+      "slug": "ezo-flying-squirrel",
+      "name": "Ezo Flying Squirrel",
+      "rarity": "ur",
+      "image": "/assets/pets/ezo-flying-squirrel.png",
+      "benchmark": false
+    },
+    {
+      "slug": "blue-cat",
+      "name": "Blue Cat",
+      "rarity": "u",
+      "image": "/assets/pets/blue-cat.webp",
+      "benchmark": false
+    },
+    {
+      "slug": "pink-dog",
+      "name": "Pink Dog",
+      "rarity": "u",
+      "image": "/assets/pets/pink-dog.webp",
+      "benchmark": false
+    },
     {
       "slug": "2021-uplift-butterfly",
       "name": "2021 Uplift Butterfly",
@@ -5402,8 +5463,8 @@
     }
   ],
   "counts": {
-    "total": 773,
-    "verifiedRarity": 773,
+    "total": 780,
+    "verifiedRarity": 780,
     "review": 0,
     "benchmark": 18
   }

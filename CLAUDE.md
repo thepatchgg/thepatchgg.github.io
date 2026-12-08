@@ -45,7 +45,7 @@ The site is already in a strong state. Protect the existing quality. Do not "mod
     Tracker-backed overrides for the large calculator catalog.
   - `data/adopt-me-calculator-manual-mappings.json`
     Edge-case manual mappings.
-- The recurring value sync is audit-only by default. Candidate outputs belong in `data/value-sync-staging` until a human approves promotion.
+- The recurring value sync starts in audit-only mode. The owner authorized reviewed fresh-source long-tail promotions on December 8, 2026; follow `WEEKLY_PUBLISH_WORKFLOW.md`. Unsupported changes stay in staging.
 - Do not casually overwrite the benchmark layer with a single public tracker's opinions. High-tier benchmark pets are editorial anchors and may intentionally differ slightly from public tools.
 - Before changing any benchmark or spotlight pet, confirm it against at least two public market references. Do not rely on a single source when the sources disagree.
 - If updating benchmark pets, be especially careful with:
