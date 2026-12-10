@@ -8,12 +8,34 @@ const out = path.resolve(root, '_release-evidence');
 fs.mkdirSync(out, { recursive: true });
 const article = '/articles/adopt-me-christmas-mistletoe-mimics-guide.html';
 const routes = ['/', '/adopt-me.html', article, '/pets/thunderfisher.html', '/pets/electric-hornet.html', '/pets/haetyphoon.html', '/pets/flash-weasel.html', '/articles/adopt-me-pet-encyclopedia.html', '/pet-value-calculator.html', '/neon-calculator.html', '/articles/adopt-me-egg-guide.html', '/egg-value-calculator.html', '/articles/adopt-me-pet-value-list-2026.html', '/market-movers.html', '/inventory-planner.html'];
+const eggGuide = '/articles/adopt-me-egg-guide.html';
+const landingPools = {
+  '/articles/adopt-me-basic-egg-guide.html': 'basic',
+  '/articles/adopt-me-crystal-egg-guide.html': 'crystal'
+};
+routes.push(...Object.keys(landingPools));
+const hatchPools = {
+  basic: { count: 56, examples: [['Hooray', 'Ultra-Rare', 'Not published']] },
+  crystal: { count: 42, examples: [['Hooray', 'Ultra-Rare', 'Not published']] },
+  gemstone: { count: 12, examples: [['Tilcayo', 'Legendary', 'Not published'], ['Amethyst Penguin', 'Legendary', '0.05%']] }
+};
+async function checkHatchPool(pool, id) {
+  const { count, examples } = hatchPools[id];
+  const cards = pool.locator('.egg-pet-card');
+  assert.equal(await cards.count(), count, id + ' full hatch pool');
+  for (const [name, rarity, chance] of examples) {
+    const card = cards.filter({ has: pool.page().getByText(name, { exact: true }) });
+    assert.equal(await card.count(), 1, id + ': ' + name + ' appears once');
+    assert.deepEqual(await card.locator('.egg-pet-meta span').allTextContents(),
+      [rarity, chance + ' pull rate'], id + ': ' + name + ' rarity and individual odds');
+  }
+}
 let server, testBrowser;
 routes.push('/articles/adopt-me-gingerbread-mansion-guide.html', '/articles/adopt-me-slushie-party-guide.html');
 const releasePets = ['Pupcicle','Tilcayo','Hooray','Strawberry Hatchlings','Clockwork Mouse','Teddy Bear Friend','Ezo Flying Squirrel'];
 for (const name of releasePets) routes.push('/pets/'+name.toLowerCase().replaceAll(' ','-')+'.html');
 async function main() {
-  let base = process.argv[2];
+  let base = process.argv.slice(2).find(arg => !arg.startsWith('--'));
   if (!base) {
     server = http.createServer((req, res) => {
       let relative = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
@@ -27,14 +49,14 @@ async function main() {
     await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
     base = 'http://127.0.0.1:' + server.address().port;
   }
-  const browser = testBrowser = await chromium.launch({ executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', headless:true });
+  const browser = testBrowser = await chromium.launch({ executablePath:process.env.PATCH_CHROMIUM_EXECUTABLE || 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', headless:true });
   const context = await browser.newContext({viewport:{width:1440,height:1000}});
   await context.route(/googletagmanager|google-analytics|doubleclick|googlesyndication/, route => route.abort());
   const page = await context.newPage();
   const failures = [], checks = [];
   page.on('pageerror', err => failures.push('JS: ' + err.message));
   page.on('response', r => {if(r.url().startsWith(base) && r.status() >= 400) failures.push(r.status()+' '+r.url());});
-  for (const route of routes) {
+  for (const route of process.argv.includes('--egg-pools') ? [eggGuide, ...Object.keys(landingPools)] : routes) {
     const response = await page.goto(base + route, {waitUntil:'networkidle'});
     assert.equal(response.status(),200,route);
     await page.locator('h1').first().waitFor();
@@ -86,9 +108,20 @@ async function main() {
         assert.deepEqual(await page.locator('#selected-egg-card img').evaluateAll(nodes=>nodes.filter(i=>!i.naturalWidth).map(i=>i.src)),[],id+' hatch pool art');
       }
     }
-    if(route.includes('adopt-me-egg-guide')) {
+    if(route===eggGuide) {
       await page.locator('#egg-royal-fairytale').waitFor();
       assert.equal(await page.locator('#egg-card-grid .egg-card').count(),41);
+      for (const id of Object.keys(hatchPools)) {
+        const pool = page.locator('#egg-' + id + ' details.egg-pool');
+        await pool.locator('summary').click();
+        await checkHatchPool(pool, id);
+        await pool.locator('summary').click();
+      }
+    }
+    if (landingPools[route]) {
+      const pool = page.locator('#egg-rarity-stack');
+      await page.locator('#egg-live-count').filter({ hasText: /hatchable pets/ }).waitFor();
+      await checkHatchPool(pool, landingPools[route]);
     }
     if(route==='/neon-calculator.html') {
       await page.waitForFunction(()=>document.querySelector('#petSelect').options.length>90);
@@ -102,7 +135,8 @@ async function main() {
     if(['/',article,'/pets/haetyphoon.html','/pet-value-calculator.html','/articles/adopt-me-egg-guide.html'].includes(route)) await page.screenshot({path:path.join(out,(route==='/'?'home':path.basename(route,'.html'))+'-desktop.png')});
   }
   await page.setViewportSize({width:390,height:844});
-  for(const route of ['/',article,'/pet-value-calculator.html','/articles/adopt-me-egg-guide.html']) {
+  const mobileRoutes = process.argv.includes('--egg-pools') ? [eggGuide] : ['/',article,'/pet-value-calculator.html',eggGuide];
+  for(const route of mobileRoutes) {
     await page.goto(base+route,{waitUntil:'networkidle'});
     const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1);
     if(overflow) console.log(await page.evaluate(()=>Array.from(document.querySelectorAll('body *')).filter(e=>e.getBoundingClientRect().right>innerWidth+1).map(e=>({tag:e.tagName,cls:e.className,width:e.getBoundingClientRect().width,right:e.getBoundingClientRect().right}))));
@@ -110,8 +144,8 @@ async function main() {
     await page.screenshot({path:path.join(out,(route==='/'?'home':path.basename(route,'.html'))+'-mobile.png')});
   }
   assert.deepEqual(failures,[]);
-  const report={base,checkedAt:new Date().toISOString(),desktopPages:checks,mobilePages:4,failures};
-  fs.writeFileSync(path.join(out,base.includes('127.0.0.1')?'local-browser.json':'public-browser.json'),JSON.stringify(report,null,2));
+  const report={base,checkedAt:new Date().toISOString(),desktopPages:checks,mobilePages:mobileRoutes.length,failures};
+  fs.writeFileSync(path.join(out,process.argv.includes('--egg-pools') ? 'egg-pools-browser.json' : (base.includes('127.0.0.1')?'local-browser.json':'public-browser.json')),JSON.stringify(report,null,2));
   console.log(JSON.stringify(report,null,2));
   await browser.close();
 }
