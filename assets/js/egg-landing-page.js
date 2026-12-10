@@ -23,13 +23,14 @@
   }
 
   function parseChance(value) {
-    if (value === null || value === undefined || value === "" || value === "Varies") {
+    if (value === null || value === undefined || value === "" || value === "Varies" || value === "Not published") {
       return null;
     }
     if (typeof value === "number") {
-      return value;
+      return Number.isFinite(value) ? value : null;
     }
-    return Number(String(value).replace("%", "")) / 100;
+    const parsed = Number(String(value).replace("%", "")) / 100;
+    return Number.isFinite(parsed) ? parsed : null;
   }
 
   function toPetObject(pet) {
@@ -37,7 +38,7 @@
       if (pet.length === 2) {
         return { name: pet[0], rarity: pet[1] };
       }
-      if (pet.length === 3 && /%|Varies/i.test(String(pet[2]))) {
+      if (pet.length === 3 && /%|^(?:Varies|Not published)$/i.test(String(pet[2]))) {
         return { name: pet[0], rarity: pet[1], chance: pet[2] };
       }
       if (pet.length >= 3) {
@@ -84,7 +85,7 @@
       const petsInRarity = (rarityGroups[pet.rarity] || []).filter((item) => parseChance(item.chance) === null).length || 1;
       const computedChance = explicitChance !== null
         ? explicitChance
-        : (egg.chanceMode === "variable" || rarityChance === null ? null : rarityChance / petsInRarity);
+        : (pet.chance === "Not published" || egg.chanceMode === "variable" || rarityChance === null ? null : rarityChance / petsInRarity);
       const benchmark = valuePayload.petIndex[slug];
 
       return {
@@ -93,7 +94,7 @@
         image,
         benchmark,
         chanceValue: computedChance,
-        chanceLabel: pet.chance === "Varies" ? "Varies" : (computedChance === null ? "Unknown" : formatPercent(computedChance))
+        chanceLabel: (pet.chance === "Varies" || pet.chance === "Not published") ? pet.chance : (computedChance === null ? "Unknown" : formatPercent(computedChance))
       };
     });
 
