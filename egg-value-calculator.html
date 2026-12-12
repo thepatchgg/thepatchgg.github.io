@@ -447,15 +447,15 @@
           <div class="egg-preview-strip">${buildPreviewInline(egg)}</div>
           <p class="egg-preview-note">Check the egg guide for the full list of possible pets.</p>
           <div class="card-actions">
-            <span class="value-tag">Plan estimate ${egg.coveredBenchmarks ? window.ThePatchValues.formatValue(planValue) : "—"}</span>
+            <span class="value-tag">Plan estimate ${egg.coveredBenchmarks ? window.ThePatchValues.formatValue(planValue) : "\u2014"}</span>
             <a class="pill-link" href="/articles/adopt-me-egg-guide.html#egg-${egg.id}">Open full egg guide</a>
           </div>
         </article>
       `;
 
-      document.getElementById("benchmark-hit").textContent = egg.coveredBenchmarks ? formatPercent(egg.benchmarkChance) : "—";
-      document.getElementById("expected-per-hatch").textContent = egg.coveredBenchmarks ? window.ThePatchValues.formatValue(egg.expectedValue) : "—";
-      document.getElementById("expected-plan").textContent = egg.coveredBenchmarks ? window.ThePatchValues.formatValue(planValue) : "—";
+      document.getElementById("benchmark-hit").textContent = egg.coveredBenchmarks ? formatPercent(egg.benchmarkChance) : "\u2014";
+      document.getElementById("expected-per-hatch").textContent = egg.coveredBenchmarks ? window.ThePatchValues.formatValue(egg.expectedValue) : "\u2014";
+      document.getElementById("expected-plan").textContent = egg.coveredBenchmarks ? window.ThePatchValues.formatValue(planValue) : "\u2014";
 
       if (!egg.benchmarkPets.length) {
         breakdown.innerHTML = `<li><span>No estimate for this egg</span><span class="value-tag">&mdash;</span></li>`;
@@ -498,8 +498,8 @@
           </td>
           <td><span class="tone ${egg.status === "available" ? "tone-strong" : "tone-beta"}">${egg.id === "admin-abuse" ? "Event" : egg.status === "available" ? "Live" : "Retired"}</span></td>
           <td>${egg.cost}</td>
-          <td><span class="value-tag">${egg.coveredBenchmarks ? window.ThePatchValues.formatValue(egg.expectedValue) : "—"}</span></td>
-          <td>${egg.coveredBenchmarks ? formatPercent(egg.benchmarkChance) : "—"}</td>
+          <td><span class="value-tag">${egg.coveredBenchmarks ? window.ThePatchValues.formatValue(egg.expectedValue) : "\u2014"}</span></td>
+          <td>${egg.coveredBenchmarks ? formatPercent(egg.benchmarkChance) : "\u2014"}</td>
           <td>
             <div class="card-actions">
               <span class="value-tag">${egg.coveredBenchmarks}</span>
