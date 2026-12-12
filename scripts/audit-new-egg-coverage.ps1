@@ -127,7 +127,7 @@ foreach ($id in ($allIds | Sort-Object)) {
   $inGuideData = $guideDataIds -contains $id
   $inGuideOrder = $guideOrderIds -contains $id
   $hasLocalExactArt = $localExactIds -contains $id
-  $imageExtension = if ($id -eq 'fairytale') { 'png' } else { 'webp' }
+  $imageExtension = if ($id -in @('fairytale','admin-abuse')) { 'png' } else { 'webp' }
   $localExactArtExists = if ($hasLocalExactArt) { Test-Path -LiteralPath (Join-Path $assetsDir "$id.$imageExtension") } else { $true }
 
   $missing = @()

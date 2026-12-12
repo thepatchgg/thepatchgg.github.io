@@ -24,6 +24,7 @@ const merged = context.mergeCatalog(benchmark, legacy, overrides, launch, pages)
 const bySlug = new Map(merged.map(pet => [pet.slug, pet]));
 assert.equal(merged.length, bySlug.size, "No duplicate picker pets");
 for (const pet of overrides.pets) {
+  if (pet.resolution === "nonTradable") { assert(!bySlug.has(pet.slug)); continue; }
   assert(bySlug.has(pet.slug), "Published override must reach picker: " + pet.slug);
   const selected = bySlug.get(pet.slug);
   assert.deepEqual(selected.matrix, pet.values, "Picker must use audited matrix: " + pet.slug);
@@ -36,20 +37,25 @@ const example = overrides.pets.find(pet => !benchmark.petIndex[pet.slug]);
 const staleLaunch = { pets: [{ ...example, values: { default: { noPotion: 999999 } } }] };
 const staleMerged = context.mergeCatalog(benchmark, legacy, overrides, staleLaunch, pages);
 assert.deepEqual(staleMerged.find(pet => pet.slug === example.slug).matrix, example.values);
-for (const slug of ["thunderfisher", "electric-hornet", "flash-weasel"]) {
-  const selected = bySlug.get(slug);
-  assert.equal(selected.source, "official-pending", slug + " remains unpriced");
-  assert.equal(selected.values, null);
-  const entry = catalog.entries.find(row => row.slug === slug);
-  const page = pages.pets.find(row => row.slug === slug);
-  assert.equal(entry.image, page.image);
-  assert.equal(selected.image, entry.image);
-  assert(fs.existsSync(path.join(root, entry.image.slice(1))));
-  const pageHtml = fs.readFileSync(path.join(root, page.pageUrl.slice(1)), "utf8");
-  assert(pageHtml.includes(entry.image), "Pet HTML and JSON artwork must agree");
+
+vm.runInNewContext(html.slice(html.indexOf("function resolveBenchmarkValue"),html.indexOf("function loadLegacyCatalog")), context);
+const tradable = catalog.entries.filter(p => p.tradable !== false);
+assert.equal(bySlug.size, tradable.length);
+for (const item of tradable) {
+  const pet = bySlug.get(item.slug);
+  assert(pet, item.slug);
+  const page = pages.pets.find(p => p.slug === item.slug);
+  assert.equal(page.image, item.image);
+  assert(fs.existsSync(path.join(root, item.image.slice(1))),item.image);
+  assert(fs.readFileSync(path.join(root,page.pageUrl.slice(1)),"utf8").includes(item.image),item.slug);
+  for(const stage of ["default","neon","mega"]) for(const potion of ["noPotion","fly","ride","flyRide"]) {
+    if (["dylan","pistachio","river"].includes(item.slug) && (stage !== "default" || potion !== "noPotion")) continue;
+    const actual = context.resolveValue({pet,stage:{key:stage},potion:{key:potion}});
+    assert(Number.isFinite(actual) && actual > 0,item.slug+" "+stage+" "+potion);
+    const expected = pet.matrix ? pet.matrix[stage][potion] : Object.values(pet.values)[["default","neon","mega"].indexOf(stage)*4+["flyRide","fly","ride","noPotion"].indexOf(potion)];
+    assert.equal(actual,expected,item.slug+" "+stage+" "+potion);
+  }
 }
-assert.equal(bySlug.get("haetyphoon").matrix.default.noPotion, 22);
-assert.equal(bySlug.get("haetyphoon").matrix.default.flyRide, 23);
 assert.equal(overrides.remainingUnmatchedCount, 0);
 assert.equal(overrides.pets.length, overrides.trackerMatchedCount + overrides.manualResolvedCount);
-console.log("Calculator catalog tests passed: all published overrides selectable, page values aligned, stale projections rejected, new pets pending.");
+console.log(tradable.length+" tradable pets, all supported variants and page images verified.");

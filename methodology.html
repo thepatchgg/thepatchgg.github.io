@@ -21,7 +21,7 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="stylesheet" href="/style.css">
   <link rel="stylesheet" href="/assets/css/patch-compat.css">
-  <script src="/assets/js/patch-ribbon.js"></script>
+  <script src="/assets/js/patch-ribbon.js?v=20261212b"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-KXQR564341"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -52,18 +52,15 @@
       <div class="shell hero-grid">
         <div class="hero-copy">
           <div class="eyebrow">Methodology</div>
-          <h1>How The Patch builds its benchmark values.</h1>
-          <p>
-            The site does not invent a separate fantasy economy. It reviews public market references, normalizes them
-            into one internal benchmark list, and then uses that same data in every core tool that is already migrated.
-          </p>
+          <h1>How to read Adopt Me trade values</h1>
+          <p>Points are estimates based on community trading references. They are separate from Bucks, Robux and event prices.</p>
         </div>
         <aside class="hero-panel">
           <p class="helper">Current inputs</p>
           <ul class="signal-list">
             <li><span>Public value trackers reviewed manually</span><span class="tone tone-strong">Reference</span></li>
             <li><span>Demand and trend shown beside raw value</span><span class="tone tone-strong">Context</span></li>
-            <li><span>Confidence used when a lane is less stable</span><span class="tone tone-beta">Caution</span></li>
+            <li><span>Confidence reflects price uncertainty</span><span class="tone tone-beta">Caution</span></li>
           </ul>
         </aside>
       </div>
@@ -72,16 +69,16 @@
     <section class="section">
       <div class="shell card-grid">
         <article class="card">
-          <h3>1. Build one shared scale</h3>
-          <p>The homepage, value list, trade calculator, and Neon calculator should not each carry a different value system. Shared data is the starting rule.</p>
+          <h3>1. Compare the same units</h3>
+          <p>The calculators use points. A higher number represents a higher estimated trade value.</p>
         </article>
         <article class="card">
           <h3>2. Treat variants separately</h3>
-          <p>Default, no-potion, Neon, Neon no-potion, Mega, and Mega no-potion can behave differently. High tiers especially should not be forced into flat multipliers.</p>
+          <p>No Potion, Fly, Ride and Fly Ride can have different values. Check whether the pet is regular, Neon or Mega Neon too.</p>
         </article>
         <article class="card">
-          <h3>3. Publish confidence honestly</h3>
-          <p>Some pets are easier to benchmark than others. Stable old pets deserve stronger confidence than fast-moving release pets or thinly traded collector lanes.</p>
+          <h3>3. Check recent offers</h3>
+          <p>New releases can change quickly. Compare several offers before you accept.</p>
         </article>
       </div>
     </section>
@@ -94,7 +91,7 @@
         </article>
         <article class="card">
           <h3>What is covered today</h3>
-          <p>The strongest coverage is on the benchmark pets already powering the core value tools. The wider catalog is being expanded in controlled passes instead of bulk-importing low-confidence values.</p>
+          <p>The trade calculator covers more pets than the featured value list. Only tradable versions count toward an offer.</p>
         </article>
       </div>
     </section>
@@ -102,12 +99,12 @@
     <section class="section">
       <div class="shell hub-grid">
         <article class="card">
-          <h3>Reference families reviewed</h3>
-          <p>Public market trackers and community benchmark sites are reviewed to understand current ordering, major demand shifts, and where no-potion or Neon pricing breaks naive assumptions.</p>
+          <h3>Market references</h3>
+          <p>Estimates draw on <a href="https://www.adoptmevalues.app/values">Adopt Me Values</a>. For featured pets, we also compare the same variant on <a href="https://elvebredd.com/">Elvebredd</a>. When prices disagree, an older estimate may remain.</p>
         </article>
         <article class="card">
-          <h3>When the site changes</h3>
-          <p>Core tools should be updated whenever a clear contradiction, stale claim, or major market shift is identified. Major user-visible changes are logged on the changelog page.</p>
+          <h3>How recent are the prices?</h3>
+          <p>Review dates vary by pet. A value on this site may differ from an offer in your server.</p>
         </article>
       </div>
     </section>
@@ -125,8 +122,8 @@
           <a class="pill-link" href="/parents.html">Open parent guide</a>
         </article>
         <article class="card">
-          <h3>Privacy and ad readiness</h3>
-          <p>Methodology trust works best when the site is also clear about analytics, local storage, and how future ad placements will be separated from core tools.</p>
+          <h3>Privacy and advertising</h3>
+          <p>See what is stored in your browser and how ads are handled.</p>
           <a class="pill-link" href="/privacy.html">Review privacy and ad policy</a>
         </article>
       </div>

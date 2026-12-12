@@ -7,9 +7,11 @@ const root = path.resolve(__dirname, '..');
 const out = path.resolve(root, '_release-evidence');
 fs.mkdirSync(out, { recursive: true });
 const article = process.env.PATCH_RELEASE_ARTICLE || '/articles/adopt-me-christmas-holiday-pix-guide.html';
+const eggCount = require("../data/adopt-me-eggs.json").eggs.length;
 const routes = ['/', '/adopt-me.html', article, '/pets/thunderfisher.html', '/pets/electric-hornet.html', '/pets/haetyphoon.html', '/pets/flash-weasel.html', '/articles/adopt-me-pet-encyclopedia.html', '/pet-value-calculator.html', '/neon-calculator.html', '/articles/adopt-me-egg-guide.html', '/egg-value-calculator.html', '/articles/adopt-me-pet-value-list-2026.html', '/market-movers.html', '/inventory-planner.html'];
 let server, testBrowser;
 routes.push('/articles/adopt-me-gingerbread-mansion-guide.html', '/articles/adopt-me-slushie-party-guide.html');
+routes.push('/pets/', '/articles/adopt-me-basic-egg-guide.html', '/articles/adopt-me-crystal-egg-guide.html', '/pets/dylan.html', '/pets/bee.html', '/pets/sushi-penguin.html');
 const releasePets = ['Reindeer Dragon','Snowshoe Hare','Pom Pom Lemming','Pupcicle','Tilcayo','Hooray','Strawberry Hatchlings','Clockwork Mouse','Teddy Bear Friend','Ezo Flying Squirrel'];
 for (const name of releasePets) routes.push('/pets/'+name.toLowerCase().replaceAll(' ','-')+'.html');
 async function main() {
@@ -38,7 +40,8 @@ async function main() {
     const response = await page.goto(base + route, {waitUntil:'networkidle'});
     assert.equal(response.status(),200,route);
     await page.locator('h1').first().waitFor();
-    if(route==='/' || route==='/adopt-me.html') assert(await page.locator('a[href="'+article+'"]').count()>=2,'Hero and tile must route to Lightning: '+route);
+    assert.equal(await page.locator('a[href*="trading-forum"]').count(),0);
+    if(route==='/' || route==='/adopt-me.html') assert(await page.locator('a[href="'+article+'"]').count()>=2,'Hero and tile must route to latest article: '+route);
     if(route.includes('encyclopedia')) {
       await page.locator('#catalog-grid a').first().waitFor();
       for(const name of [...releasePets,'Thunderfisher','Electric Hornet','Haetyphoon','Flash Weasel']) {
@@ -48,23 +51,17 @@ async function main() {
     }
     if(route==='/pet-value-calculator.html') {
       await page.locator('#give-grid .slot').first().waitFor();
-      for(const name of releasePets) {
+      const prices = require('../data/adopt-me-calculator-overrides.json').pets;
+      for (const name of [...releasePets,'Thunderfisher','Electric Hornet','Haetyphoon','Flash Weasel','Sushi Penguin','Bee']) {
         await page.locator('#give-grid .slot.empty').first().click();
         await page.locator('#picker-search').fill(name);
-        assert((await page.locator('#picker-grid').innerText()).includes(name),name+' calculator search');
-        await page.locator('#picker-grid .pet-tile').first().click();
-        assert((await page.locator('#v-label').innerText()).includes('PENDING'),name+' must remain unpriced');
+        const chosen = page.locator('#picker-grid .pet-tile').filter({hasText:new RegExp('^'+name)}).first();
+        await chosen.click();
+        const amount = prices.find(p=>p.name===name).values.default.noPotion;
+        assert.equal(await page.locator('#give-grid .slot-val').first().innerText(),amount+' pts',name);
+        assert.equal(await page.locator('#v-give').innerText(),'Give: '+amount);
         await page.locator('#clear-btn').click();
       }
-      for(const name of ['Thunderfisher','Electric Hornet','Haetyphoon','Flash Weasel']) {
-        await page.locator('#give-grid .slot.empty').first().click();
-        await page.locator('#picker-search').fill(name);
-        await page.locator('#picker-grid .pet-tile').first().click();
-      }
-      assert((await page.locator('#give-grid').innerText()).includes('22 pts'),'Haetyphoon default No Potion value');
-      assert.equal(await page.locator('#give-grid .slot-val').filter({hasText:'Value pending'}).count(),3);
-      assert((await page.locator('#v-label').innerText()).includes('PENDING'),'Pending pet must suppress trade verdict');
-      await page.locator('#clear-btn').click();
       for(const side of ['give','recv']) {
         await page.locator('#'+side+'-grid .slot.empty').first().click();
         await page.locator('#picker-search').fill('Turtle');
@@ -73,9 +70,11 @@ async function main() {
       assert((await page.locator('#v-label').innerText()).includes('FAIR'));
       await page.locator('#give-grid .tog').filter({hasText:/^Neon$/}).click();
       assert(!(await page.locator('#v-label').innerText()).includes('FAIR'),'Neon toggle updates result');
+      assert((await page.locator('#v-label').getAttribute('class')).includes('LOSS'));
+      assert((await page.locator('#v-pts').innerText()).startsWith('-'));
     }
     if(route==='/egg-value-calculator.html') {
-      await page.waitForFunction(()=>document.querySelector('#egg-select').options.length===41);
+      await page.waitForFunction(n=>document.querySelector('#egg-select').options.length===n,eggCount);
       for(const id of await page.locator('#egg-select option').evaluateAll(nodes=>nodes.map(n=>n.value))) {
         await page.locator('#egg-select').selectOption(id);
         assert(!(await page.locator('#expected-per-hatch').innerText()).includes('NaN'));
@@ -88,10 +87,22 @@ async function main() {
     }
     if(route.includes('adopt-me-egg-guide')) {
       await page.locator('#egg-royal-fairytale').waitFor();
-      assert.equal(await page.locator('#egg-card-grid .egg-card').count(),41);
+      assert.equal(await page.locator('#egg-card-grid .egg-card').count(),eggCount);
+      assert((await page.locator('#egg-admin-abuse').textContent()).includes('Sushi Penguin'));
+      assert((await page.locator('#egg-throwback').innerText()).toLowerCase().includes('retired'));
+      for (const id of ['basic','crystal']) {
+        const text = await page.locator('#egg-'+id).textContent();
+        assert(text.includes('Hooray') && text.includes('Kiwi Kiwi') && !text.includes('NaN'), id);
+      }
     }
     if(route==='/neon-calculator.html') {
       await page.waitForFunction(()=>document.querySelector('#petSelect').options.length>90);
+      const options = require('../data/adopt-me-pet-pages.json').pets.filter(p=>p.values?.neon>0);
+      assert.equal(await page.locator('#petSelect option').count(),options.length);
+      await page.locator('#petSelect').selectOption('reindeer-dragon');
+      await page.locator('#laneButtons [data-lane="fly"]').click();
+      const reindeer = require('../data/adopt-me-calculator-overrides.json').pets.find(p=>p.slug==='reindeer-dragon');
+      assert((await page.locator('#resultArea').innerText()).includes(String(reindeer.values.neon.fly)));
       await page.locator('#petSelect').selectOption('turtle');
       assert(!(await page.locator('#resultArea').innerText()).includes('Loading'));
     }
@@ -104,6 +115,15 @@ async function main() {
   await page.setViewportSize({width:390,height:844});
   for(const route of ['/',article,'/pet-value-calculator.html','/articles/adopt-me-egg-guide.html']) {
     await page.goto(base+route,{waitUntil:'networkidle'});
+    if(route==='/pet-value-calculator.html'){
+      await page.locator('#give-grid .slot.empty').first().click();
+      await page.locator('#picker-search').fill('Pom Pom Lemming');
+      await page.locator('#picker-grid .pet-tile').first().click();
+      await page.locator('#give-grid .tog').filter({hasText:/^Ride$/}).click();
+      const price=require('../data/adopt-me-calculator-overrides.json').pets.find(p=>p.slug==='pom-pom-lemming').values.default.ride;
+      assert.equal(await page.locator('#give-grid .slot-val').innerText(),price+' pts');
+      assert(await page.locator('.slot.filled').evaluate(slot=>slot.scrollHeight<=slot.clientHeight+1));
+    }
     const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1);
     if(overflow) console.log(await page.evaluate(()=>Array.from(document.querySelectorAll('body *')).filter(e=>e.getBoundingClientRect().right>innerWidth+1).map(e=>({tag:e.tagName,cls:e.className,width:e.getBoundingClientRect().width,right:e.getBoundingClientRect().right}))));
     assert(!overflow,'Mobile horizontal overflow: '+route);

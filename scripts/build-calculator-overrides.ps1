@@ -30,7 +30,7 @@ function Normalize-Key([string]$Text) {
 }
 
 function Round-Value([double]$Value) {
-  return [math]::Round($Value, 2)
+  return [math]::Round($Value, 3)
 }
 
 function Build-Stage([object]$Item, [string]$Prefix) {
@@ -142,7 +142,13 @@ $catalogIndex = @{}
 $catalogPath = Resolve-RepoPath 'data/adopt-me-pet-catalog.json'
 if (Test-Path -LiteralPath $catalogPath) {
   $catalogPayload = Get-Content -LiteralPath $catalogPath -Raw | ConvertFrom-Json
-  foreach ($pet in $catalogPayload.entries) { $catalogIndex[$pet.slug] = $pet }
+  foreach ($pet in $catalogPayload.entries) {
+    $catalogIndex[$pet.slug] = $pet
+    if (-not $syncSlugs.ContainsKey($pet.slug) -and -not ($pet.PSObject.Properties["tradable"] -and $pet.tradable -eq $false)) {
+      $syncPets += $pet
+      $syncSlugs[$pet.slug] = $true
+    }
+  }
 }
 $productionPath = Resolve-RepoPath 'data/adopt-me-calculator-overrides.json'
 if (Test-Path -LiteralPath $productionPath) {
@@ -164,6 +170,10 @@ foreach ($pet in $manual.pets) {
 }
 
 $slugAliases = @{
+  "mole-pet" = @("mole")
+  "weevil-pet" = @("weevil")
+  "praying-mantis-pet" = @("praying-mantis")
+  "malayan-tapir" = @("malaysian-tapir")
   "phoenix-pet" = @("phoenix")
   "frost-fury-pet" = @("frost-fury")
   "mushroom-friend-pet" = @("mushroom-friend")

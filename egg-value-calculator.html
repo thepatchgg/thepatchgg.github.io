@@ -43,7 +43,7 @@
     .egg-preview-inline{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
     .egg-preview-inline .egg-preview-chip{padding:4px 8px;font-size:11px}
   </style>
-  <script src="/assets/js/patch-ribbon.js"></script>
+  <script src="/assets/js/patch-ribbon.js?v=20261212b"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-KXQR564341"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -74,10 +74,8 @@
       <div class="shell hero-grid">
         <div class="hero-copy">
           <div class="eyebrow">Egg value tool</div>
-          <h1>See which eggs connect best to the benchmark market.</h1>
-          <p>
-            Compare eggs by the benchmark pets they can produce, their hit chance, and the value those pets add to a hatch plan, while still seeing the broader hatch pool behind each egg.
-          </p>
+          <h1>Adopt Me egg calculator</h1>
+          <p>Choose an egg and a hatch count. Estimates include only featured pets with known or calculable odds.</p>
           <div class="cta-row">
             <a class="button primary" href="#egg-tool">Open the calculator</a>
             <a class="button secondary" href="/articles/adopt-me-egg-guide.html">Open full egg guide</a>
@@ -86,8 +84,8 @@
         <aside class="hero-panel">
           <p class="helper">How to read it</p>
           <ul class="signal-list">
-            <li><span>Expected value still comes only from benchmark pets tracked in each egg</span><span class="tone tone-strong">Focused</span></li>
-            <li><span>Each egg also carries its full reviewed hatch pool for context</span><span class="tone tone-strong">Expanded</span></li>
+            <li><span>Only featured pets count toward the estimate</span><span class="tone tone-strong">Focused</span></li>
+            <li><span>See the other possible hatches below</span><span class="tone tone-strong">Expanded</span></li>
             <li><span>Use the full egg guide when you want every pet listed on one long page</span><span class="tone tone-beta">Guide</span></li>
           </ul>
         </aside>
@@ -97,15 +95,15 @@
     <section class="section">
       <div class="shell compact-grid" id="egg-kpi-grid">
         <article class="card">
-          <h3>Best benchmark EV</h3>
+          <h3>Highest estimated value</h3>
           <p class="micro-copy" id="best-ev-kpi">Loading...</p>
         </article>
         <article class="card">
-          <h3>Best benchmark hit chance</h3>
+          <h3>Best chance of a featured pet</h3>
           <p class="micro-copy" id="best-hit-kpi">Loading...</p>
         </article>
         <article class="card">
-          <h3>Eggs with benchmark coverage</h3>
+          <h3>Eggs with estimates</h3>
           <p class="micro-copy" id="covered-eggs-kpi">Loading...</p>
         </article>
       </div>
@@ -116,7 +114,7 @@
         <section class="tool-card planner-panel">
           <div>
             <h2>Egg calculator</h2>
-            <p class="micro-copy">Pick an egg and hatch count to estimate benchmark-only EV, then use the full-pool context to see what else can come out of it.</p>
+            <p class="micro-copy">Select an egg and enter how many you plan to hatch.</p>
           </div>
 
           <div class="toolbar">
@@ -132,7 +130,7 @@
 
           <div class="status-card">
             <strong id="egg-summary-headline">Loading egg data...</strong>
-            <span id="egg-summary-note">The benchmark egg view needs the reviewed egg directory and the shared pet values.</span>
+            <span id="egg-summary-note">Loading hatch chances...</span>
           </div>
 
           <div class="card-grid" id="selected-egg-card"></div>
@@ -140,18 +138,18 @@
 
         <section class="tool-card planner-panel">
           <div>
-            <h2>Benchmark breakdown</h2>
-            <p class="micro-copy">These are the benchmark pets inside the selected egg, listed by their expected contribution per hatch.</p>
+            <h2>Featured pets</h2>
+            <p class="micro-copy">See how each pet contributes to the estimate.</p>
           </div>
 
           <div class="kpi-list">
-            <div class="kpi-row"><span>Benchmark hit chance</span><strong id="benchmark-hit">0%</strong></div>
+            <div class="kpi-row"><span>Featured pet chance</span><strong id="benchmark-hit">0%</strong></div>
             <div class="kpi-row"><span>Expected value per hatch</span><strong id="expected-per-hatch">0</strong></div>
             <div class="kpi-row"><span>Expected value for this plan</span><strong id="expected-plan">0</strong></div>
           </div>
 
           <article class="list-card">
-            <h3>Covered benchmark hatchables</h3>
+            <h3>Pets included</h3>
             <ul class="mini-list" id="egg-breakdown-list"></ul>
           </article>
         </section>
@@ -163,7 +161,7 @@
         <div class="section-head">
           <div>
             <h2>Compare eggs quickly</h2>
-            <p class="intro-copy">Sort by benchmark EV, filter live vs retired eggs, and compare them while keeping the full reviewed hatch pools in mind.</p>
+            <p class="intro-copy">Compare egg prices, hatch chances and estimated values.</p>
           </div>
         </div>
 
@@ -213,15 +211,15 @@
       <div class="shell card-grid">
         <article class="card">
           <h3>What EV means here</h3>
-          <p>This is still a benchmark-first tool. It compares eggs by their benchmark pets, while giving you just enough full-pool context to judge the rest of the hatch risk.</p>
+          <p>Expected value is an average over many hatches. One egg can give a very different result.</p>
         </article>
         <article class="card">
-          <h3>Why some eggs look weak</h3>
-          <p>An egg can still be worth opening even if the benchmark EV is low. Some eggs matter more for collection goals than for the benchmark market.</p>
+          <h3>Which pets count?</h3>
+          <p>The total excludes pets outside the featured list and those with unknown odds.</p>
         </article>
         <article class="card">
-          <h3>Best next step</h3>
-          <p>Use this tool to find high-signal eggs, then open the benchmark pet pages or the trade calculator if you want to compare the likely prize against other trade targets.</p>
+          <h3>Looking for one pet?</h3>
+          <p>Open the egg guide to see its hatch pool.</p>
         </article>
       </div>
     </section>
@@ -229,7 +227,7 @@
 
   <footer class="footer">
     <div class="footer-inner">
-      <div class="footer-copy">Expected values assume equal odds across pets inside the same rarity tier and only count benchmark pets currently covered by The Patch.</div>
+      <div class="footer-copy">Expected values assume equal odds across pets inside the same rarity tier and only count featured pets currently covered by The Patch.</div>
       <nav class="nav" aria-label="Footer">
         <a href="/articles/adopt-me-egg-guide.html">Egg Guide</a>
         <a href="/articles/adopt-me-pet-value-list-2026.html">Value List</a>
@@ -240,9 +238,9 @@
     </div>
   </footer>
 
-  <script src="/assets/js/adopt-values.js"></script>
-  <script src="/assets/js/adopt-eggs.js"></script>
-  <script src="/assets/js/adopt-egg-guide-data.js"></script>
+  <script src="/assets/js/adopt-values.js?v=20261212b"></script>
+  <script src="/assets/js/adopt-eggs.js?v=20261212b"></script>
+  <script src="/assets/js/adopt-egg-guide-data.js?v=20261212b"></script>
   <script src="/assets/js/adopt-analytics.js"></script>
   <script>
     const state = {
@@ -256,7 +254,7 @@
       "starter", "blue", "pink", "cracked", "pet", "royal", "retired", "safari", "jungle", "farm", "christmas",
       "aussie", "golden", "diamond", "easter-2020", "fossil", "ocean", "mythic", "woodland", "zodiac-minion",
       "japan", "southeast-asia", "fool", "danger", "wrapped-doll", "urban", "christmas-future", "royal-desert",
-      "desert", "garden", "moon", "royal-moon", "aztec", "royal-aztec", "endangered", "basic", "crystal"
+      "desert", "garden", "moon", "royal-moon", "aztec", "royal-aztec", "endangered", "fairytale", "basic", "crystal", "royal-fairytale", "gemstone", "admin-abuse", "throwback"
     ];
     const PET_OVERRIDES = {
       mole: { catalogName: "Mole Pet", slug: "mole-pet", image: "/assets/pets/mole-pet.png" },
@@ -365,10 +363,10 @@
 
       document.getElementById("best-ev-kpi").textContent = bestEv
         ? `${bestEv.name} (${window.ThePatchValues.formatValue(bestEv.expectedValue)})`
-        : "No benchmark coverage yet";
+        : "No estimate yet";
       document.getElementById("best-hit-kpi").textContent = bestHit
         ? `${bestHit.name} (${formatPercent(bestHit.benchmarkChance)})`
-        : "No benchmark coverage yet";
+        : "No estimate yet";
       document.getElementById("covered-eggs-kpi").textContent = `${covered.length} of ${state.eggs.length} eggs`;
     }
 
@@ -425,12 +423,12 @@
       summaryHeadline.textContent = `${egg.name} value view`;
       summaryNote.textContent = egg.coveredBenchmarks
         ? `${egg.coveredBenchmarks} featured hatchable${egg.coveredBenchmarks === 1 ? "" : "s"} are included in this value view out of ${egg.hatchCount} total pets in the egg.`
-        : `This egg has ${egg.hatchCount} hatchable pet${egg.hatchCount === 1 ? "" : "s"}, but none of them are part of the featured value view right now.`;
+        : `No estimate is available for this egg. Check the hatch list and rarity chances below.`;
 
       selectedCard.innerHTML = `
         <article class="card benchmark-card">
           <div class="toolbar">
-            <span class="tone ${egg.status === "available" ? "tone-strong" : "tone-beta"}">${egg.status === "available" ? "Live" : "Retired"}</span>
+            <span class="tone ${egg.status === "available" ? "tone-strong" : "tone-beta"}">${egg.id === "admin-abuse" ? "Event" : egg.status === "available" ? "Live" : "Retired"}</span>
             <span class="value-tag">${egg.cost}</span>
           </div>
           <div class="pet-row">
@@ -440,27 +438,27 @@
               <small>${egg.released}${egg.retired ? ` - retired ${egg.retired}` : ""}</small>
             </div>
           </div>
-          <p>Featured value coverage: ${formatPercent(egg.benchmarkChance)} of all hatch outcomes. Expected value: ${window.ThePatchValues.formatValue(egg.expectedValue)} per hatch.</p>
+          <p>${egg.notes || "Values include featured pets only."}</p>
           <div class="egg-mini-grid">${buildRarityMiniMarkup(egg)}</div>
           <div class="egg-context-grid">
             <div class="kpi-row"><span>Total hatchables</span><strong>${egg.hatchCount}</strong></div>
-            <div class="kpi-row"><span>Full-pool preview</span><strong>${egg.previewPets.map((pet) => pet.name).join(", ")}</strong></div>
+            <div class="kpi-row"><span>Possible pets</span><strong>${egg.previewPets.map((pet) => pet.name).join(", ")}</strong></div>
           </div>
           <div class="egg-preview-strip">${buildPreviewInline(egg)}</div>
-          <p class="egg-preview-note">This calculator scores eggs using the featured pets shown in the value tools. Use the full pool preview to see what else you might hatch.</p>
+          <p class="egg-preview-note">Check the egg guide for the full list of possible pets.</p>
           <div class="card-actions">
-            <span class="value-tag">Plan EV ${window.ThePatchValues.formatValue(planValue)}</span>
+            <span class="value-tag">Plan estimate ${egg.coveredBenchmarks ? window.ThePatchValues.formatValue(planValue) : "—"}</span>
             <a class="pill-link" href="/articles/adopt-me-egg-guide.html#egg-${egg.id}">Open full egg guide</a>
           </div>
         </article>
       `;
 
-      document.getElementById("benchmark-hit").textContent = formatPercent(egg.benchmarkChance);
-      document.getElementById("expected-per-hatch").textContent = window.ThePatchValues.formatValue(egg.expectedValue);
-      document.getElementById("expected-plan").textContent = window.ThePatchValues.formatValue(planValue);
+      document.getElementById("benchmark-hit").textContent = egg.coveredBenchmarks ? formatPercent(egg.benchmarkChance) : "—";
+      document.getElementById("expected-per-hatch").textContent = egg.coveredBenchmarks ? window.ThePatchValues.formatValue(egg.expectedValue) : "—";
+      document.getElementById("expected-plan").textContent = egg.coveredBenchmarks ? window.ThePatchValues.formatValue(planValue) : "—";
 
       if (!egg.benchmarkPets.length) {
-        breakdown.innerHTML = `<li><span>No benchmark hatchables covered yet</span><span class="value-tag">0</span></li>`;
+        breakdown.innerHTML = `<li><span>No estimate for this egg</span><span class="value-tag">&mdash;</span></li>`;
         return;
       }
 
@@ -498,10 +496,10 @@
               </div>
             </div>
           </td>
-          <td><span class="tone ${egg.status === "available" ? "tone-strong" : "tone-beta"}">${egg.status === "available" ? "Live" : "Retired"}</span></td>
+          <td><span class="tone ${egg.status === "available" ? "tone-strong" : "tone-beta"}">${egg.id === "admin-abuse" ? "Event" : egg.status === "available" ? "Live" : "Retired"}</span></td>
           <td>${egg.cost}</td>
-          <td><span class="value-tag">${window.ThePatchValues.formatValue(egg.expectedValue)}</span></td>
-          <td>${formatPercent(egg.benchmarkChance)}</td>
+          <td><span class="value-tag">${egg.coveredBenchmarks ? window.ThePatchValues.formatValue(egg.expectedValue) : "—"}</span></td>
+          <td>${egg.coveredBenchmarks ? formatPercent(egg.benchmarkChance) : "—"}</td>
           <td>
             <div class="card-actions">
               <span class="value-tag">${egg.coveredBenchmarks}</span>

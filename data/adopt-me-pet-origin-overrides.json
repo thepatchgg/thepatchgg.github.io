@@ -1,9 +1,37 @@
 {
-  "updatedAt": "2026-11-08",
+  "updatedAt": "2026-12-12",
   "source": "Curated Adopt Me Wiki pet-origin overrides from the main Pets index and select pet pages.",
   "pets": [
-    {"slug":"blue-cat","sources":[{"sourceName":"Throwback Egg","sourceType":"Event egg","status":"availability-unconfirmed","released":"Sep 2026","petRarity":"Uncommon","eventContext":"Roblox 20th anniversary","notes":"Introduced in the official Cat Cafe update as one of two Throwback Egg pets. Rarity is supported by the pet references. Individual hatch odds and current shop availability are unconfirmed."}]},
-    {"slug":"pink-dog","sources":[{"sourceName":"Throwback Egg","sourceType":"Event egg","status":"availability-unconfirmed","released":"Sep 2026","petRarity":"Uncommon","eventContext":"Roblox 20th anniversary","notes":"Introduced in the official Cat Cafe update as one of two Throwback Egg pets. Rarity follows the current tracker catalog. Individual hatch odds and current shop availability are unconfirmed."}]},
+    {
+      "slug": "blue-cat",
+      "sources": [
+        {
+          "sourceName": "Throwback Egg",
+          "sourceType": "Event egg",
+          "status": "retired",
+          "released": "Sep 2026",
+          "petRarity": "Uncommon",
+          "eventContext": "Roblox 20th anniversary",
+          "notes": "Hatch a remaining Throwback Egg or trade for this pet.",
+          "retired": "Sep 28, 2026"
+        }
+      ]
+    },
+    {
+      "slug": "pink-dog",
+      "sources": [
+        {
+          "sourceName": "Throwback Egg",
+          "sourceType": "Event egg",
+          "status": "retired",
+          "released": "Sep 2026",
+          "petRarity": "Uncommon",
+          "eventContext": "Roblox 20th anniversary",
+          "notes": "Hatch a remaining Throwback Egg or trade for this pet.",
+          "retired": "Sep 28, 2026"
+        }
+      ]
+    },
     {
       "slug": "2021-uplift-butterfly",
       "sources": [
@@ -8161,7 +8189,7 @@
           "released": "2026",
           "petRarity": "Uncommon",
           "eventContext": "Halloween 2026",
-          "notes": "Originally sold for 10,000 Candy Corn at the Hotel. Check the Halloween Wagon selection after the November 2 transition. Trade value pending."
+          "notes": "Originally sold for 10,000 Candy Corn at the Hotel. Check the Halloween Wagon selection after the November 2 transition."
         }
       ]
     },
@@ -8175,7 +8203,7 @@
           "released": "2026",
           "petRarity": "Ultra-Rare",
           "eventContext": "Halloween 2026",
-          "notes": "Released in the Haunted Manor for 99 Robux. The official October 30 notes say Count Slothula moves into the Pet Shop when the Halloween Wagon arrives on November 2; the regular Sloth leaves instead. Check the in-game Pet Shop price. Trade value pending."
+          "notes": "Released in the Haunted Manor for 99 Robux. The official October 30 notes say Count Slothula moves into the Pet Shop when the Halloween Wagon arrives on November 2; the regular Sloth leaves instead. Check the in-game Pet Shop price."
         }
       ]
     },
@@ -8189,7 +8217,7 @@
           "released": "2026",
           "petRarity": "Legendary",
           "eventContext": "Halloween 2026",
-          "notes": "The official Ghost Gallery notes list Jester Dragon for 1,000 Robux at the Carnival. Check current in-game availability after the Halloween transition. Trade value pending."
+          "notes": "The official Ghost Gallery notes list Jester Dragon for 1,000 Robux at the Carnival. Check current in-game availability after the Halloween transition."
         }
       ]
     },
@@ -8203,7 +8231,7 @@
           "released": "2026",
           "petRarity": "Rare",
           "eventContext": "Halloween 2026",
-          "notes": "During Halloween, unlock graves with Rusty Keys and progress through four Crypt levels to earn Mummy Spider. The official October 30 notes exclude Mummy Spider from the November 2 Halloween Wagon. After the activity leaves, do not expect the Wagon to provide another reward route. Trade value pending."
+          "notes": "During Halloween, unlock graves with Rusty Keys and progress through four Crypt levels to earn Mummy Spider. The official October 30 notes exclude Mummy Spider from the November 2 Halloween Wagon. After the activity leaves, do not expect the Wagon to provide another reward route."
         }
       ]
     },
@@ -8217,7 +8245,7 @@
           "released": "2026",
           "petRarity": "Legendary",
           "eventContext": "Halloween 2026",
-          "notes": "Feed the stray cat Polymorphing Cat Food from the Crypt to reveal Stray Cat Dragon, originally priced at 120,000 Candy Corn. Check the Wagon selection and current in-game price after November 2. Trade value pending."
+          "notes": "Feed the stray cat Polymorphing Cat Food from the Crypt to reveal Stray Cat Dragon, originally priced at 120,000 Candy Corn. Check the Wagon selection and current in-game price after November 2."
         }
       ]
     },
@@ -8231,7 +8259,7 @@
           "released": "2026",
           "petRarity": "Ultra-Rare",
           "eventContext": "Halloween 2026: Stitches' Spotlight",
-          "notes": "Released October 16, 2026. 70,000 Candy Corn; Buy Stitches outside the Carnival during the Halloween event. Trade value pending."
+          "notes": "Released October 16, 2026. 70,000 Candy Corn to buy Stitches outside the Carnival during the Halloween event."
         }
       ]
     },
@@ -8245,7 +8273,7 @@
           "released": "2026",
           "petRarity": "Legendary",
           "eventContext": "Halloween 2026: Stitches' Spotlight",
-          "notes": "Released October 16, 2026. 600 Robux; Buy Copycat in the Manor. Its random Polymorph ability changes its appearance; compare the actual pet in the trade window. Trade value pending."
+          "notes": "Released October 16, 2026. 600 Robux to buy Copycat in the Manor. Its random Polymorph ability changes its appearance. Compare the actual pet in the trade window."
         }
       ]
     },
@@ -8259,7 +8287,7 @@
           "released": "2026",
           "petRarity": "Uncommon",
           "eventContext": "Halloween 2026: Stitches' Spotlight",
-          "notes": "Released October 16, 2026. 18,000 Candy Corn; Help Hotel guests settle down with items from the Crypt before taking Shoebill home. Trade value pending."
+          "notes": "Released October 16, 2026. 18,000 Candy Corn. Help Hotel guests settle down with items from the Crypt before taking Shoebill home."
         }
       ]
     },
@@ -8273,7 +8301,7 @@
           "released": "2026",
           "petRarity": "Rare",
           "eventContext": "Halloween 2026: Stitches' Spotlight",
-          "notes": "Released October 16, 2026. 32,000 Candy Corn; Find Boohoo among the Hotel's forgotten luggage during the Halloween event. Trade value pending."
+          "notes": "Released October 16, 2026. 32,000 Candy Corn. Find Boohoo among the Hotel's forgotten luggage during the Halloween event."
         }
       ]
     },
@@ -8287,7 +8315,7 @@
           "released": "2026",
           "petRarity": "Legendary",
           "eventContext": "New Star Rewards update",
-          "notes": "Official Gemstone Egg chase pet released Sep 11, 2026 at a published 0.05% hatch chance. No live value is published while the market forms."
+          "notes": "Official Gemstone Egg chase pet released Sep 11, 2026 at a published 0.05% hatch chance."
         }
       ]
     },
@@ -8301,7 +8329,7 @@
           "released": "2026",
           "petRarity": "Rare",
           "eventContext": "Cat Cafe update",
-          "notes": "Official Cat Cafe pet released Sep 18, 2026 with an 87.50% chance from the 75 Robux Kitty Biscuit. No live value is published while the market forms."
+          "notes": "Official Cat Cafe pet released Sep 18, 2026 with an 87.50% chance from the 75 Robux Kitty Biscuit."
         }
       ]
     },
@@ -8315,7 +8343,7 @@
           "released": "2026",
           "petRarity": "Ultra-Rare",
           "eventContext": "Cat Cafe update",
-          "notes": "Official Cat Cafe pet released Sep 18, 2026 with a 10% chance from the 75 Robux Kitty Biscuit. No live value is published while the market forms."
+          "notes": "Official Cat Cafe pet released Sep 18, 2026 with a 10% chance from the 75 Robux Kitty Biscuit."
         }
       ]
     },
@@ -8329,7 +8357,7 @@
           "released": "2026",
           "petRarity": "Legendary",
           "eventContext": "Cat Cafe update",
-          "notes": "Official Cat Cafe pet released Sep 18, 2026 with a 2.50% chance from the 75 Robux Kitty Biscuit. No live value is published while the market forms."
+          "notes": "Official Cat Cafe pet released Sep 18, 2026 with a 2.50% chance from the 75 Robux Kitty Biscuit."
         }
       ]
     },
@@ -8343,7 +8371,139 @@
           "released": "2026",
           "petRarity": "Ultra-Rare",
           "eventContext": "Cat Cafe update",
-          "notes": "Official Releaser Stand pet released Sep 18, 2026 from Basic and Crystal ticket eggs. Adopt Me did not publish its individual pull rate. No live value is published while the market forms."
+          "notes": "Official Releaser Stand pet released Sep 18, 2026 from Basic and Crystal ticket eggs. Adopt Me did not publish its individual pull rate."
+        }
+      ]
+    },
+    {
+      "slug": "reindeer-dragon",
+      "sources": [
+        {
+          "sourceName": "Holiday Pix area",
+          "notes": "Released December 11, 2026. 150,000 Gingerbread in the Holiday Pix area.",
+          "petRarity": "Legendary",
+          "status": "release",
+          "released": "Dec 11, 2026"
+        }
+      ]
+    },
+    {
+      "slug": "snowshoe-hare",
+      "sources": [
+        {
+          "sourceName": "Holiday Pix area",
+          "notes": "Released December 11, 2026. 30,000 Gingerbread in the Holiday Pix area.",
+          "petRarity": "Rare",
+          "status": "release",
+          "released": "Dec 11, 2026"
+        }
+      ]
+    },
+    {
+      "slug": "pom-pom-lemming",
+      "sources": [
+        {
+          "sourceName": "Holiday Pix area",
+          "notes": "Released December 11, 2026. 14,000 Gingerbread in the Holiday Pix area.",
+          "petRarity": "Uncommon",
+          "status": "release",
+          "released": "Dec 11, 2026"
+        }
+      ]
+    },
+    {
+      "slug": "thunderfisher",
+      "sources": [
+        {
+          "sourceName": "Lightning Dimension lure",
+          "notes": "Released November 6, 2026. Use either new bait in a lure for a 10% pet reward chance after two hours. Each bait costs 3 Lightning Bottles in Bore's Cave. The Lightning Dimension is permanent.",
+          "petRarity": "Rare",
+          "status": "release",
+          "released": "Nov 6, 2026"
+        }
+      ]
+    },
+    {
+      "slug": "electric-hornet",
+      "sources": [
+        {
+          "sourceName": "Lightning Dimension lure",
+          "notes": "Released November 6, 2026. Use either new bait in a lure for a 1.5% pet reward chance after two hours. Each bait costs 3 Lightning Bottles in Bore's Cave. The Lightning Dimension is permanent.",
+          "petRarity": "Ultra-Rare",
+          "status": "release",
+          "released": "Nov 6, 2026"
+        }
+      ]
+    },
+    {
+      "slug": "flash-weasel",
+      "sources": [
+        {
+          "sourceName": "Lightning Dimension lure",
+          "notes": "Released November 6, 2026. Use Storm Chip Cookie Bait in a lure for a 0.1% pet reward chance after two hours. Each bait costs 3 Lightning Bottles in Bore's Cave. The Lightning Dimension is permanent.",
+          "petRarity": "Legendary",
+          "status": "release",
+          "released": "Nov 6, 2026"
+        }
+      ]
+    },
+    {
+      "slug": "pupcicle",
+      "sources": [
+        {
+          "sourceName": "99 Robux by the Slushie Machine",
+          "notes": "Official 2026-11-13 release. 99 Robux by the Slushie Machine.",
+          "petRarity": "Ultra-Rare",
+          "status": "release",
+          "released": "Nov 13, 2026"
+        }
+      ]
+    },
+    {
+      "slug": "strawberry-hatchlings",
+      "sources": [
+        {
+          "sourceName": "1,000 Robux",
+          "notes": "Official 2026-12-05 release. 1,000 Robux.",
+          "petRarity": "Legendary",
+          "status": "release",
+          "released": "Dec 5, 2026"
+        }
+      ]
+    },
+    {
+      "slug": "clockwork-mouse",
+      "sources": [
+        {
+          "sourceName": "4,500 Gingerbread at the Toy Store",
+          "notes": "Official 2026-12-05 release. 4,500 Gingerbread at the Toy Store.",
+          "petRarity": "Common",
+          "status": "release",
+          "released": "Dec 5, 2026"
+        }
+      ]
+    },
+    {
+      "slug": "teddy-bear-friend",
+      "sources": [
+        {
+          "sourceName": "11,000 Gingerbread at the Toy Store",
+          "notes": "Official 2026-12-05 release. 11,000 Gingerbread at the Toy Store.",
+          "petRarity": "Uncommon",
+          "status": "release",
+          "released": "Dec 5, 2026"
+        }
+      ]
+    },
+    {
+      "slug": "ezo-flying-squirrel",
+      "sources": [
+        {
+          "sourceName": "70,000 Gingerbread at the Toy Store",
+          "notes": "Official 2026-12-05 release. 70,000 Gingerbread at the Toy Store.",
+          "petRarity": "Ultra-Rare",
+          "status": "release",
+          "released": "Dec 5, 2026"
         }
       ]
     }

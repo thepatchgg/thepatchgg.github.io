@@ -20,6 +20,7 @@
     "royal-fairytale",
     "gemstone",
     "throwback",
+    "admin-abuse",
     "farm",
     "fossil",
     "fool",
@@ -572,7 +573,7 @@
 
   function localEggAssetUrl(egg) {
     return egg && egg.id && LOCAL_EXACT_EGG_IDS.has(egg.id)
-      ? `/assets/eggs/${egg.id}.${egg.id === "fairytale" ? "png" : "webp"}`
+      ? `/assets/eggs/${egg.id}.${["fairytale", "admin-abuse"].includes(egg.id) ? "png" : "webp"}`
       : "";
   }
 

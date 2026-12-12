@@ -9,14 +9,14 @@
   <meta name="theme-color" content="#08111f">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Adopt Me Neon Calculator | Neon vs Mega Values | The Patch">
-  <meta property="og:description" content="Compare neon and mega Adopt Me values with full potion lanes and cleaner make-versus-buy guidance.">
+  <meta property="og:description" content="Compare neon and mega Adopt Me values with full potion options and cleaner make-versus-buy guidance.">
   <meta property="og:url" content="https://thepatchgg.github.io/neon-calculator.html">
   <meta property="og:site_name" content="The Patch">
   <meta property="og:image" content="https://thepatchgg.github.io/assets/pets/bat-dragon.png">
   <meta property="og:image:alt" content="Bat Dragon featured on The Patch neon calculator">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Adopt Me Neon Calculator | Neon vs Mega Values | The Patch">
-  <meta name="twitter:description" content="Compare neon and mega Adopt Me values with full potion lanes and better build-versus-buy guidance.">
+  <meta name="twitter:description" content="Compare neon and mega Adopt Me values with full potion options and better build-versus-buy guidance.">
   <meta name="twitter:image" content="https://thepatchgg.github.io/assets/pets/bat-dragon.png">
   <meta name="twitter:image:alt" content="Bat Dragon featured on The Patch neon calculator">
   <link rel="canonical" href="https://thepatchgg.github.io/neon-calculator.html">
@@ -49,7 +49,7 @@
         "name": "How are Fly and Ride values handled here?",
         "acceptedAnswer": {
           "@type": "Answer",
-        "text": "The Neon calculator supports No Potion, Fly, Ride, and Fly Ride views so players can compare the most common trade lanes more easily."
+        "text": "The Neon calculator supports No Potion, Fly, Ride, and Fly Ride views so players can compare the most common trade values more easily."
         }
       }
     ]
@@ -86,7 +86,7 @@
     .info-card p { font-size: 13px; color: var(--text-muted); line-height: 1.7; margin: 0; }
     @media (max-width: 760px) { .nc-layout { grid-template-columns: 1fr; } }
   </style>
-  <script src="/assets/js/patch-ribbon.js"></script>
+  <script src="/assets/js/patch-ribbon.js?v=20261212b"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-KXQR564341"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -106,7 +106,6 @@
         <a href="/articles/adopt-me-egg-guide.html">Egg Guide</a>
         <a href="/pet-value-calculator.html">Trade Calc</a>
         <a href="/neon-calculator.html" class="active">Neon Calc</a>
-        <a href="/trading-forum.html">Trading Board</a>
         <a href="/adopt-me.html">All Guides</a>
       </nav>
       <a href="https://thepatchgg.substack.com" class="header-cta" target="_blank" rel="noopener">Subscribe Free</a>
@@ -119,7 +118,7 @@
       <a href="/" style="color:var(--text-muted);">Home</a> <span style="opacity:.4;margin:0 4px;">/</span> Neon Calculator
     </div>
     <h1 style="font-size:clamp(24px,3vw,36px);font-weight:900;letter-spacing:-0.8px;margin-bottom:8px;">Adopt Me Neon Calculator</h1>
-    <p style="font-size:15px;color:var(--text-muted);margin-bottom:0;">The older calculator style is back here too, but the underlying math now reads from the same benchmark value source as the value list and trade calculator.</p>
+    <p style="font-size:15px;color:var(--text-muted);margin-bottom:0;">Compare the cost of regular pets with a finished Neon or Mega Neon.</p>
   </div>
 
   <div class="nc-layout" data-tool-name="neon-calculator">
@@ -127,7 +126,7 @@
       <div class="nc-panel">
         <div class="nc-panel-header"><div class="nc-panel-title">Build target</div></div>
         <div class="nc-panel-body">
-          <label class="nc-label" for="petSelect">Select benchmark pet</label>
+          <label class="nc-label" for="petSelect">Select a pet</label>
           <select class="nc-select" id="petSelect"></select>
           <label class="nc-label">Target</label>
           <div class="nc-btn-grid" id="targetButtons">
@@ -144,47 +143,13 @@
         </div>
       </div>
 
-      <div class="info-card">
-        <h3>How to use this page</h3>
-        <p>Choose the pet, choose whether you are comparing a Neon or Mega, and then decide whether you are building from a No Potion, Fly, Ride, or Fly Ride lane. The result shows component cost, direct finished value, and the estimated aging burden.</p>
-      </div>
-
-      <div class="info-card">
-        <h3>How potion estimates work</h3>
-      <p>Use this calculator to compare No Potion, Fly, Ride, and Fly Ride lanes while you decide whether to build or buy a Neon.</p>
-      </div>
     </div>
 
     <div id="resultArea">
       <div class="result-card">
-        <div class="result-header"><div class="result-title">Loading benchmark pet...</div></div>
+        <div class="result-header"><div class="result-title">Loading pet...</div></div>
       <div class="result-body" style="font-size:13px;color:var(--text-muted);">Loading calculator data...</div>
       </div>
-    </div>
-  </div>
-
-  <div style="max-width:960px;margin:0 auto;padding:0 20px 64px;">
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;">
-      <a href="/pet-value-calculator.html" style="display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;text-decoration:none;">
-        <div style="font-size:24px;margin-bottom:8px;">&#128290;</div>
-        <div style="font-size:14px;font-weight:700;color:var(--text);margin-bottom:4px;">Trade Calculator</div>
-        <div style="font-size:12px;color:var(--am);">Check full trades &#8594;</div>
-      </a>
-      <a href="/articles/adopt-me-pet-value-list-2026.html" style="display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;text-decoration:none;">
-        <div style="font-size:24px;margin-bottom:8px;">&#128202;</div>
-        <div style="font-size:14px;font-weight:700;color:var(--text);margin-bottom:4px;">Pet Value List</div>
-        <div style="font-size:12px;color:var(--am);">Open live values &#8594;</div>
-      </a>
-      <a href="/articles/adopt-me-trading-guide-2026.html" style="display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;text-decoration:none;">
-        <div style="font-size:24px;margin-bottom:8px;">&#128214;</div>
-        <div style="font-size:14px;font-weight:700;color:var(--text);margin-bottom:4px;">Trading Guide</div>
-        <div style="font-size:12px;color:var(--am);">Learn the basics &#8594;</div>
-      </a>
-      <a href="/privacy.html" style="display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;text-decoration:none;">
-        <div style="font-size:24px;margin-bottom:8px;">P</div>
-        <div style="font-size:14px;font-weight:700;color:var(--text);margin-bottom:4px;">Privacy</div>
-        <div style="font-size:12px;color:var(--am);">View policy &#8594;</div>
-      </a>
     </div>
   </div>
 
@@ -201,7 +166,7 @@
     </div>
   </footer>
 
-  <script src="/assets/js/adopt-values.js"></script>
+  <script src="/assets/js/adopt-values.js?v=20261212b"></script>
   <script src="/assets/js/adopt-analytics.js"></script>
   <script>
     const state = { payload: null, petSlug: "bat-dragon", target: "neon", lane: "fr" };
@@ -218,74 +183,48 @@
       return "Fly Ride";
     }
 
-    function getComponentPair(pet) {
-      return {
-        noPotion: window.ThePatchValues.getVariantValue(pet, "noPotion"),
-        fr: window.ThePatchValues.getVariantValue(pet, "default")
-      };
-    }
-
-    function getFinishedPair(pet) {
-      if (state.target === "neon") {
-        return {
-          noPotion: window.ThePatchValues.getVariantValue(pet, "neonNoPotion"),
-          fr: window.ThePatchValues.getVariantValue(pet, "neon")
-        };
-      }
-
-      return {
-        noPotion: window.ThePatchValues.getVariantValue(pet, "megaNoPotion"),
-        fr: window.ThePatchValues.getVariantValue(pet, "mega")
-      };
-    }
-
-    function getLaneValue(pair) {
-      if (state.lane === "noPotion") return pair.noPotion;
-      if (state.lane === "fly" || state.lane === "ride") return midpoint(pair.noPotion, pair.fr);
-      return pair.fr;
+    function price(pet, stage) {
+      const lane = state.lane;
+      const variant = stage ? stage + (lane === "fr" ? "" : lane[0].toUpperCase() + lane.slice(1))
+        : lane === "fr" ? "default" : lane;
+      return pet.values[variant];
     }
 
     function renderVisual(slug) {
       if (state.target === "neon") {
-        return `<div class="neon-visual">${Array.from({ length: 4 }).map(() => `<div class="pet-circle filled"><img src="/assets/pets/${slug}.png" alt=""></div>`).join("")}<div class="neon-arrow">&#8594;</div><div class="pet-circle filled"><img src="/assets/pets/${slug}.png" alt=""></div></div>`;
+        return `<div class="neon-visual">${Array.from({ length: 4 }).map(() => `<div class="pet-circle filled"><img src="${state.payload.petIndex[slug].image}" alt=""></div>`).join("")}<div class="neon-arrow">&#8594;</div><div class="pet-circle filled"><img src="${state.payload.petIndex[slug].image}" alt=""></div></div>`;
       }
-      return `<div class="neon-visual">${Array.from({ length: 4 }).map(() => `<div class="pet-circle filled"><img src="/assets/pets/${slug}.png" alt=""></div>`).join("")}<div class="neon-arrow">&#8595;</div>${Array.from({ length: 4 }).map(() => `<div class="pet-circle filled"><img src="/assets/pets/${slug}.png" alt=""></div>`).join("")}</div>`;
+      return `<div class="neon-visual">${Array.from({ length: 4 }).map(() => `<div class="pet-circle filled"><img src="${state.payload.petIndex[slug].image}" alt=""></div>`).join("")}<div class="neon-arrow">&#8595;</div>${Array.from({ length: 4 }).map(() => `<div class="pet-circle filled"><img src="${state.payload.petIndex[slug].image}" alt=""></div>`).join("")}</div>`;
     }
 
     function renderResult() {
       const pet = state.payload.petIndex[state.petSlug];
       const needed = state.target === "mega" ? 16 : 4;
-      const sourceValue = getLaneValue(getComponentPair(pet));
-      const directValue = getLaneValue(getFinishedPair(pet));
+      const sourceValue = price(pet, "");
+      const directValue = price(pet, state.target);
       const componentCost = sourceValue * needed;
       const delta = directValue - componentCost;
       const ageHours = (ageHoursByRarity[pet.rarity] || 6) * needed;
       const verdictClass = delta >= 0 ? "make" : "buy";
-      const verdictTitle = delta >= 0 ? "Building adds value on the benchmark board" : "Buying direct is cleaner on the benchmark board";
-      const potionNote = state.lane === "fly" || state.lane === "ride"
-        ? ` ${getPotionLabel()} uses a midpoint estimate between No Potion and Fly Ride benchmark lanes.`
-        : "";
-      const verdictBody = delta >= 0
-        ? `The finished ${state.target} benchmarks about ${window.ThePatchValues.formatValue(delta)} above the cost of the components. The main tradeoff is time: this route asks for roughly ${ageHours} hours of aging work.${potionNote}`
-        : `The components benchmark about ${window.ThePatchValues.formatValue(Math.abs(delta))} above the finished ${state.target}. Unless you already own most of the pieces, buying direct is usually the cleaner move.${potionNote}`;
+      const verdictTitle = delta === 0 ? "Equal value" : delta > 0 ? "Making it costs less" : "Trading for it costs less";
+      const verdictBody = "Difference of " + window.ThePatchValues.formatValue(Math.abs(delta)) + " points, assuming all pets have the selected potions.";
 
       document.getElementById("resultArea").innerHTML = `
         <div class="result-card">
           <div class="result-header"><div class="result-title">${pet.name} ${state.target === "mega" ? "Mega Neon" : "Neon"} plan</div></div>
           <div class="result-body">
             <div class="result-hero">
-              <img class="result-avatar" src="/assets/pets/${pet.slug}.png" alt="${pet.name}">
+              <img class="result-avatar" src="${pet.image}" alt="${pet.name}">
               <div>
                 <div style="font-size:16px;font-weight:800;color:var(--text);">${pet.name}</div>
-                <div class="result-sub">${pet.segment} &#183; ${pet.demand} demand &#183; ${pet.trend}</div>
+                <div class="result-sub">${pet.rarity}</div>
               </div>
             </div>
             ${renderVisual(pet.slug)}
             <div class="result-stat"><span>Pets required</span><strong>${needed}</strong></div>
-            <div class="result-stat"><span>Potion lane</span><strong>${getPotionLabel()}</strong></div>
-            <div class="result-stat"><span>Acquire components</span><strong>${window.ThePatchValues.formatValue(componentCost)}</strong></div>
+            <div class="result-stat"><span>Potions</span><strong>${getPotionLabel()}</strong></div>
+            <div class="result-stat"><span>Regular pets</span><strong>${window.ThePatchValues.formatValue(componentCost)}</strong></div>
             <div class="result-stat"><span>Finished ${state.target}</span><strong>${window.ThePatchValues.formatValue(directValue)}</strong></div>
-            <div class="result-stat"><span>Estimated aging time</span><strong>${ageHours}h</strong></div>
             <div class="verdict-box ${verdictClass}"><strong style="display:block;color:var(--text);margin-bottom:6px;">${verdictTitle}</strong>${verdictBody}</div>
           </div>
         </div>
@@ -294,6 +233,25 @@
 
     async function boot() {
       state.payload = await window.ThePatchValues.loadAdoptValues();
+      const response = await fetch("/data/adopt-me-calculator-overrides.json", {cache:"no-store"});
+      if (!response.ok) throw new Error("Pet prices unavailable");
+      const extra = (await response.json()).pets;
+      for (const pet of state.payload.pets) pet.image = "/assets/pets/" + pet.slug + ".png";
+      for (const pet of extra) {
+        if (!pet.values.neon.noPotion || !pet.values.default.noPotion || state.payload.petIndex[pet.slug]) continue;
+        const values = {};
+        for (const [stage, variants] of Object.entries(pet.values)) {
+          for (const [potion, value] of Object.entries(variants)) {
+            const key = stage === "default" ? (potion === "flyRide" ? "default" : potion)
+              : stage + (potion === "flyRide" ? "" : potion[0].toUpperCase() + potion.slice(1));
+            values[key] = value;
+          }
+        }
+        const entry = {...pet, values, rarity: ({c:"Common",u:"Uncommon",r:"Rare",ur:"Ultra-Rare",l:"Legendary"})[pet.rarity] || pet.rarity};
+        state.payload.petIndex[pet.slug] = entry;
+        state.payload.pets.push(entry);
+      }
+      state.payload.pets.sort((a,b) => a.name.localeCompare(b.name));
       const select = document.getElementById("petSelect");
       select.innerHTML = state.payload.pets.map((pet) => `<option value="${pet.slug}">${pet.name}</option>`).join("");
       select.value = state.petSlug;

@@ -42,7 +42,7 @@
       ]
     }
   </script>
-  <script src="/assets/js/patch-ribbon.js"></script>
+  <script src="/assets/js/patch-ribbon.js?v=20261212b"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-KXQR564341"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -78,19 +78,16 @@
             <span>Pet value library</span>
           </nav>
           <div class="eyebrow">Pet library</div>
-          <h1>The fastest way to browse every live pet page on The Patch.</h1>
+          <h1>Adopt Me pet values</h1>
           <p>
-            This directory brings the full Patch pet-page library together in one place so players can move between
-            benchmark anchors, current calculator-backed pages, revisit recent views, and jump from a pet page straight
-            into calculators or movers.
-          </p>
+            Search the collection, compare pet values or revisit a pet you viewed recently.</p>
           <div class="cta-row">
             <a class="button primary" href="/articles/adopt-me-pet-value-list-2026.html">Open full value list</a>
             <a class="button secondary" href="/pet-value-calculator.html">Compare a trade</a>
           </div>
         </div>
         <aside class="hero-panel detail-hero-panel">
-          <p class="helper">Library rules</p>
+          <p class="helper">Your library</p>
           <ul class="signal-list">
             <li><span>Tracked pet value pages</span><span class="tone tone-strong" id="library-count">Loading</span></li>
             <li><span>Recent views saved in this browser</span><span class="tone tone-strong">Retention</span></li>
@@ -127,9 +124,9 @@
             <span>Filter page type</span>
             <select id="library-type">
               <option value="all">All page types</option>
-              <option value="Benchmark anchor">Benchmark anchors</option>
+              <option value="Featured pet">Featured pets</option>
               <option value="Current guide">Current guides</option>
-              <option value="Reference lane">Reference lanes</option>
+              <option value="Reference lane">Other pets</option>
             </select>
           </label>
           <label>
@@ -168,14 +165,14 @@
     </div>
   </footer>
 
-  <script src="/assets/js/adopt-values.js"></script>
+  <script src="/assets/js/adopt-values.js?v=20261212b"></script>
   <script src="/assets/js/adopt-retention.js"></script>
   <script src="/assets/js/adopt-analytics.js"></script>
   <script>
     const PET_PAGE_DATA_PATH = "/data/adopt-me-pet-pages.json";
     const NEW_PET_VALUE_PATH = "/data/adopt-me-new-pet-overrides.json";
     const toneMap = {
-      "Benchmark anchor": "tone-strong",
+      "Featured pet": "tone-strong",
       "Current guide": "tone-high",
       "Reference lane": "tone-medium",
       Rising: "tone-rising",
@@ -230,7 +227,7 @@
           </div>
           <p>${pet.notes}</p>
           <div class="card-actions">
-            <span class="value-tag">${pet.values ? window.ThePatchValues.formatValue(pet.values.default) : "Value pending"}</span>
+            <span class="value-tag">${pet.values ? (pet.values.default ? window.ThePatchValues.formatValue(pet.values.default) : "Not tradable") : "No estimate"}</span>
             <a class="pill-link" href="/pets/${pet.slug}.html">Open pet page</a>
           </div>
         </article>
@@ -280,7 +277,7 @@
       document.getElementById("library-headline").textContent = `${pets.length} pet pages match this filter`;
       document.getElementById("library-count").textContent = String(libraryState.payload.pets.length);
       document.getElementById("library-note").textContent =
-        `${libraryState.payload.counts.benchmark} benchmark anchors, ${libraryState.payload.counts.currentGuide} current guides, and ${libraryState.payload.counts.referenceLane} reference lanes are live in the library.`;
+        `${libraryState.payload.counts.benchmark} featured pets, ${libraryState.payload.counts.currentGuide} current guides, and ${libraryState.payload.counts.referenceLane} other pets.`;
 
       if (!pets.length) {
         target.innerHTML = `

@@ -132,7 +132,7 @@
       "name": "African Wild Dog",
       "rarity": "ur",
       "image": "/assets/pets/african-wild-dog.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "albatross",
@@ -160,14 +160,14 @@
       "name": "Albino Monkey",
       "rarity": "l",
       "image": "/assets/pets/albino-monkey.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "alicorn",
       "name": "Alicorn",
       "rarity": "l",
       "image": "/assets/pets/alicorn.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "alley-cat",
@@ -181,7 +181,7 @@
       "name": "Alpaca",
       "rarity": "ur",
       "image": "/assets/pets/alpaca.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "amami-rabbit",
@@ -279,7 +279,7 @@
       "name": "Arctic Fox",
       "rarity": "ur",
       "image": "/assets/pets/arctic-fox.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "arctic-hare",
@@ -398,7 +398,7 @@
       "name": "Balloon Unicorn",
       "rarity": "l",
       "image": "/assets/pets/balloon-unicorn.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "banded-palm-civet",
@@ -545,7 +545,7 @@
       "name": "Black Panther",
       "rarity": "u",
       "image": "/assets/pets/black-panther.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "black-rhino",
@@ -580,7 +580,7 @@
       "name": "Black-Chested Pheasant",
       "rarity": "l",
       "image": "/assets/pets/black-chested-pheasant.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "black-footed-ferret",
@@ -629,7 +629,7 @@
       "name": "Blue Dog",
       "rarity": "u",
       "image": "/assets/pets/blue-dog.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "blue-jay-pet",
@@ -678,7 +678,7 @@
       "name": "Border Collie",
       "rarity": "r",
       "image": "/assets/pets/border-collie.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "borhyaena-gigantica",
@@ -699,7 +699,7 @@
       "name": "Brown Bear",
       "rarity": "r",
       "image": "/assets/pets/brown-bear.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "brown-springer-spaniel",
@@ -762,14 +762,15 @@
       "name": "Burtaur",
       "rarity": "c",
       "image": "/assets/pets/burtaur.png",
-      "benchmark": false
+      "benchmark": false,
+      "tradable": false
     },
     {
       "slug": "bush-elephant",
       "name": "Bush Elephant",
       "rarity": "l",
       "image": "/assets/pets/bush-elephant.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "business-monkey-pet",
@@ -783,14 +784,14 @@
       "name": "Cabbit",
       "rarity": "ur",
       "image": "/assets/pets/cabbit.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "cactus-friend",
       "name": "Cactus Friend",
       "rarity": "l",
       "image": "/assets/pets/cactus-friend.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "caelum-cervi",
@@ -832,7 +833,7 @@
       "name": "Candicorn",
       "rarity": "l",
       "image": "/assets/pets/candicorn.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "candy-cane-snail",
@@ -853,7 +854,7 @@
       "name": "Candyfloss Chick",
       "rarity": "l",
       "image": "/assets/pets/candyfloss-chick.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "capricorn",
@@ -874,7 +875,7 @@
       "name": "Capybara",
       "rarity": "u",
       "image": "/assets/pets/capybara.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "cassowary",
@@ -902,7 +903,7 @@
       "name": "Caterpillar",
       "rarity": "ur",
       "image": "/assets/pets/caterpillar.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "catte",
@@ -923,7 +924,7 @@
       "name": "Cerberus",
       "rarity": "l",
       "image": "/assets/pets/cerberus.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "chameleon",
@@ -979,7 +980,7 @@
       "name": "Chicken",
       "rarity": "c",
       "image": "/assets/pets/chicken.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "chilling-spider",
@@ -1025,7 +1026,7 @@
     },
     {
       "slug": "chocolate-guinea-pig",
-      "name": "Chocolate Guinea Pig",
+      "name": "Chocolate Dutch Guinea Pig",
       "rarity": "ur",
       "image": "/assets/pets/chocolate-guinea-pig.png",
       "benchmark": false
@@ -1203,7 +1204,7 @@
       "name": "Crocodile",
       "rarity": "ur",
       "image": "/assets/pets/crocodile.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "crow",
@@ -1217,7 +1218,7 @@
       "name": "Cryptid",
       "rarity": "l",
       "image": "/assets/pets/cryptid.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "cuddly-candle",
@@ -1231,7 +1232,7 @@
       "name": "Cupid Dragon",
       "rarity": "l",
       "image": "/assets/pets/cupid-dragon.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "cute-a-cabra",
@@ -1301,7 +1302,7 @@
       "name": "Diamond Butterfly",
       "rarity": "l",
       "image": "/assets/pets/diamond-butterfly.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "diamond-dragon",
@@ -1420,7 +1421,7 @@
       "name": "Dodo",
       "rarity": "l",
       "image": "/assets/pets/dodo.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "dog",
@@ -1483,7 +1484,7 @@
       "name": "Dragonfruit Fox",
       "rarity": "l",
       "image": "/assets/pets/dragonfruit-fox-pet.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "drake",
@@ -1560,7 +1561,7 @@
       "name": "Elephant",
       "rarity": "r",
       "image": "/assets/pets/elephant.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "emberlight",
@@ -1644,7 +1645,7 @@
       "name": "Fairy Bat Dragon",
       "rarity": "l",
       "image": "/assets/pets/fairy-bat-dragon.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "fallow-deer",
@@ -1679,7 +1680,7 @@
       "name": "Field Mouse",
       "rarity": "l",
       "image": "/assets/pets/field-mouse.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "fire-foal",
@@ -1735,7 +1736,7 @@
       "name": "Flamingo",
       "rarity": "ur",
       "image": "/assets/pets/flamingo.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "flash-weasel",
@@ -1819,7 +1820,7 @@
       "name": "Frost Fury",
       "rarity": "l",
       "image": "/assets/pets/frost-fury-pet.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "frost-phoenix",
@@ -1833,14 +1834,14 @@
       "name": "Frost Unicorn",
       "rarity": "l",
       "image": "/assets/pets/frost-unicorn.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "frostbite-bear",
       "name": "Frostbite Bear",
       "rarity": "l",
       "image": "/assets/pets/frostbite-bear.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "frostbite-cub",
@@ -1973,7 +1974,7 @@
       "name": "Giant Panda",
       "rarity": "l",
       "image": "/assets/pets/giant-panda.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "gibbon",
@@ -2092,7 +2093,7 @@
       "name": "Goat",
       "rarity": "ur",
       "image": "/assets/pets/goat.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "gold-mahi-mahi",
@@ -2169,7 +2170,7 @@
       "name": "Golden Penguin",
       "rarity": "l",
       "image": "/assets/pets/golden-penguin.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "golden-rat",
@@ -2218,7 +2219,7 @@
       "name": "Goose",
       "rarity": "r",
       "image": "/assets/pets/goose.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "gorilla",
@@ -2274,7 +2275,7 @@
       "name": "Griffin",
       "rarity": "l",
       "image": "/assets/pets/griffin.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "grim-dragon",
@@ -2330,7 +2331,7 @@
       "name": "Haetae",
       "rarity": "l",
       "image": "/assets/pets/haetae.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "haetyphoon",
@@ -2505,14 +2506,14 @@
       "name": "Horse",
       "rarity": "ur",
       "image": "/assets/pets/horse.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "hot-doggo",
       "name": "Hot Doggo",
       "rarity": "l",
       "image": "/assets/pets/hot-doggo.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "humbug",
@@ -2554,7 +2555,7 @@
       "name": "Hyena",
       "rarity": "r",
       "image": "/assets/pets/hyena.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "ibex",
@@ -2652,7 +2653,7 @@
       "name": "Irish Water Spaniel",
       "rarity": "ur",
       "image": "/assets/pets/irish-water-spaniel.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "island-tarsier",
@@ -2673,14 +2674,14 @@
       "name": "Jekyll Hydra",
       "rarity": "l",
       "image": "/assets/pets/jekyll-hydra.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "jellyfish",
       "name": "Jellyfish",
       "rarity": "ur",
       "image": "/assets/pets/jellyfish.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "jester-dragon",
@@ -2792,7 +2793,7 @@
       "name": "King Bee",
       "rarity": "l",
       "image": "/assets/pets/king-bee.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "king-penguin",
@@ -2813,7 +2814,7 @@
       "name": "Kitsune",
       "rarity": "l",
       "image": "/assets/pets/kitsune.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "kitty-bat",
@@ -2834,7 +2835,7 @@
       "name": "Koala",
       "rarity": "ur",
       "image": "/assets/pets/koala.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "koi-carp",
@@ -2911,7 +2912,7 @@
       "name": "Lavender Dragon",
       "rarity": "l",
       "image": "/assets/pets/lavender-dragon.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "leopard-cat",
@@ -2946,14 +2947,14 @@
       "name": "Lion",
       "rarity": "ur",
       "image": "/assets/pets/lion.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "lion-cub",
       "name": "Lion Cub",
       "rarity": "ur",
       "image": "/assets/pets/lion-cub.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "lionfish",
@@ -2971,7 +2972,7 @@
     },
     {
       "slug": "llama",
-      "name": "Lloma",
+      "name": "Llama",
       "rarity": "ur",
       "image": "/assets/pets/llama.png",
       "benchmark": false
@@ -3170,7 +3171,7 @@
       "name": "Mermicorn",
       "rarity": "l",
       "image": "/assets/pets/mermicorn.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "merry-mistletroll",
@@ -3198,7 +3199,8 @@
       "name": "MFR Sandwich",
       "rarity": "c",
       "image": "/assets/pets/mfr-sandwich.png",
-      "benchmark": false
+      "benchmark": false,
+      "tradable": false
     },
     {
       "slug": "midnight-dragon",
@@ -3219,7 +3221,7 @@
       "name": "Mini Pig",
       "rarity": "ur",
       "image": "/assets/pets/mini-pig.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "mini-schnauzer",
@@ -3282,7 +3284,7 @@
       "name": "Monkey King",
       "rarity": "l",
       "image": "/assets/pets/monkey-king-pet.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "moon-rabbit",
@@ -3478,7 +3480,7 @@
       "name": "Octopus",
       "rarity": "l",
       "image": "/assets/pets/octopus.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "officer-gibbon",
@@ -3534,7 +3536,7 @@
       "name": "Orchid Butterfly",
       "rarity": "l",
       "image": "/assets/pets/orchid-butterfly.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "ornate-horned-frog",
@@ -3576,7 +3578,7 @@
       "name": "Owlbear",
       "rarity": "l",
       "image": "/assets/pets/owlbear.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "ox",
@@ -3611,7 +3613,7 @@
       "name": "Papa Moose",
       "rarity": "l",
       "image": "/assets/pets/papa-moose.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "parakeet",
@@ -3674,7 +3676,7 @@
       "name": "Pelican",
       "rarity": "ur",
       "image": "/assets/pets/pelican.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "penguin",
@@ -3688,7 +3690,7 @@
       "name": "Peppermint Penguin",
       "rarity": "ur",
       "image": "/assets/pets/peppermint-penguin.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "peregrine-falcon",
@@ -3709,7 +3711,8 @@
       "name": "Pet Rock",
       "rarity": "u",
       "image": "/assets/pets/pet-rock.png",
-      "benchmark": false
+      "benchmark": false,
+      "tradable": false
     },
     {
       "slug": "phantom-dragon",
@@ -3723,14 +3726,14 @@
       "name": "Phoenix",
       "rarity": "l",
       "image": "/assets/pets/phoenix-pet.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "pig",
       "name": "Pig",
       "rarity": "r",
       "image": "/assets/pets/pig.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "pine-marten",
@@ -3758,7 +3761,7 @@
       "name": "Pink Cat",
       "rarity": "u",
       "image": "/assets/pets/pink-cat.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "pinkypillar",
@@ -3800,7 +3803,7 @@
       "name": "Platypus",
       "rarity": "ur",
       "image": "/assets/pets/platypus.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "poison-dart-frog",
@@ -3814,7 +3817,7 @@
       "name": "Polar Bear",
       "rarity": "r",
       "image": "/assets/pets/polar-bear.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "pomeranian",
@@ -3842,7 +3845,8 @@
       "name": "Practice Dog",
       "rarity": "c",
       "image": "/assets/pets/practice-dog.png",
-      "benchmark": false
+      "benchmark": false,
+      "tradable": false
     },
     {
       "slug": "praying-mantis-pet",
@@ -3954,7 +3958,8 @@
       "name": "Pumpkin Pet",
       "rarity": "event",
       "image": "/assets/pets/pumpkin-pet.png",
-      "benchmark": false
+      "benchmark": false,
+      "tradable": false
     },
     {
       "slug": "punk-pony",
@@ -3996,7 +4001,7 @@
       "name": "Queen Bee",
       "rarity": "l",
       "image": "/assets/pets/queen-bee.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "quetzalcoatl",
@@ -4091,7 +4096,7 @@
     },
     {
       "slug": "red-guinea-pig",
-      "name": "Red Guinea Pig",
+      "name": "Red Dutch Guinea Pig",
       "rarity": "l",
       "image": "/assets/pets/red-guinea-pig.png",
       "benchmark": false
@@ -4129,7 +4134,7 @@
       "name": "Rhino",
       "rarity": "r",
       "image": "/assets/pets/rhino.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "rhino-beetle",
@@ -4374,7 +4379,8 @@
       "name": "Scoob",
       "rarity": "event",
       "image": "/assets/pets/scoob.png",
-      "benchmark": false
+      "benchmark": false,
+      "tradable": false
     },
     {
       "slug": "scorching-kaijunior",
@@ -4458,21 +4464,21 @@
       "name": "Shark",
       "rarity": "l",
       "image": "/assets/pets/shark.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "shark-puppy",
       "name": "Shark Puppy",
       "rarity": "l",
       "image": "/assets/pets/shark-puppy.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "sheeeeep",
       "name": "Sheeeeep",
       "rarity": "ur",
       "image": "/assets/pets/sheeeeep.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "shetland-pony-dark-brown",
@@ -4535,14 +4541,14 @@
       "name": "Shrew",
       "rarity": "r",
       "image": "/assets/pets/shrew.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "siamese-cat",
       "name": "Siamese Cat",
       "rarity": "ur",
       "image": "/assets/pets/siamese-cat.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "silly-duck",
@@ -4556,7 +4562,7 @@
       "name": "Silverback Gorilla",
       "rarity": "l",
       "image": "/assets/pets/silverback-gorilla.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "singularity-beetle",
@@ -4577,7 +4583,7 @@
       "name": "Skele-Rex",
       "rarity": "l",
       "image": "/assets/pets/skele-rex.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "skelebat",
@@ -4661,7 +4667,7 @@
       "name": "Snow Owl",
       "rarity": "l",
       "image": "/assets/pets/snow-owl.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "snow-puma",
@@ -4777,7 +4783,7 @@
     },
     {
       "slug": "stingray",
-      "name": "Stingroy",
+      "name": "Stingray",
       "rarity": "c",
       "image": "/assets/pets/stingray.png",
       "benchmark": false
@@ -4801,7 +4807,7 @@
       "name": "Strawberry Shortcake Bat Dragon",
       "rarity": "l",
       "image": "/assets/pets/strawberry-shortcake-bat-dragon.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "strawberry-shortcake-ducky",
@@ -4843,7 +4849,7 @@
       "name": "Sugar Glider",
       "rarity": "l",
       "image": "/assets/pets/sugar-glider.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "summer-walrus",
@@ -4906,7 +4912,7 @@
       "name": "T-Rex",
       "rarity": "l",
       "image": "/assets/pets/t-rex.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "tan-chow-chow",
@@ -5137,7 +5143,7 @@
       "name": "Undead Jousting Horse",
       "rarity": "l",
       "image": "/assets/pets/undead-jousting-horse.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "unicorn",
@@ -5165,7 +5171,7 @@
       "name": "Vampire Dragon",
       "rarity": "l",
       "image": "/assets/pets/vampire-dragon.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "vanilla-penguin",
@@ -5186,11 +5192,11 @@
       "name": "Velocirooster",
       "rarity": "l",
       "image": "/assets/pets/velocirooster.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "vermilion-butterfly",
-      "name": "Vermillion Butterfly",
+      "name": "Vermilion Butterfly",
       "rarity": "ur",
       "image": "/assets/pets/vermilion-butterfly.png",
       "benchmark": false
@@ -5284,7 +5290,7 @@
       "name": "Werewolf",
       "rarity": "l",
       "image": "/assets/pets/werewolf.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "white-amazon",
@@ -5333,7 +5339,7 @@
       "name": "Winged Tiger",
       "rarity": "l",
       "image": "/assets/pets/winged-tiger.png",
-      "benchmark": false
+      "benchmark": true
     },
     {
       "slug": "winter-buck",
@@ -5393,14 +5399,14 @@
     },
     {
       "slug": "wooly-rhino",
-      "name": "Wooly Rhino",
+      "name": "Woolly Rhino",
       "rarity": "ur",
       "image": "/assets/pets/wooly-rhino.png",
       "benchmark": false
     },
     {
       "slug": "wren",
-      "name": "Wron",
+      "name": "Wren",
       "rarity": "r",
       "image": "/assets/pets/wren.png",
       "benchmark": false
@@ -5481,12 +5487,278 @@
       "rarity": "ur",
       "image": "/assets/pets/zombie-wolf.png",
       "benchmark": false
+    },
+    {
+      "name": "2D Doggy",
+      "slug": "2d-doggy",
+      "image": "/assets/pets/2d-doggy.png",
+      "rarity": "l",
+      "benchmark": false
+    },
+    {
+      "name": "Aestus",
+      "slug": "aestus",
+      "image": "/assets/pets/aestus.png",
+      "rarity": "l",
+      "benchmark": false
+    },
+    {
+      "name": "Bee",
+      "slug": "bee",
+      "image": "/assets/pets/bee.png",
+      "rarity": "ur",
+      "benchmark": false
+    },
+    {
+      "name": "Bobageist",
+      "slug": "bobageist",
+      "image": "/assets/pets/bobageist.png",
+      "rarity": "ur",
+      "benchmark": false
+    },
+    {
+      "name": "Bubblegeist",
+      "slug": "bubblegeist",
+      "image": "/assets/pets/bubblegeist.png",
+      "rarity": "l",
+      "benchmark": false
+    },
+    {
+      "name": "Burger Bear",
+      "slug": "burger-bear",
+      "image": "/assets/pets/burger-bear.png",
+      "rarity": "ur",
+      "benchmark": false
+    },
+    {
+      "name": "Caramelgeist",
+      "slug": "caramelgeist",
+      "image": "/assets/pets/caramelgeist.png",
+      "rarity": "u",
+      "benchmark": false
+    },
+    {
+      "name": "Chestnut Glyptodon",
+      "slug": "chestnut-glyptodon",
+      "image": "/assets/pets/chestnut-glyptodon.png",
+      "rarity": "r",
+      "benchmark": false
+    },
+    {
+      "name": "Chihuahua",
+      "slug": "chihuahua",
+      "image": "/assets/pets/chihuahua.png",
+      "rarity": "ur",
+      "benchmark": false
+    },
+    {
+      "name": "Clubtail Dragonfly",
+      "slug": "clubtail-dragonfly",
+      "image": "/assets/pets/clubtail-dragonfly.png",
+      "rarity": "u",
+      "benchmark": false
+    },
+    {
+      "name": "Forest Sprite",
+      "slug": "forest-sprite",
+      "image": "/assets/pets/forest-sprite.png",
+      "rarity": "c",
+      "benchmark": false
+    },
+    {
+      "name": "Gaelic Fae",
+      "slug": "gaelic-fae",
+      "image": "/assets/pets/gaelic-fae.png",
+      "rarity": "ur",
+      "benchmark": false
+    },
+    {
+      "name": "Gecko Ducky",
+      "slug": "gecko-ducky",
+      "image": "/assets/pets/gecko-ducky.png",
+      "rarity": "c",
+      "benchmark": false
+    },
+    {
+      "name": "General Sheepdog",
+      "slug": "general-sheepdog",
+      "image": "/assets/pets/general-sheepdog.png",
+      "rarity": "r",
+      "benchmark": false
+    },
+    {
+      "name": "Irish Setter",
+      "slug": "irish-setter",
+      "image": "/assets/pets/irish-setter.png",
+      "rarity": "u",
+      "benchmark": false
+    },
+    {
+      "name": "Jacobin Pigeon",
+      "slug": "jacobin-pigeon",
+      "image": "/assets/pets/jacobin-pigeon.png",
+      "rarity": "c",
+      "benchmark": false
+    },
+    {
+      "name": "Jumpscare",
+      "slug": "jumpscare",
+      "image": "/assets/pets/jumpscare.png",
+      "rarity": "r",
+      "benchmark": false
+    },
+    {
+      "name": "Kiwi Kiwi",
+      "slug": "kiwi-kiwi",
+      "image": "/assets/pets/kiwi-kiwi.png",
+      "rarity": "l",
+      "benchmark": false
+    },
+    {
+      "name": "Nurse Shark",
+      "slug": "nurse-shark",
+      "image": "/assets/pets/nurse-shark.png",
+      "rarity": "r",
+      "benchmark": false
+    },
+    {
+      "name": "Oakee",
+      "slug": "oakee",
+      "image": "/assets/pets/oakee.png",
+      "rarity": "u",
+      "benchmark": false
+    },
+    {
+      "name": "Oakee Knight",
+      "slug": "oakee-knight",
+      "image": "/assets/pets/oakee-knight.png",
+      "rarity": "ur",
+      "benchmark": false
+    },
+    {
+      "name": "Oakee Wizard",
+      "slug": "oakee-wizard",
+      "image": "/assets/pets/oakee-wizard.png",
+      "rarity": "l",
+      "benchmark": false
+    },
+    {
+      "name": "Pandaguin Glooptodog",
+      "slug": "pandaguin-glooptodog",
+      "image": "/assets/pets/pandaguin-glooptodog.png",
+      "rarity": "r",
+      "benchmark": false
+    },
+    {
+      "name": "Pilot Gull",
+      "slug": "pilot-gull",
+      "image": "/assets/pets/pilot-gull.png",
+      "rarity": "r",
+      "benchmark": false
+    },
+    {
+      "name": "Rainbow Trout",
+      "slug": "rainbow-trout",
+      "image": "/assets/pets/rainbow-trout.png",
+      "rarity": "ur",
+      "benchmark": false
+    },
+    {
+      "name": "Red Panda Ducky",
+      "slug": "red-panda-ducky",
+      "image": "/assets/pets/red-panda-ducky.png",
+      "rarity": "c",
+      "benchmark": false
+    },
+    {
+      "name": "River Otter",
+      "slug": "river-otter",
+      "image": "/assets/pets/river-otter.png",
+      "rarity": "r",
+      "benchmark": false
+    },
+    {
+      "name": "Ruddy Duck",
+      "slug": "ruddy-duck",
+      "image": "/assets/pets/ruddy-duck.png",
+      "rarity": "r",
+      "benchmark": false
+    },
+    {
+      "name": "S'mores Raccoon",
+      "slug": "smores-raccoon",
+      "image": "/assets/pets/smores-raccoon.png",
+      "rarity": "ur",
+      "benchmark": false
+    },
+    {
+      "name": "Sheepdog Ducky",
+      "slug": "sheepdog-ducky",
+      "image": "/assets/pets/sheepdog-ducky.png",
+      "rarity": "c",
+      "benchmark": false
+    },
+    {
+      "name": "Skelicorn",
+      "slug": "skelicorn",
+      "image": "/assets/pets/skelicorn.png",
+      "rarity": "l",
+      "benchmark": false
+    },
+    {
+      "name": "Solaris",
+      "slug": "solaris",
+      "image": "/assets/pets/solaris.png",
+      "rarity": "l",
+      "benchmark": false
+    },
+    {
+      "name": "Storm Condor",
+      "slug": "storm-condor",
+      "image": "/assets/pets/storm-condor.png",
+      "rarity": "ur",
+      "benchmark": false
+    },
+    {
+      "name": "Strawberry Tortle",
+      "slug": "strawberry-tortle",
+      "image": "/assets/pets/strawberry-tortle.png",
+      "rarity": "l",
+      "benchmark": false
+    },
+    {
+      "name": "Stygian Owl",
+      "slug": "stygian-owl",
+      "image": "/assets/pets/stygian-owl.png",
+      "rarity": "ur",
+      "benchmark": false
+    },
+    {
+      "name": "Sushi Penguin",
+      "slug": "sushi-penguin",
+      "image": "/assets/pets/sushi-penguin.png",
+      "rarity": "l",
+      "benchmark": false
+    },
+    {
+      "name": "Tealwood Monster",
+      "slug": "tealwood-monster",
+      "image": "/assets/pets/tealwood-monster.png",
+      "rarity": "l",
+      "benchmark": false
+    },
+    {
+      "name": "Tuxedo Cat",
+      "slug": "tuxedo-cat",
+      "image": "/assets/pets/tuxedo-cat.png",
+      "rarity": "ur",
+      "benchmark": false
     }
   ],
   "counts": {
-    "total": 783,
-    "verifiedRarity": 783,
+    "total": 821,
+    "verifiedRarity": 821,
     "review": 0,
-    "benchmark": 18
+    "benchmark": 101
   }
 }

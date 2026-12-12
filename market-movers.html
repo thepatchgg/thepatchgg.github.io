@@ -22,7 +22,7 @@
   <link rel="stylesheet" href="/style.css">
   <link rel="stylesheet" href="/assets/css/adopt-tools.css">
   <link rel="stylesheet" href="/assets/css/patch-compat.css">
-  <script src="/assets/js/patch-ribbon.js"></script>
+  <script src="/assets/js/patch-ribbon.js?v=20261212b"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-KXQR564341"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -53,8 +53,8 @@
     <section class="page-hero">
       <div class="shell hero-grid">
         <div class="hero-copy">
-          <div class="eyebrow">Market board beta</div>
-          <h1>See which pets are moving right now.</h1>
+          <div class="eyebrow">Market movers</div>
+          <h1>Compare pet demand and trends.</h1>
           <p>
             Use this page for a faster market read. Instead of scanning the whole table, you can
             focus on risers, steady anchors, and pets that look softer than their popularity suggests.
@@ -107,7 +107,7 @@
         <div class="section-head">
           <div>
             <h2>Rising now</h2>
-            <p class="intro-copy">These benchmark pets have the strongest current upward signal in the shared file.</p>
+            <p class="intro-copy">These benchmark pets have the strongest current upward signal on this list.</p>
           </div>
         </div>
         <div class="card-grid" id="rising-grid"></div>
@@ -152,7 +152,7 @@
     </div>
   </footer>
 
-  <script src="/assets/js/adopt-values.js"></script>
+  <script src="/assets/js/adopt-values.js?v=20261212b"></script>
   <script src="/assets/js/adopt-retention.js"></script>
   <script src="/assets/js/adopt-analytics.js"></script>
   <script>
@@ -260,9 +260,9 @@
           .slice(0, 6);
         const falling = payload.pets.filter((pet) => pet.trend === "Falling").slice(0, 6);
 
-        renderSignalCards(document.getElementById("rising-grid"), rising, "No rising benchmark pets were available in the shared file.");
-        renderSignalCards(document.getElementById("anchor-grid"), anchors, "No stable anchors were available in the shared file.");
-        renderSignalCards(document.getElementById("falling-grid"), falling, "No cooling benchmark pets were available in the shared file.");
+        renderSignalCards(document.getElementById("rising-grid"), rising, "No rising benchmark pets were available on this list.");
+        renderSignalCards(document.getElementById("anchor-grid"), anchors, "No stable anchors were available on this list.");
+        renderSignalCards(document.getElementById("falling-grid"), falling, "No cooling benchmark pets were available on this list.");
         renderWatchlist(payload);
 
         document.getElementById("rising-count").textContent = String(rising.length);

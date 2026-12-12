@@ -18,7 +18,6 @@
     { href: "/pet-value-calculator.html", label: "Trade Calc", active: () => pathname === "/pet-value-calculator.html" || pathname === "/inventory-planner.html" },
     { href: "/neon-calculator.html", label: "Neon Calc", active: () => pathname === "/neon-calculator.html" },
     { href: "/market-movers.html", label: "Movers", active: () => pathname === "/market-movers.html" },
-    { href: "/trading-forum.html", label: "Trading Board", active: () => pathname === "/trading-forum.html" },
     { href: "/adopt-me.html", label: "All Guides", active: () => pathname === "/adopt-me.html" || pathname.startsWith("/articles/") && !pathname.includes("pet-value-list") && !pathname.includes("pet-encyclopedia") && !pathname.includes("egg-guide") }
   ];
 

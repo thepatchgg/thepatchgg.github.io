@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08",
-  "source": "Curated The Patch egg dataset focused on verified benchmark-relevant hatches and major egg metadata.",
+  "updatedAt": "2026-12-12",
+  "source": "Adopt Me directory and release notes, with eggvalues.com December hatch lists and Throwback Egg retirement from Adopt Me Wiki. Individual odds omitted where unconfirmed.",
   "notes": [
     "This file intentionally tracks verified benchmark-relevant hatches instead of claiming every hatchable pet in every historical egg.",
     "Egg value comparisons on the site use only these verified benchmark hatches plus the shared benchmark value ladder."
@@ -259,8 +259,9 @@
       "status": "available",
       "released": "Sep 2025",
       "img": "f/fa/Basic_Egg.png",
-      "notes": "Hooray (Ultra Rare) confirmed in the November 27, 2026 official notes. Individual odds were not published; older pool odds are a dated snapshot, not a current per-pet guarantee.",
-      "benchmarkPets": []
+      "notes": "The ticket egg selection changes. Check the Releaser Stand before spending tickets. Hooray and Kiwi Kiwi are among the possible hatches.",
+      "benchmarkPets": [],
+      "chanceMode": "variable"
     },
     {
       "id": "crystal",
@@ -269,8 +270,9 @@
       "status": "available",
       "released": "Sep 2025",
       "img": "6/6d/Crystal_Egg.png",
-      "notes": "Hooray (Ultra Rare) confirmed in the November 27, 2026 official notes. Individual odds were not published; older pool odds are a dated snapshot, not a current per-pet guarantee.",
-      "benchmarkPets": []
+      "notes": "The ticket egg selection changes. Check the Releaser Stand before spending tickets. Hooray and Kiwi Kiwi are among the possible hatches.",
+      "benchmarkPets": [],
+      "chanceMode": "variable"
     },
     {
       "id": "woodland",
@@ -466,11 +468,13 @@
       "id": "throwback",
       "name": "Throwback Egg",
       "cost": "400 Bucks",
-      "status": "available",
+      "status": "retired",
       "released": "Sep 2026",
       "img": "/assets/eggs/throwback.webp",
-      "notes": "Roblox 20th anniversary egg sold by Eggburt. Adopt Me confirmed Blue Cat and Pink Dog as the two outcomes but did not publish their rarities or individual odds.",
-      "benchmarkPets": []
+      "notes": "The anniversary sale ended on September 28, 2026. Trade for a remaining egg to hatch Blue Cat or Pink Dog.",
+      "benchmarkPets": [],
+      "retired": "Sep 28, 2026",
+      "chanceMode": "variable"
     },
     {
       "id": "zodiac-minion",
@@ -481,6 +485,17 @@
       "img": "/assets/eggs/zodiac-minion.webp",
       "notes": "Full pool is in the egg guide; this subset does not infer benchmark hatch probabilities.",
       "benchmarkPets": []
+    },
+    {
+      "benchmarkPets": [],
+      "id": "admin-abuse",
+      "name": "Admin Abuse Egg",
+      "cost": "Free during select Admin Abuse events",
+      "img": "/assets/eggs/admin-abuse.png",
+      "status": "available",
+      "notes": "Event reward only. Check the event in game to see which rewards are available.",
+      "released": "Mar 2026",
+      "chanceMode": "variable"
     }
   ]
 }

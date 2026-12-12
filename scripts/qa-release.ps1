@@ -232,9 +232,9 @@ if ($auditReport -match "Non-benchmark pets manually resolved: (\d+)") {
 }
 
 $calculatorPage = Read-File "pet-value-calculator.html"
-Assert-Pattern $calculatorPage "pet-value-calculator.html" ('id="tracker-audit-count">{0}<' -f $overrideData.trackerMatchedCount) "Calculator tracker audit count banner out of sync"
-Assert-Pattern $calculatorPage "pet-value-calculator.html" ('id="manual-audit-count">{0}<' -f $overrideData.manualResolvedCount) "Calculator manual audit count banner out of sync"
-Assert-Pattern $calculatorPage "pet-value-calculator.html" ('id="audit-unmatched">{0}<' -f $overrideData.remainingUnmatchedCount) "Calculator unmatched count banner out of sync"
+if ($calculatorPage -match 'id="(tracker-audit-count|manual-audit-count|audit-unmatched)"') { $issues.Add("Internal audit counts visible on calculator") }
+& node (Resolve-PathInRepo "scripts/test-calculator-catalog.cjs")
+if ($LASTEXITCODE -ne 0) { $issues.Add("Calculator price and catalog validation failed") }
 
 if ($catalogData.counts.total -ne @($catalogData.entries).Count) {
   $issues.Add("Pet catalog total does not match entry count: $($catalogData.counts.total) vs $(@($catalogData.entries).Count)")

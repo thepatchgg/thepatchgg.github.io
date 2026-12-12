@@ -1,0 +1,946 @@
+{
+  "date": "2026-12-12",
+  "source": "https://www.adoptmevalues.app/values",
+  "secondary": "https://elvebredd.com/pets/",
+  "rule": "Benchmarks and large moves require matching regular No Potion prices. Other variants and newly listed non-benchmark estimates use the primary tracker. No implied trade guarantees.",
+  "benchmarks": [
+    {
+      "slug": "bat-dragon",
+      "noPotion": 1017,
+      "url": "https://elvebredd.com/pets/bat-dragon",
+      "changed": true
+    },
+    {
+      "slug": "shadow-dragon",
+      "noPotion": 863,
+      "url": "https://elvebredd.com/pets/shadow-dragon",
+      "changed": true
+    },
+    {
+      "slug": "frost-dragon",
+      "noPotion": 339,
+      "url": "https://elvebredd.com/pets/frost-dragon",
+      "changed": true
+    },
+    {
+      "slug": "owl",
+      "noPotion": 251,
+      "url": "https://elvebredd.com/pets/owl",
+      "changed": true
+    },
+    {
+      "slug": "evil-unicorn",
+      "noPotion": 121.5,
+      "url": "https://elvebredd.com/pets/evil-unicorn",
+      "changed": true
+    },
+    {
+      "slug": "dalmatian",
+      "noPotion": 65,
+      "url": "https://elvebredd.com/pets/dalmatian",
+      "changed": true
+    },
+    {
+      "slug": "cow",
+      "noPotion": 39.5,
+      "url": "https://elvebredd.com/pets/cow",
+      "changed": true
+    },
+    {
+      "slug": "turtle",
+      "noPotion": 27.5,
+      "url": "https://elvebredd.com/pets/turtle",
+      "changed": true
+    },
+    {
+      "slug": "chocolate-chip-bat-dragon",
+      "noPotion": 49,
+      "url": "https://elvebredd.com/pets/chocolate-chip-bat-dragon",
+      "changed": true
+    },
+    {
+      "slug": "kangaroo",
+      "noPotion": 20.25,
+      "url": "https://elvebredd.com/pets/kangaroo",
+      "changed": true
+    },
+    {
+      "slug": "unicorn",
+      "noPotion": 0.75,
+      "url": "https://elvebredd.com/pets/unicorn",
+      "changed": false
+    },
+    {
+      "slug": "dragon",
+      "noPotion": 0.14,
+      "url": "https://elvebredd.com/pets/dragon",
+      "changed": true
+    },
+    {
+      "slug": "candicorn",
+      "noPotion": 18.5,
+      "url": "https://elvebredd.com/pets/candicorn",
+      "changed": true
+    },
+    {
+      "slug": "lavender-dragon",
+      "noPotion": 2.5,
+      "url": "https://elvebredd.com/pets/lavender-dragon",
+      "changed": true
+    },
+    {
+      "slug": "queen-bee",
+      "noPotion": 2,
+      "url": "https://elvebredd.com/pets/queen-bee",
+      "changed": true
+    },
+    {
+      "slug": "dodo",
+      "noPotion": 1,
+      "url": "https://elvebredd.com/pets/dodo",
+      "changed": true
+    },
+    {
+      "slug": "octopus",
+      "noPotion": 0.87,
+      "url": "https://elvebredd.com/pets/octopus",
+      "changed": true
+    },
+    {
+      "slug": "cerberus",
+      "noPotion": 1.5,
+      "url": "https://elvebredd.com/pets/cerberus",
+      "changed": false
+    },
+    {
+      "slug": "kitsune",
+      "noPotion": 0.55,
+      "url": "https://elvebredd.com/pets/kitsune",
+      "changed": true
+    },
+    {
+      "slug": "alicorn",
+      "noPotion": 0.11,
+      "url": "https://elvebredd.com/pets/alicorn",
+      "changed": false
+    },
+    {
+      "slug": "griffin",
+      "noPotion": 0.41,
+      "url": "https://elvebredd.com/pets/griffin",
+      "changed": true
+    },
+    {
+      "slug": "koala",
+      "noPotion": 0.28,
+      "url": "https://elvebredd.com/pets/koala",
+      "changed": true
+    },
+    {
+      "slug": "crocodile",
+      "noPotion": 14.75,
+      "url": "https://elvebredd.com/pets/crocodile",
+      "changed": true
+    },
+    {
+      "slug": "lion",
+      "noPotion": 14.75,
+      "url": "https://elvebredd.com/pets/lion",
+      "changed": true
+    },
+    {
+      "slug": "pig",
+      "noPotion": 11,
+      "url": "https://elvebredd.com/pets/pig",
+      "changed": true
+    },
+    {
+      "slug": "pink-cat",
+      "noPotion": 9,
+      "url": "https://elvebredd.com/pets/pink-cat",
+      "changed": true
+    },
+    {
+      "slug": "hyena",
+      "noPotion": 4.25,
+      "url": "https://elvebredd.com/pets/hyena",
+      "changed": false
+    },
+    {
+      "slug": "brown-bear",
+      "noPotion": 4,
+      "url": "https://elvebredd.com/pets/brown-bear",
+      "changed": false
+    },
+    {
+      "slug": "polar-bear",
+      "noPotion": 3.75,
+      "url": "https://elvebredd.com/pets/polar-bear",
+      "changed": true
+    },
+    {
+      "slug": "golden-penguin",
+      "noPotion": 1.8,
+      "url": "https://elvebredd.com/pets/golden-penguin",
+      "changed": true
+    },
+    {
+      "slug": "skele-rex",
+      "noPotion": 1,
+      "url": "https://elvebredd.com/pets/skele-rex",
+      "changed": false
+    },
+    {
+      "slug": "t-rex",
+      "noPotion": 0.89,
+      "url": "https://elvebredd.com/pets/t-rex",
+      "changed": true
+    },
+    {
+      "slug": "snow-owl",
+      "noPotion": 0.75,
+      "url": "https://elvebredd.com/pets/snow-owl",
+      "changed": false
+    },
+    {
+      "slug": "african-wild-dog",
+      "noPotion": 169,
+      "url": "https://elvebredd.com/pets/african-wild-dog",
+      "changed": true
+    },
+    {
+      "slug": "balloon-unicorn",
+      "noPotion": 186,
+      "url": "https://elvebredd.com/pets/balloon-unicorn",
+      "changed": true
+    },
+    {
+      "slug": "giant-panda",
+      "noPotion": 171,
+      "url": "https://elvebredd.com/pets/giant-panda",
+      "changed": true
+    },
+    {
+      "slug": "orchid-butterfly",
+      "noPotion": 108,
+      "url": "https://elvebredd.com/pets/orchid-butterfly",
+      "changed": true
+    },
+    {
+      "slug": "strawberry-shortcake-bat-dragon",
+      "noPotion": 57,
+      "url": "https://elvebredd.com/pets/strawberry-shortcake-bat-dragon",
+      "changed": true
+    },
+    {
+      "slug": "peppermint-penguin",
+      "noPotion": 38,
+      "url": "https://elvebredd.com/pets/peppermint-penguin",
+      "changed": true
+    },
+    {
+      "slug": "caterpillar",
+      "noPotion": 14,
+      "url": "https://elvebredd.com/pets/caterpillar",
+      "changed": true
+    },
+    {
+      "slug": "border-collie",
+      "noPotion": 13.5,
+      "url": "https://elvebredd.com/pets/border-collie",
+      "changed": true
+    },
+    {
+      "slug": "fairy-bat-dragon",
+      "noPotion": 29,
+      "url": "https://elvebredd.com/pets/fairy-bat-dragon",
+      "changed": true
+    },
+    {
+      "slug": "goat",
+      "noPotion": 7,
+      "url": "https://elvebredd.com/pets/goat",
+      "changed": true
+    },
+    {
+      "slug": "field-mouse",
+      "noPotion": 5,
+      "url": "https://elvebredd.com/pets/field-mouse",
+      "changed": true
+    },
+    {
+      "slug": "sugar-glider",
+      "noPotion": 34.5,
+      "url": "https://elvebredd.com/pets/sugar-glider",
+      "changed": true
+    },
+    {
+      "slug": "silverback-gorilla",
+      "noPotion": 7,
+      "url": "https://elvebredd.com/pets/silverback-gorilla",
+      "changed": true
+    },
+    {
+      "slug": "winged-tiger",
+      "noPotion": 13,
+      "url": "https://elvebredd.com/pets/winged-tiger",
+      "changed": true
+    },
+    {
+      "slug": "siamese-cat",
+      "noPotion": 25.5,
+      "url": "https://elvebredd.com/pets/siamese-cat",
+      "changed": true
+    },
+    {
+      "slug": "dragonfruit-fox-pet",
+      "noPotion": 1.5,
+      "url": "https://elvebredd.com/pets/dragonfruit-fox",
+      "changed": true
+    },
+    {
+      "slug": "lion-cub",
+      "noPotion": 7.5,
+      "url": "https://elvebredd.com/pets/lion-cub",
+      "changed": true
+    },
+    {
+      "slug": "irish-water-spaniel",
+      "noPotion": 9.5,
+      "url": "https://elvebredd.com/pets/irish-water-spaniel",
+      "changed": true
+    },
+    {
+      "slug": "vampire-dragon",
+      "noPotion": 8.5,
+      "url": "https://elvebredd.com/pets/vampire-dragon",
+      "changed": true
+    },
+    {
+      "slug": "jellyfish",
+      "noPotion": 11.5,
+      "url": "https://elvebredd.com/pets/jellyfish",
+      "changed": true
+    },
+    {
+      "slug": "owlbear",
+      "noPotion": 5.25,
+      "url": "https://elvebredd.com/pets/owlbear",
+      "changed": true
+    }
+  ],
+  "retained": [
+    "giraffe",
+    "parrot",
+    "crow",
+    "hedgehog",
+    "blazing-lion",
+    "arctic-reindeer",
+    "frost-fury-pet",
+    "arctic-fox",
+    "phoenix-pet",
+    "shark",
+    "king-bee",
+    "capybara",
+    "chicken",
+    "horse",
+    "mini-pig",
+    "monkey-king-pet",
+    "flamingo",
+    "elephant",
+    "albino-monkey",
+    "blue-dog",
+    "platypus",
+    "rhino",
+    "black-panther",
+    "diamond-butterfly",
+    "pelican",
+    "hot-doggo",
+    "goose",
+    "candyfloss-chick",
+    "undead-jousting-horse",
+    "frost-unicorn",
+    "alpaca",
+    "bush-elephant",
+    "cactus-friend",
+    "cryptid",
+    "haetae",
+    "cabbit",
+    "velocirooster",
+    "mermicorn",
+    "jekyll-hydra",
+    "frostbite-bear",
+    "cupid-dragon",
+    "shark-puppy",
+    "werewolf",
+    "sheeeeep",
+    "papa-moose",
+    "black-chested-pheasant",
+    "shrew"
+  ],
+  "added": [
+    {
+      "slug": "reindeer-dragon",
+      "id": "3546",
+      "noPotion": 0.5,
+      "secondary": null
+    },
+    {
+      "slug": "snowshoe-hare",
+      "id": "3547",
+      "noPotion": 0.05,
+      "secondary": null
+    },
+    {
+      "slug": "pom-pom-lemming",
+      "id": "3548",
+      "noPotion": 0.035,
+      "secondary": null
+    },
+    {
+      "slug": "pupcicle",
+      "id": "3538",
+      "noPotion": 0.4,
+      "secondary": 0.4,
+      "url": "https://elvebredd.com/pets/pupcicle"
+    },
+    {
+      "slug": "tilcayo",
+      "id": "3540",
+      "noPotion": 17,
+      "secondary": 18,
+      "url": "https://elvebredd.com/pets/tilcayo"
+    },
+    {
+      "slug": "hooray",
+      "id": "3539",
+      "noPotion": 0.23,
+      "secondary": 0.23,
+      "url": "https://elvebredd.com/pets/hooray"
+    },
+    {
+      "slug": "strawberry-hatchlings",
+      "id": "3542",
+      "noPotion": 12.75,
+      "secondary": 12.75,
+      "url": "https://elvebredd.com/pets/strawberry-hatchlings"
+    },
+    {
+      "slug": "clockwork-mouse",
+      "id": "3544",
+      "noPotion": 0.02,
+      "secondary": 0.02,
+      "url": "https://elvebredd.com/pets/clockwork-mouse"
+    },
+    {
+      "slug": "teddy-bear-friend",
+      "id": "3545",
+      "noPotion": 0.03,
+      "secondary": 0.03,
+      "url": "https://elvebredd.com/pets/teddy-bear-friend"
+    },
+    {
+      "slug": "ezo-flying-squirrel",
+      "id": "3543",
+      "noPotion": 0.08,
+      "secondary": 0.08,
+      "url": "https://elvebredd.com/pets/ezo-flying-squirrel"
+    },
+    {
+      "slug": "chocolate-guinea-pig",
+      "id": "3293",
+      "noPotion": 1.7,
+      "secondary": 1.73,
+      "url": "https://elvebredd.com/pets/chocolate-dutch-guinea-pig"
+    },
+    {
+      "slug": "easter-bunny",
+      "id": "3297",
+      "noPotion": 0.12,
+      "secondary": null
+    },
+    {
+      "slug": "electric-hornet",
+      "id": "3533",
+      "noPotion": 0.1,
+      "secondary": null
+    },
+    {
+      "slug": "flash-weasel",
+      "id": "3535",
+      "noPotion": 2.15,
+      "secondary": 2.5,
+      "url": "https://elvebredd.com/pets/flash-weasel"
+    },
+    {
+      "slug": "red-guinea-pig",
+      "id": "3295",
+      "noPotion": 3.75,
+      "secondary": 3.75,
+      "url": "https://elvebredd.com/pets/red-dutch-guinea-pig"
+    },
+    {
+      "slug": "thunderfisher",
+      "id": "3536",
+      "noPotion": 0.05,
+      "secondary": 0.05,
+      "url": "https://elvebredd.com/pets/thunderfisher"
+    },
+    {
+      "slug": "tortoiseshell-guinea-pig",
+      "id": "3294",
+      "noPotion": 11,
+      "secondary": null
+    },
+    {
+      "slug": "2d-doggy",
+      "id": "3425",
+      "noPotion": 1.25,
+      "secondary": null
+    },
+    {
+      "slug": "aestus",
+      "id": "3403",
+      "noPotion": 2.5,
+      "secondary": null
+    },
+    {
+      "slug": "bee",
+      "id": "127",
+      "noPotion": 0.11,
+      "secondary": null
+    },
+    {
+      "slug": "bobageist",
+      "id": "3517",
+      "noPotion": 0.06,
+      "secondary": null
+    },
+    {
+      "slug": "bubblegeist",
+      "id": "3519",
+      "noPotion": 0.18,
+      "secondary": null
+    },
+    {
+      "slug": "burger-bear",
+      "id": "3414",
+      "noPotion": 0.55,
+      "secondary": null
+    },
+    {
+      "slug": "caramelgeist",
+      "id": "3521",
+      "noPotion": 0.025,
+      "secondary": null
+    },
+    {
+      "slug": "chestnut-glyptodon",
+      "id": "3424",
+      "noPotion": 0.04,
+      "secondary": null
+    },
+    {
+      "slug": "chihuahua",
+      "id": "3437",
+      "noPotion": 0.29,
+      "secondary": null
+    },
+    {
+      "slug": "clubtail-dragonfly",
+      "id": "3405",
+      "noPotion": 0.0225,
+      "secondary": null
+    },
+    {
+      "slug": "forest-sprite",
+      "id": "3422",
+      "noPotion": 0.02,
+      "secondary": null
+    },
+    {
+      "slug": "gaelic-fae",
+      "id": "669",
+      "noPotion": 1.83,
+      "secondary": null
+    },
+    {
+      "slug": "gecko-ducky",
+      "id": "3397",
+      "noPotion": 0.04,
+      "secondary": null
+    },
+    {
+      "slug": "general-sheepdog",
+      "id": "3423",
+      "noPotion": 0.4,
+      "secondary": null
+    },
+    {
+      "slug": "irish-setter",
+      "id": "3411",
+      "noPotion": 0.03,
+      "secondary": null
+    },
+    {
+      "slug": "jacobin-pigeon",
+      "id": "3516",
+      "noPotion": 0.03,
+      "secondary": null
+    },
+    {
+      "slug": "jumpscare",
+      "id": "3514",
+      "noPotion": 0.05,
+      "secondary": null
+    },
+    {
+      "slug": "kiwi-kiwi",
+      "id": "3439",
+      "noPotion": 0.575,
+      "secondary": null
+    },
+    {
+      "slug": "nurse-shark",
+      "id": "3396",
+      "noPotion": 0.05,
+      "secondary": null
+    },
+    {
+      "slug": "oakee",
+      "id": "3418",
+      "noPotion": 0.025,
+      "secondary": null
+    },
+    {
+      "slug": "oakee-knight",
+      "id": "3416",
+      "noPotion": 0.05,
+      "secondary": null
+    },
+    {
+      "slug": "oakee-wizard",
+      "id": "3417",
+      "noPotion": 0.13,
+      "secondary": null
+    },
+    {
+      "slug": "pandaguin-glooptodog",
+      "id": "3532",
+      "noPotion": 0.05,
+      "secondary": null
+    },
+    {
+      "slug": "pilot-gull",
+      "id": "3401",
+      "noPotion": 0.03,
+      "secondary": null
+    },
+    {
+      "slug": "rainbow-trout",
+      "id": "3406",
+      "noPotion": 0.05,
+      "secondary": null
+    },
+    {
+      "slug": "red-panda-ducky",
+      "id": "3379",
+      "noPotion": 0.06,
+      "secondary": null
+    },
+    {
+      "slug": "river-otter",
+      "id": "3410",
+      "noPotion": 0.035,
+      "secondary": null
+    },
+    {
+      "slug": "ruddy-duck",
+      "id": "3421",
+      "noPotion": 0.0275,
+      "secondary": null
+    },
+    {
+      "slug": "smores-raccoon",
+      "id": "3420",
+      "noPotion": 0.97,
+      "secondary": null
+    },
+    {
+      "slug": "sheepdog-ducky",
+      "id": "3402",
+      "noPotion": 0.03,
+      "secondary": null
+    },
+    {
+      "slug": "skelicorn",
+      "id": "3518",
+      "noPotion": 0.14,
+      "secondary": null
+    },
+    {
+      "slug": "solaris",
+      "id": "3404",
+      "noPotion": 2.25,
+      "secondary": null
+    },
+    {
+      "slug": "storm-condor",
+      "id": "3415",
+      "noPotion": 0.06,
+      "secondary": null
+    },
+    {
+      "slug": "strawberry-tortle",
+      "id": "3438",
+      "noPotion": 15,
+      "secondary": null
+    },
+    {
+      "slug": "stygian-owl",
+      "id": "3412",
+      "noPotion": 0.04,
+      "secondary": null
+    },
+    {
+      "slug": "sushi-penguin",
+      "id": "3348",
+      "noPotion": 0.87,
+      "secondary": null
+    },
+    {
+      "slug": "tealwood-monster",
+      "id": "3407",
+      "noPotion": 0.13,
+      "secondary": null
+    },
+    {
+      "slug": "tuxedo-cat",
+      "id": "3435",
+      "noPotion": 0.92,
+      "secondary": null
+    }
+  ],
+  "updated": [
+    {
+      "slug": "arctic-dusk-dragon",
+      "id": "2591",
+      "noPotion": 3.25,
+      "secondary": 3.25,
+      "url": "https://elvebredd.com/pets/arctic-dusk-dragon"
+    },
+    {
+      "slug": "aurora-fox",
+      "id": "206",
+      "noPotion": 4.75,
+      "secondary": 4.75,
+      "url": "https://elvebredd.com/pets/aurora-fox"
+    },
+    {
+      "slug": "christmas-pudding-pup",
+      "id": "28",
+      "noPotion": 3,
+      "secondary": 3,
+      "url": "https://elvebredd.com/pets/christmas-pudding-pup"
+    },
+    {
+      "slug": "copycat",
+      "id": "3524",
+      "noPotion": 6.25,
+      "secondary": 6.25,
+      "url": "https://elvebredd.com/pets/copycat"
+    },
+    {
+      "slug": "count-slothula",
+      "id": "3529",
+      "noPotion": 0.5,
+      "secondary": 0.5,
+      "url": "https://elvebredd.com/pets/count-slothula"
+    },
+    {
+      "slug": "dango-penguins",
+      "id": "2558",
+      "noPotion": 1.25,
+      "secondary": 1.25,
+      "url": "https://elvebredd.com/pets/dango-penguins"
+    },
+    {
+      "slug": "fallow-deer",
+      "id": "250",
+      "noPotion": 5.5,
+      "secondary": 5.5,
+      "url": "https://elvebredd.com/pets/fallow-deer"
+    },
+    {
+      "slug": "haetyphoon",
+      "id": "3534",
+      "noPotion": 2.25,
+      "secondary": 2.25,
+      "url": "https://elvebredd.com/pets/haetyphoon"
+    },
+    {
+      "slug": "honey-badger",
+      "id": "16",
+      "noPotion": 6.75,
+      "secondary": 6.75,
+      "url": "https://elvebredd.com/pets/honey-badger"
+    },
+    {
+      "slug": "husky",
+      "id": "349",
+      "noPotion": 1.65,
+      "secondary": 1.65,
+      "url": "https://elvebredd.com/pets/husky"
+    },
+    {
+      "slug": "ice-golem",
+      "id": "227",
+      "noPotion": 2,
+      "secondary": 2,
+      "url": "https://elvebredd.com/pets/ice-golem"
+    },
+    {
+      "slug": "jester-dragon",
+      "id": "3513",
+      "noPotion": 4.5,
+      "secondary": 4.5,
+      "url": "https://elvebredd.com/pets/jester-dragon"
+    },
+    {
+      "slug": "latte-kitsune",
+      "id": "3077",
+      "noPotion": 2.25,
+      "secondary": 2.25,
+      "url": "https://elvebredd.com/pets/latte-kitsune"
+    },
+    {
+      "slug": "magpie",
+      "id": "2624",
+      "noPotion": 0.04,
+      "secondary": 0.04,
+      "url": "https://elvebredd.com/pets/magpie"
+    },
+    {
+      "slug": "malayan-tapir",
+      "id": "474",
+      "noPotion": 0.21,
+      "secondary": null
+    },
+    {
+      "slug": "mole-pet",
+      "id": "525",
+      "noPotion": 0.05,
+      "secondary": null
+    },
+    {
+      "slug": "mummy-spider",
+      "id": "3515",
+      "noPotion": 0.03,
+      "secondary": 0.03,
+      "url": "https://elvebredd.com/pets/mummy-spider"
+    },
+    {
+      "slug": "munchkin-cat",
+      "id": "2480",
+      "noPotion": 12,
+      "secondary": 12,
+      "url": "https://elvebredd.com/pets/munchkin-cat"
+    },
+    {
+      "slug": "pain-au-chat",
+      "id": "3506",
+      "noPotion": 0.23,
+      "secondary": 0.23,
+      "url": "https://elvebredd.com/pets/pain-au-chat"
+    },
+    {
+      "slug": "praying-mantis-pet",
+      "id": "110",
+      "noPotion": 0.16,
+      "secondary": null
+    },
+    {
+      "slug": "sakura-spirit",
+      "id": "683",
+      "noPotion": 5.5,
+      "secondary": 5.5,
+      "url": "https://elvebredd.com/pets/sakura-spirit"
+    },
+    {
+      "slug": "weevil-pet",
+      "id": "406",
+      "noPotion": 0.04,
+      "secondary": null
+    },
+    {
+      "slug": "yule-log-dog",
+      "id": "297",
+      "noPotion": 1.35,
+      "secondary": 1.35,
+      "url": "https://elvebredd.com/pets/yule-log-dog"
+    }
+  ],
+  "precision": [
+    "ant",
+    "black-rhino",
+    "black-footed-ferret",
+    "bolt",
+    "buffalo",
+    "bunny",
+    "california-condor",
+    "camel",
+    "chocolate-labrador",
+    "cocoadile",
+    "corgi",
+    "crimson-cape",
+    "donkey",
+    "fennec-fox",
+    "galapagos-sea-lion",
+    "ghost",
+    "glyptodon-ducky",
+    "gold-mahi-mahi",
+    "golden-albatross",
+    "golden-king-penguin",
+    "hawk",
+    "humbug",
+    "japanese-snow-fairy",
+    "jiggly-jerboa",
+    "little-lamb",
+    "mexican-wolf",
+    "milk-choco-bunny",
+    "mouse",
+    "ms-muffet",
+    "muskrat",
+    "otter",
+    "pangolin",
+    "pinkypillar",
+    "puma",
+    "rabbit",
+    "red-panda",
+    "robot",
+    "rubber-ducky",
+    "shiba-inu",
+    "shoebill",
+    "snow-cat",
+    "sunflower-friend",
+    "super-saru",
+    "swordfish",
+    "tree-frog",
+    "violet-friend",
+    "white-choco-bunny",
+    "winter-buck"
+  ],
+  "retainedOverrides": [
+    "2d-kitty",
+    "ehecatl",
+    "glacier-kitsune",
+    "naughty-mistletroll",
+    "phantom-dragon",
+    "puffin",
+    "rainbow-dragon",
+    "royal-mistletroll",
+    "ruddy-duck",
+    "tegu",
+    "ti-de-nadal"
+  ]
+}

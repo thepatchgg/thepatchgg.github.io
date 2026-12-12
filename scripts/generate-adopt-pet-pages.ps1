@@ -75,16 +75,8 @@ function Get-RarityLabel([string]$RarityCode) {
 }
 
 function Format-Value([double]$Value) {
-  if ($Value -ge 1000) {
-    return ((("{0:0.#}" -f ($Value / 1000)).TrimEnd("0").TrimEnd(".")) + "K")
-  }
-  if ($Value -eq [math]::Floor($Value)) {
-    return [string][int]$Value
-  }
-  if ($Value -lt 10) {
-    return ("{0:0.00}" -f $Value).TrimEnd("0").TrimEnd(".")
-  }
-  return ("{0:0.0}" -f $Value).TrimEnd("0").TrimEnd(".")
+  return $Value.ToString("0.###", [System.Globalization.CultureInfo]::InvariantCulture)
+
 }
 
 function Get-NumericOrFallback {
@@ -172,8 +164,9 @@ function Get-SourceTypeLabel([string]$SourceName) {
 }
 
 function Get-StatusLabel([string]$Status) {
-  if ([string]::IsNullOrWhiteSpace($Status)) { return "Audit in progress" }
+  if ([string]::IsNullOrWhiteSpace($Status)) { return "Original source" }
   switch ($Status.Trim().ToLowerInvariant()) {
+    "release" { return "At release" }
     "current" { return "Currently available" }
     "available" { return "Currently available" }
     "retired" { return "Retired" }
@@ -207,7 +200,7 @@ function Get-PetRarityBand([object]$SourceEntry, [string]$PetRarity, [int]$Total
   if ($null -eq $chanceMap -or [string]::IsNullOrWhiteSpace($PetRarity)) { return $null }
   $chanceValue = Get-PropertyValue $chanceMap $PetRarity
   if ([string]::IsNullOrWhiteSpace([string]$chanceValue)) { return $null }
-  return "{0} hatch band: {1}" -f $PetRarity, $chanceValue
+  return "{0} tier chance {1}" -f $PetRarity, $chanceValue
 }
 
 function Convert-OriginPetEntry([object]$EggPet) {
@@ -271,19 +264,19 @@ if (-not (Test-Path -LiteralPath $petsDir)) {
   New-Item -ItemType Directory -Path $petsDir | Out-Null
 }
 
-$values = Get-Content -Raw -Path $valuesPath | ConvertFrom-Json
-$profiles = (Get-Content -Raw -Path $profilesPath | ConvertFrom-Json).profiles
-$legacy = Get-Content -Raw -Path $legacyPath | ConvertFrom-Json
-$overrides = Get-Content -Raw -Path $overridesPath | ConvertFrom-Json
-$catalog = Get-Content -Raw -Path $catalogPath | ConvertFrom-Json
-$eggs = (Get-Content -Raw -Path $eggsPath | ConvertFrom-Json).eggs
+$values = Get-Content -Encoding UTF8 -Raw -Path $valuesPath | ConvertFrom-Json
+$profiles = (Get-Content -Encoding UTF8 -Raw -Path $profilesPath | ConvertFrom-Json).profiles
+$legacy = Get-Content -Encoding UTF8 -Raw -Path $legacyPath | ConvertFrom-Json
+$overrides = Get-Content -Encoding UTF8 -Raw -Path $overridesPath | ConvertFrom-Json
+$catalog = Get-Content -Encoding UTF8 -Raw -Path $catalogPath | ConvertFrom-Json
+$eggs = (Get-Content -Encoding UTF8 -Raw -Path $eggsPath | ConvertFrom-Json).eggs
 $originOverrides = if (Test-Path -LiteralPath $originOverridesPath) {
-  (Get-Content -Raw -Path $originOverridesPath | ConvertFrom-Json).pets
+  (Get-Content -Encoding UTF8 -Raw -Path $originOverridesPath | ConvertFrom-Json).pets
 } else {
   @()
 }
 $existingPetPages = if (Test-Path -LiteralPath $petPagesDataPath) {
-  Get-Content -Raw -Path $petPagesDataPath | ConvertFrom-Json
+  Get-Content -Encoding UTF8 -Raw -Path $petPagesDataPath | ConvertFrom-Json
 } else {
   $null
 }
@@ -297,7 +290,7 @@ $toneClass = @{
   "Rising" = "tone-rising"
   "Steady" = "tone-steady"
   "Falling" = "tone-falling"
-  "Benchmark anchor" = "tone-strong"
+  "Featured pet" = "tone-strong"
   "Current guide" = "tone-high"
   "Reference lane" = "tone-medium"
 }
@@ -388,7 +381,7 @@ foreach ($legacyPet in $pagePets) {
         megaNoPotion = [double]$benchmarkPet.values.megaNoPotion
       }
       notes = $benchmarkPet.notes
-      pageLabel = "Benchmark anchor"
+      pageLabel = "Featured pet"
       supportLabel = "$($benchmarkPet.demand) demand"
       supportTone = $benchmarkPet.trend
     }
@@ -405,10 +398,10 @@ foreach ($legacyPet in $pagePets) {
       benchmark = $false
       segment = Get-Segment([double]$vals.default)
       demand = "Reference"
-      trend = "Current lane"
+      trend = "Estimate"
       confidence = "Calculator"
       values = $vals
-      notes = "This page follows the same broad value lane used by the site's calculator for current long-tail trade checks."
+      notes = "Trade values are estimates. Offers vary by server."
       pageLabel = "Current guide"
       supportLabel = Get-Segment([double]$vals.default)
       supportTone = "Current guide"
@@ -426,7 +419,7 @@ foreach ($legacyPet in $pagePets) {
       benchmark = $false
       segment = Get-Segment($legacyValue)
       demand = "Reference"
-      trend = "Current lane"
+      trend = "Estimate"
       confidence = "Calculator"
       values = [ordered]@{
         default = $legacyValue
@@ -533,7 +526,7 @@ foreach ($egg in $eggs) {
       petRarity = $petRarity
       chanceText = [string](Get-CoalescedValue @($petOriginEntry.chance))
       rarityBand = if (-not [string]::IsNullOrWhiteSpace([string]$petOriginEntry.chance)) {
-        "Exact hatch chance: $($petOriginEntry.chance)"
+        "Hatch chance $($petOriginEntry.chance)"
       } else {
         Get-PetRarityBand -SourceEntry $egg -PetRarity $petRarity -TotalPetsInSource $totalPetsInSource
       }
@@ -569,37 +562,6 @@ foreach ($pet in $allPets) {
 
   $relatedPets = @($compareSlugs | ForEach-Object { $petIndex[$_] } | Where-Object { $_ })
   $relatedLabel = Join-Names @($relatedPets | ForEach-Object { $_.name })
-
-  if (-not $profile) {
-    $profile = [pscustomobject]@{
-      summary = if ($pet.source -eq "benchmark") {
-        "$($pet.name) is one of the clearer comparison anchors in the $($pet.segment.ToLowerInvariant()) range because traders keep using it as a practical checkpoint."
-      } else {
-        "$($pet.name) is a useful $($pet.segment.ToLowerInvariant()) reference page for keeping everyday trades grounded in the same lane as the site calculator."
-      }
-      origin = if ($pet.source -eq "benchmark") {
-        "This page works best as an editorial anchor for nearby trades, upgrades, and side-by-side pet comparisons."
-      } else {
-        "This page follows the same broad long-tail value lane used by the site calculator, so it is most helpful as a quick compare point for live trading."
-      }
-      liquidity = switch ($pet.segment) {
-        "High tier" { "$($pet.name) sits high enough on the board that even small gaps matter, so this page is best used before trusting a single headline number." }
-        "Upper mid tier" { "$($pet.name) is a strong compare page when you are weighing better adds, cleaner upgrades, and collector pressure." }
-        "Mid tier" { "$($pet.name) works best as an everyday sanity-check pet rather than a dramatic overpay target." }
-        "Lower mid tier" { "$($pet.name) helps keep smaller bundles grounded when a deal starts leaning too hard on hype." }
-        default { "$($pet.name) is best treated as a low-end compare point when you want weaker adds to stay realistic." }
-      }
-      tradeTip = "Before you move on $($pet.name), compare it against $relatedLabel. Those nearby pages are the fastest way to see whether an offer is really in the right lane."
-      watchReason = switch ($pet.segment) {
-        "High tier" { "Watch this page when you want to see whether a high-ticket pet outside the benchmark set is starting to behave like a true anchor." }
-        "Upper mid tier" { "Watch this page when you want a stronger read on upgrade pets that sit just below the main anchors." }
-        "Mid tier" { "Watch this page when you want a practical read on everyday trades without leaving the Patch pet library." }
-        "Lower mid tier" { "Watch this page when you want to keep mid-sized bundles and side adds grounded in the same lane as the calculator." }
-        default { "Watch this page when you want a cleaner low-end compare point than a generic rarity list can give you." }
-      }
-      compareWith = $compareSlugs
-    }
-  }
 
   $originEntries = New-Object System.Collections.Generic.List[object]
   if ($manualOriginIndex.ContainsKey($pet.slug)) {
@@ -655,44 +617,17 @@ foreach ($pet in $allPets) {
     releaseYears = $releaseYears
   }
 
-  $faqItems = @(
-    [pscustomobject]@{
-      question = "How should I use this $($pet.name) page?"
-      answer = if ($pet.benchmark) {
-        "$($pet.name) works best as a benchmark anchor for $($pet.segment.ToLowerInvariant()) trades, especially when you want a cleaner read on nearby pets before you overpay."
-      } else {
-        "$($pet.name) works best as a current reference page for everyday trades in the $($pet.segment.ToLowerInvariant()) range, using the same broad value lane the site calculator relies on."
-      }
-    },
-    [pscustomobject]@{
-      question = "Why does no-potion $($pet.name) look different from the default lane?"
-      answer = if ([double]$pet.values.noPotion -gt [double]$pet.values.default) {
-        "Right now, no-potion $($pet.name) sits at $(Format-Value([double]$pet.values.noPotion)) versus $(Format-Value([double]$pet.values.default)) for the default version, so collectors are paying about $(Format-Value([double][math]::Abs([double]$pet.values.noPotion - [double]$pet.values.default))) more for the cleaner lane."
-      } elseif ([double]$pet.values.noPotion -lt [double]$pet.values.default) {
-        "Right now, no-potion $($pet.name) sits at $(Format-Value([double]$pet.values.noPotion)) versus $(Format-Value([double]$pet.values.default)) for the default version, so the cleaner copy is slightly softer by about $(Format-Value([double][math]::Abs([double]$pet.values.noPotion - [double]$pet.values.default))) in this lane."
-      } else {
-        "Right now, no-potion and default $($pet.name) land in the same lane, which is a reminder that not every pet gets a collector premium."
-      }
-    },
-    [pscustomobject]@{
-      question = "Which pets should I compare with $($pet.name)?"
-      answer = "The fastest sanity checks right now are $relatedLabel. Those pages sit close enough to $($pet.name) that they help you keep offers grounded before you move ahead."
-    }
-  )
-  if ($originSummary.audited) {
-    $originAnswer = if ($originSummary.currentSourceLabels.Count -gt 0) {
-      "$($pet.name) first shows up in the audited dataset through $($originSummary.firstSource.sourceName) from $($originSummary.firstSource.released). Right now, the current audited sources are $((Join-Names $originSummary.currentSourceLabels))."
-    } else {
-      "$($pet.name) first shows up in the audited dataset through $($originSummary.firstSource.sourceName) from $($originSummary.firstSource.released). That source is currently retired in the site's audited pet-origin data."
-    }
+  $canTrade = $pet.values.default -gt 0
+  $isDoll = $canTrade -and $pet.values.neon -eq 0
+  $summary = if ($isDoll) { "$($pet.name) is a doll worth about $(Format-Value $pet.values.noPotion) points. Dolls cannot use potions or become Neon or Mega Neon." } elseif ($canTrade) { "A regular $($pet.name) is estimated at $(Format-Value $pet.values.noPotion) points without potions and $(Format-Value $pet.values.default) with Fly and Ride." } else { "$($pet.name) cannot be traded." }
+  $faqItems = @([pscustomobject]@{
+    question = "Can I trade $($pet.name)?"
+    answer = if ($isDoll) { "Yes. Compare regular dolls without potions." } elseif ($canTrade) { "Yes. Check the potions and whether the pet is regular, Neon or Mega Neon before comparing offers." } else { "No. This pet has no trade value." }
+  })
+  if ($canTrade -and -not $isDoll) {
     $faqItems += [pscustomobject]@{
-      question = "Where did $($pet.name) come from in Adopt Me?"
-      answer = $originAnswer
-    }
-  } else {
-    $faqItems += [pscustomobject]@{
-      question = "Do we know where $($pet.name) originally came from?"
-      answer = "The Patch has current value lanes for $($pet.name), but the origin and release history for this pet is still being audited before we publish it on this page."
+      question = "How much is a Neon $($pet.name) worth?"
+      answer = "The estimate is $(Format-Value $pet.values.neonNoPotion) points without potions and $(Format-Value $pet.values.neon) for Neon Fly Ride."
     }
   }
 
@@ -705,7 +640,7 @@ foreach ($pet in $allPets) {
 "@
   }
 
-  $relatedCards = foreach ($related in $relatedPets) {
+  $relatedCards = foreach ($related in @($relatedPets | Where-Object { $_.values.default -gt 0 })) {
     $relatedTone = Get-CoalescedValue @($toneClass[$related.pageLabel], "tone-medium")
     $relatedSupportTone = Get-CoalescedValue @($toneClass[$related.supportTone], "tone-medium")
 @"
@@ -722,26 +657,6 @@ foreach ($pet in $allPets) {
               <span class="tone $relatedSupportTone">$(HtmlEncode $related.supportLabel)</span>
               <span class="value-tag">$(Format-Value([double]$related.values.default))</span>
             </div>
-          </article>
-"@
-  }
-
-  $nextLinks = New-Object System.Collections.Generic.List[object]
-  if ($comparisonGuideMap.ContainsKey($pet.slug)) {
-    foreach ($entry in $comparisonGuideMap[$pet.slug]) { $nextLinks.Add($entry) }
-  }
-  foreach ($entry in @(
-    [pscustomobject]@{ href = "/articles/adopt-me-pet-value-list-2026.html"; title = "Open the live value list"; description = "Use the value list when you want the short answer first before comparing both sides of a trade." },
-    [pscustomobject]@{ href = "/articles/adopt-me-pet-encyclopedia.html"; title = "Browse the pet encyclopedia"; description = "Jump back into the full pet catalog when this page turns into a wider research session." },
-    [pscustomobject]@{ href = "/pet-value-calculator.html"; title = "Run the trade calculator"; description = "Switch from a single-pet read into a full trade comparison with potion lanes and both sides of the offer." }
-  )) {
-    $nextLinks.Add($entry)
-  }
-  $nextReadCards = foreach ($link in @($nextLinks | Select-Object -First 3)) {
-@"
-          <article class="card related-card">
-            <h3 style="margin-bottom:8px;"><a class="pet-link" href="$($link.href)">$(HtmlEncode $link.title)</a></h3>
-            <p>$(HtmlEncode $link.description)</p>
           </article>
 "@
   }
@@ -767,92 +682,31 @@ foreach ($pet in $allPets) {
     }
   }
 
-  if ($originSummary.audited) {
-    $firstSourceText = "$($originSummary.firstSource.sourceName)"
-    if (-not [string]::IsNullOrWhiteSpace($originSummary.firstSource.released)) {
-      $firstSourceText += " - first seen $($originSummary.firstSource.released)"
-    }
-    $currentSourceText = if ($originSummary.currentSourceLabels.Count -gt 0) {
-      Join-Names $originSummary.currentSourceLabels
-    } else {
-      "No currently available audited source"
-    }
-    $releaseText = if ($originSummary.releaseYears.Count -gt 1) {
-      "{0} through {1}" -f $originSummary.releaseYears[0], $originSummary.releaseYears[-1]
-    } elseif ($originSummary.releaseYears.Count -eq 1) {
-      $originSummary.releaseYears[0]
-    } else {
-      "Audit in progress"
-    }
-    $eventText = if ($originSummary.eventLabels.Count -gt 0) {
-      Join-Names $originSummary.eventLabels
-    } else {
-      "No special event note in the audited source list"
-    }
-    $originSnapshotRows = @(
-      @{ label = "First audited source"; value = $firstSourceText },
-      @{ label = "Current source"; value = $currentSourceText },
-      @{ label = "Release year"; value = $releaseText },
-      @{ label = "Event note"; value = $eventText }
-    ) | ForEach-Object {
-@"
-                <li><span>$($_.label)</span><span>$([System.Net.WebUtility]::HtmlEncode([string]$_.value))</span></li>
-"@
-    }
-
-    $originDetailCards = foreach ($source in @($originSummary.sources | Select-Object -First 4)) {
-      $sourceMeta = @()
-      if (-not [string]::IsNullOrWhiteSpace($source.cost)) { $sourceMeta += $source.cost }
-      if (-not [string]::IsNullOrWhiteSpace($source.petRarity)) {
-        $rarityLabel = if ([string]$source.sourceType -eq "Egg") { "$($source.petRarity) hatch" } else { "$($source.petRarity) pet" }
-        $sourceMeta += $rarityLabel
-      }
-      if (-not [string]::IsNullOrWhiteSpace($source.rarityBand)) { $sourceMeta += $source.rarityBand }
-      $detailText = if ($sourceMeta.Count -gt 0) { $sourceMeta -join " - " } else { "Origin details audited from the Patch pet-origin dataset." }
-      $footerBits = @()
-      if (-not [string]::IsNullOrWhiteSpace($source.retired)) { $footerBits += "Retired $($source.retired)" }
-      if (-not [string]::IsNullOrWhiteSpace($source.eventContext)) { $footerBits += $source.eventContext }
-      if (-not [string]::IsNullOrWhiteSpace($source.notes)) { $footerBits += $source.notes }
-      $footerText = if ($footerBits.Count -gt 0) { $footerBits -join " - " } else { "Audited source status: $($source.statusLabel)." }
-@"
-            <article class="card">
-              <h3>$(HtmlEncode $source.sourceName)</h3>
-              <p><strong>$(HtmlEncode $source.statusLabel)</strong>$(if (-not [string]::IsNullOrWhiteSpace($source.released)) { " - Released $(HtmlEncode $source.released)" })</p>
-              <p>$(HtmlEncode $detailText)</p>
-              <p>$(HtmlEncode $footerText)</p>
-            </article>
-"@
-    }
-    $originIntro = "These release and source notes come from The Patch's audited pet-origin dataset. We only publish this section when the source trail is confirmed."
-  } else {
-    $originSnapshotRows = @(
-@"
-                <li><span>Origin status</span><span>Audit still in progress</span></li>
-"@,
-@"
-                <li><span>Release year</span><span>Pending confirmation</span></li>
-"@,
-@"
-                <li><span>Event note</span><span>Pending confirmation</span></li>
-"@,
-@"
-                <li><span>Source count</span><span>No audited source published yet</span></li>
-"@
-    )
-    $originDetailCards = @(
-@"
-            <article class="card">
-              <h3>Origin audit still in progress</h3>
-              <p>The Patch has current value lanes for $(HtmlEncode $pet.name), but we have not yet published a fully confirmed release/source trail for this pet.</p>
-              <p>We only surface egg, event, and release details here after they line up with the audited pet-origin dataset used elsewhere on the site.</p>
-            </article>
-"@
-    )
-    $originIntro = "This page already has current value lanes. The extra release and source details will appear here once the audited origin pass is complete for this pet."
+  if ($isDoll) { $variantRows = $heroMetricRows = @("<li>Regular doll <span>$(Format-Value $pet.values.noPotion)</span></li>") }
+  if (-not $canTrade) {
+    $variantRows = $heroMetricRows = @("<li>Cannot be traded</li>")
   }
+  $originDetailCards = foreach ($source in $originSummary.sources) {
+    $detail = (@($source.released, $source.cost, $source.rarityBand) | Where-Object { $_ }) -join " - "
+@"
+          <article class="card"><h3>$(HtmlEncode $source.sourceName)</h3>
+          <p>$(HtmlEncode $source.statusLabel)$(if ($detail) { " - $(HtmlEncode $detail)" })</p>
+          <p>$(HtmlEncode $source.notes)</p></article>
+"@
+  }
+  $originBlock = if ($originSummary.audited) {
+@"
+        <section class="tool-card stack detail-main">
+          <h2>Where does $(HtmlEncode $pet.name) come from?</h2>
+          <div class="card-grid detail-card-grid">
+$($originDetailCards -join [Environment]::NewLine)
+          </div>
+        </section>
+"@
+  } else { "" }
 
   $title = "{0} Value in Adopt Me 2026 | Trade Guide | The Patch" -f $pet.name
-  $description = "Check current {0} value in Adopt Me with no-potion lanes, compare pages, and the next best links into calculators and guides." -f $pet.name
+  $description = $summary
   $canonical = "https://thepatchgg.github.io/pets/{0}.html" -f $pet.slug
   $schema = @(
     [pscustomobject]@{
@@ -934,7 +788,7 @@ foreach ($pet in $allPets) {
   <link rel="stylesheet" href="/style.css">
   <link rel="stylesheet" href="/assets/css/adopt-tools.css">
   <link rel="stylesheet" href="/assets/css/patch-compat.css">
-  <script src="/assets/js/patch-ribbon.js"></script>
+  <script src="/assets/js/patch-ribbon.js?v=20261212b"></script>
   <script type="application/ld+json">$schema</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KXQR564341"></script>
   <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-KXQR564341');</script>
@@ -966,8 +820,8 @@ foreach ($pet in $allPets) {
           </nav>
           <div class="eyebrow">$(HtmlEncode $pet.pageLabel)</div>
           <h1>$(HtmlEncode $pet.name) value guide</h1>
-          <p>$(HtmlEncode $profile.summary)</p>
-          <p class="detail-byline">Reviewed by <a href="/the-patch-staff.html">The Patch Staff</a> using the current Patch methodology and the broader pet-page library built across The Patch.</p>
+          <p>$(HtmlEncode $summary)</p>
+          <p class="detail-byline">Trade values are estimates. <a href="/methodology.html">How values work</a></p>
           <div class="cta-row">
             <a class="button primary" href="/pet-value-calculator.html" data-track-event="pet_page_cta_click" data-track-location="hero_primary">Compare a trade</a>
             <a class="button secondary" href="/articles/adopt-me-pet-value-list-2026.html" data-track-event="pet_page_cta_click" data-track-location="hero_secondary">Open value list</a>
@@ -985,7 +839,7 @@ foreach ($pet in $allPets) {
           <div class="catalog-meta">
             <span class="tone $pageTone">$(HtmlEncode $pet.pageLabel)</span>
             <span class="tone $supportTone">$(HtmlEncode $pet.supportLabel)</span>
-            <span class="value-tag">$(Format-Value([double]$pet.values.default))</span>
+            <span class="value-tag">$(if ($canTrade) { Format-Value([double]$pet.values.default) } else { "Not tradable" })</span>
           </div>
           <ul class="mini-list detail-kpis">
 $($heroMetricRows -join "`n")
@@ -999,24 +853,11 @@ $($heroMetricRows -join "`n")
   $html += @"
     <section class="section">
       <div class="shell detail-grid">
-        <section class="tool-card stack detail-main">
-          <div class="section-head">
-            <div>
-              <h2>Why traders keep checking $(HtmlEncode $pet.name)</h2>
-              <p class="intro-copy">$(HtmlEncode $profile.origin)</p>
-            </div>
-          </div>
-          <div class="card-grid detail-card-grid">
-            <article class="card"><h3>Liquidity read</h3><p>$(HtmlEncode $profile.liquidity)</p></article>
-            <article class="card"><h3>Trade tip</h3><p>$(HtmlEncode $profile.tradeTip)</p></article>
-            <article class="card"><h3>Why watch this page</h3><p>$(HtmlEncode $profile.watchReason)</p></article>
-            <article class="card"><h3>Patch note</h3><p>$(HtmlEncode $pet.notes)</p></article>
-          </div>
-        </section>
+$originBlock
         <aside class="tool-card stack detail-sidebar">
           <div>
             <h2>Variant values</h2>
-            <p class="micro-copy">The Patch treats potions and neon status as real market lanes, not flat multipliers.</p>
+            <p class="micro-copy">Check the potion and Neon icons on the trade screen.</p>
           </div>
           <ul class="mini-list variant-list">
 $($variantRows -join "`r`n")
@@ -1033,41 +874,11 @@ $($variantRows -join "`r`n")
     </section>
 
     <section class="section">
-      <div class="shell detail-grid">
-        <section class="tool-card stack detail-main">
-          <div class="section-head">
-            <div>
-              <h2>Audited pet details</h2>
-              <p class="intro-copy">$(HtmlEncode $originIntro)</p>
-            </div>
-          </div>
-          <div class="card-grid detail-card-grid">
-$($originDetailCards -join "`r`n")
-          </div>
-        </section>
-        <aside class="tool-card stack detail-sidebar">
-          <div>
-            <h2>Origin snapshot</h2>
-            <p class="micro-copy">Release dates, source types, and event notes only show up here when the pet's origin has been confirmed in the local audited dataset.</p>
-          </div>
-          <ul class="mini-list variant-list">
-$($originSnapshotRows -join "`r`n")
-          </ul>
-          <div class="stack-actions">
-            <a class="pill-link" href="/articles/adopt-me-egg-guide.html">Open egg guide</a>
-            <a class="pill-link" href="/articles/adopt-me-pet-encyclopedia.html">Browse pet encyclopedia</a>
-            <a class="pill-link" href="/pet-value-calculator.html">Run trade calculator</a>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <section class="section">
       <div class="shell">
         <div class="section-head">
           <div>
-            <h2>Compare with nearby pet pages</h2>
-            <p class="intro-copy">These pages sit closest to $(HtmlEncode $pet.name) in real trade conversations and give useful sanity checks before overpaying.</p>
+            <h2>Compare other pets</h2>
+            <p class="intro-copy">Compare Fly Ride values before adding more pets to an offer.</p>
           </div>
         </div>
         <div class="card-grid">
@@ -1077,25 +888,10 @@ $($relatedCards -join "`r`n")
     </section>
 
     <section class="section">
-      <div class="shell">
-        <div class="section-head">
-          <div>
-            <h2>Best next clicks from here</h2>
-            <p class="intro-copy">Use these pages to keep moving once this pet page has done its job.</p>
-          </div>
-        </div>
-        <div class="card-grid">
-$($nextReadCards -join "`r`n")
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
       <div class="shell detail-faq">
         <div class="section-head">
           <div>
             <h2>$(HtmlEncode $pet.name) FAQ</h2>
-            <p class="intro-copy">These quick answers cover value lanes, nearby compare pages, and how to use this guide.</p>
           </div>
           <div class="section-actions">
             <a class="pill-link" href="/pets/">Pet library</a>
@@ -1111,7 +907,7 @@ $($faqMarkup -join "`r`n")
 
   <footer class="footer">
     <div class="footer-inner">
-      <div class="footer-copy">$(HtmlEncode $pet.name) guide with value lanes, nearby compares, and next-click links into the rest of The Patch.</div>
+      <div class="footer-copy">$(HtmlEncode $pet.name) in Adopt Me</div>
       <nav class="nav" aria-label="Footer">
         <a href="/pets/">Pet Library</a>
         <a href="/articles/adopt-me-pet-value-list-2026.html">Values</a>
@@ -1195,7 +991,7 @@ $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
   $utf8NoBom
 )
 
-[xml]$sitemap = Get-Content -Raw -Path $sitemapPath
+[xml]$sitemap = Get-Content -Encoding UTF8 -Raw -Path $sitemapPath
 $ns = New-Object System.Xml.XmlNamespaceManager($sitemap.NameTable)
 $ns.AddNamespace("sm", "http://www.sitemaps.org/schemas/sitemap/0.9")
 $urlset = $sitemap.urlset

@@ -15,6 +15,27 @@ for(const egg of eggs) {
   assert(art.startsWith('/assets/eggs/'),egg.id+' exact local art');
   assert(fs.existsSync(path.join(root,art.slice(1))),egg.id+' art exists');
 }
+const supplement=ctx.window.ThePatchEggGuideData;
+const origins=JSON.parse(read("data/adopt-me-audited-eggs.json")).eggs;
+for (const egg of eggs) {
+  const secondary=verified.find(e=>e.id===egg.id);
+  assert.equal(secondary.status,egg.status,egg.id);
+  assert.equal(secondary.cost,egg.cost,egg.id);
+  assert(origins.some(e=>e.id===egg.id && e.status===egg.status),egg.id);
+  const patch=supplement.correctedEggs[egg.id] || supplement.extraEggs.find(e=>e.id===egg.id);
+  if (patch?.pets) {
+    const names=pets=>Array.from(pets,p=>p.name||p[0]).sort().join("|");
+    assert.equal(names(patch.pets),names(egg.pets),egg.id);
+    assert.equal(patch.status,egg.status,egg.id);
+  }
+}
+assert.equal(eggs.find(e=>e.id==="throwback").status,"retired");
+assert(eggs.find(e=>e.id==="admin-abuse").pets.some(p=>p.name==="Sushi Penguin"));
+for (const id of ["basic","crystal"]) {
+  const egg=eggs.find(e=>e.id===id);
+  assert.equal(egg.chanceMode,"variable");
+  assert(egg.pets.some(p=>p.name==="Hooray"));
+}
 const royal=eggs.find(e=>e.id==='royal-fairytale');
 assert.equal(royal.cost,'14 Stars');
 assert.equal(royal.chances.Rare,'40%');

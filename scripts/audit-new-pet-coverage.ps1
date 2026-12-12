@@ -75,6 +75,7 @@ foreach ($petName in $PetNames) {
   $slug = Normalize-Key $petName
 
   $catalogEntry = Find-BySlugOrName $catalog.entries $slug $petName
+  if ($catalogEntry) { $slug = $catalogEntry.slug }
   $legacyEntry = Find-BySlugOrName $legacy.pets $slug $petName
   $benchmarkEntry = Find-BySlugOrName $benchmark.pets $slug $petName
   $overrideEntry = Find-BySlugOrName $overrides.pets $slug $petName

@@ -1,8 +1,8 @@
 {
   "updatedAt": "2026-12-12",
-  "notes": "Tracker-backed long-tail layer. 2026-12-12 review promoted modest fresh-source moves; large moves and spotlight pets retain prior values. See data/weekly-market-review.json for exact coverage.",
-  "trackerMatchedCount": 655,
-  "manualResolvedCount": 9,
+  "notes": "Trade estimates from Adopt Me Values. Temporary and non-tradable pets are excluded from offers.",
+  "trackerMatchedCount": 714,
+  "manualResolvedCount": 5,
   "remainingUnmatchedCount": 0,
   "pets": [
     {
@@ -574,10 +574,10 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.01,
+          "noPotion": 0.011,
           "fly": 0.21,
           "ride": 0.21,
-          "flyRide": 0.46
+          "flyRide": 0.461
         },
         "neon": {
           "noPotion": 0.06,
@@ -626,26 +626,26 @@
       "name": "Arctic Dusk Dragon",
       "rarity": "l",
       "image": "/assets/pets/arctic-dusk-dragon.png",
-      "sourceUrl": "https://adoptmevalues.app/values/arctic-dusk-dragon",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 6.75,
-          "fly": 7.2,
-          "ride": 7.15,
-          "flyRide": 7.75
+          "noPotion": 3.25,
+          "fly": 3.65,
+          "ride": 3.6,
+          "flyRide": 4.1
         },
         "neon": {
-          "noPotion": 28.25,
-          "fly": 29.2,
-          "ride": 29.2,
-          "flyRide": 30
+          "noPotion": 13.75,
+          "fly": 14.7,
+          "ride": 14.7,
+          "flyRide": 15.5
         },
         "mega": {
-          "noPotion": 117,
-          "fly": 118.9,
-          "ride": 118,
-          "flyRide": 120
+          "noPotion": 59,
+          "fly": 60.9,
+          "ride": 60,
+          "flyRide": 62
         }
       }
     },
@@ -794,26 +794,26 @@
       "name": "Aurora Fox",
       "rarity": "l",
       "image": "/assets/pets/aurora-fox.png",
-      "sourceUrl": "https://adoptmevalues.app/values/aurora-fox",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 11,
-          "fly": 11.45,
-          "ride": 11.4,
-          "flyRide": 12
+          "noPotion": 4.75,
+          "fly": 5.1,
+          "ride": 5.05,
+          "flyRide": 5.5
         },
         "neon": {
-          "noPotion": 42.25,
-          "fly": 43.2,
-          "ride": 43.2,
-          "flyRide": 44
+          "noPotion": 20.25,
+          "fly": 21.2,
+          "ride": 21.2,
+          "flyRide": 22
         },
         "mega": {
-          "noPotion": 175,
-          "fly": 176.9,
-          "ride": 176,
-          "flyRide": 178
+          "noPotion": 87,
+          "fly": 88.9,
+          "ride": 88,
+          "flyRide": 90
         }
       }
     },
@@ -1498,16 +1498,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.04,
+          "noPotion": 0.042,
           "fly": 0.24,
           "ride": 0.24,
-          "flyRide": 0.49
+          "flyRide": 0.492
         },
         "neon": {
-          "noPotion": 0.26,
+          "noPotion": 0.262,
           "fly": 0.54,
           "ride": 0.54,
-          "flyRide": 0.81
+          "flyRide": 0.812
         },
         "mega": {
           "noPotion": 1.15,
@@ -1638,16 +1638,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.03,
+          "noPotion": 0.028,
           "fly": 0.22,
           "ride": 0.22,
-          "flyRide": 0.48
+          "flyRide": 0.478
         },
         "neon": {
-          "noPotion": 0.19,
+          "noPotion": 0.188,
           "fly": 0.46,
           "ride": 0.46,
-          "flyRide": 0.74
+          "flyRide": 0.738
         },
         "mega": {
           "noPotion": 0.75,
@@ -2002,16 +2002,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.03,
+          "noPotion": 0.028,
           "fly": 0.22,
           "ride": 0.22,
-          "flyRide": 0.48
+          "flyRide": 0.478
         },
         "neon": {
-          "noPotion": 0.19,
+          "noPotion": 0.188,
           "fly": 0.46,
           "ride": 0.46,
-          "flyRide": 0.74
+          "flyRide": 0.738
         },
         "mega": {
           "noPotion": 0.85,
@@ -2198,10 +2198,10 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.01,
+          "noPotion": 0.011,
           "fly": 0.21,
           "ride": 0.21,
-          "flyRide": 0.46
+          "flyRide": 0.461
         },
         "neon": {
           "noPotion": 0.06,
@@ -2254,16 +2254,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.02,
+          "noPotion": 0.025,
           "fly": 0.22,
           "ride": 0.22,
-          "flyRide": 0.48
+          "flyRide": 0.475
         },
         "neon": {
-          "noPotion": 0.17,
+          "noPotion": 0.175,
           "fly": 0.45,
           "ride": 0.45,
-          "flyRide": 0.72
+          "flyRide": 0.725
         },
         "mega": {
           "noPotion": 0.7,
@@ -2450,13 +2450,13 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.01,
+          "noPotion": 0.012,
           "fly": 0.21,
           "ride": 0.21,
-          "flyRide": 0.46
+          "flyRide": 0.462
         },
         "neon": {
-          "noPotion": 0.05,
+          "noPotion": 0.055,
           "fly": 0.33,
           "ride": 0.33,
           "flyRide": 0.6
@@ -2478,16 +2478,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.02,
+          "noPotion": 0.015,
           "fly": 0.21,
           "ride": 0.21,
-          "flyRide": 0.46
+          "flyRide": 0.465
         },
         "neon": {
-          "noPotion": 0.12,
+          "noPotion": 0.125,
           "fly": 0.4,
           "ride": 0.4,
-          "flyRide": 0.68
+          "flyRide": 0.675
         },
         "mega": {
           "noPotion": 0.6,
@@ -3122,16 +3122,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.02,
+          "noPotion": 0.015,
           "fly": 0.21,
           "ride": 0.21,
-          "flyRide": 0.46
+          "flyRide": 0.465
         },
         "neon": {
-          "noPotion": 0.12,
+          "noPotion": 0.125,
           "fly": 0.4,
           "ride": 0.4,
-          "flyRide": 0.68
+          "flyRide": 0.675
         },
         "mega": {
           "noPotion": 0.6,
@@ -3146,26 +3146,26 @@
       "name": "Christmas Pudding Pup",
       "rarity": "ur",
       "image": "/assets/pets/christmas-pudding-pup.png",
-      "sourceUrl": "https://adoptmevalues.app/values/christmas-pudding-pup",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 7.75,
-          "fly": 8.2,
-          "ride": 8.15,
-          "flyRide": 8.75
+          "noPotion": 3,
+          "fly": 3.35,
+          "ride": 3.3,
+          "flyRide": 3.75
         },
         "neon": {
-          "noPotion": 31,
-          "fly": 32,
-          "ride": 32,
-          "flyRide": 33
+          "noPotion": 13,
+          "fly": 14,
+          "ride": 14,
+          "flyRide": 15
         },
         "mega": {
-          "noPotion": 129,
-          "fly": 130.9,
-          "ride": 130,
-          "flyRide": 132
+          "noPotion": 59,
+          "fly": 60.9,
+          "ride": 60,
+          "flyRide": 62
         }
       }
     },
@@ -3402,16 +3402,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.02,
+          "noPotion": 0.025,
           "fly": 0.22,
           "ride": 0.22,
-          "flyRide": 0.48
+          "flyRide": 0.475
         },
         "neon": {
-          "noPotion": 0.17,
+          "noPotion": 0.175,
           "fly": 0.45,
           "ride": 0.45,
-          "flyRide": 0.72
+          "flyRide": 0.725
         },
         "mega": {
           "noPotion": 0.8,
@@ -3482,26 +3482,26 @@
       "name": "Copycat",
       "rarity": "l",
       "image": "/assets/pets/copycat.png",
-      "sourceUrl": "https://adoptmevalues.app/values/copycat",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 9.5,
-          "fly": 9.95,
-          "ride": 9.9,
-          "flyRide": 10.5
+          "noPotion": 6.25,
+          "fly": 6.7,
+          "ride": 6.65,
+          "flyRide": 7.25
         },
         "neon": {
-          "noPotion": 40.25,
-          "fly": 41.2,
-          "ride": 41.2,
-          "flyRide": 42
+          "noPotion": 25.25,
+          "fly": 26.2,
+          "ride": 26.2,
+          "flyRide": 27
         },
         "mega": {
-          "noPotion": 163,
-          "fly": 164.9,
-          "ride": 164,
-          "flyRide": 166
+          "noPotion": 105,
+          "fly": 106.9,
+          "ride": 106,
+          "flyRide": 108
         }
       }
     },
@@ -3514,16 +3514,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.04,
+          "noPotion": 0.038,
           "fly": 0.23,
           "ride": 0.23,
-          "flyRide": 0.49
+          "flyRide": 0.488
         },
         "neon": {
-          "noPotion": 0.24,
+          "noPotion": 0.237,
           "fly": 0.51,
           "ride": 0.51,
-          "flyRide": 0.79
+          "flyRide": 0.788
         },
         "mega": {
           "noPotion": 1.05,
@@ -3566,26 +3566,26 @@
       "name": "Count Slothula",
       "rarity": "ur",
       "image": "/assets/pets/count-slothula.png",
-      "sourceUrl": "https://adoptmevalues.app/values/count-slothula",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.85,
-          "fly": 1.07,
-          "ride": 1.07,
-          "flyRide": 1.35
+          "noPotion": 0.5,
+          "fly": 0.72,
+          "ride": 0.72,
+          "flyRide": 1
         },
         "neon": {
-          "noPotion": 4.05,
-          "fly": 4.55,
-          "ride": 4.55,
-          "flyRide": 5.05
+          "noPotion": 2.65,
+          "fly": 2.98,
+          "ride": 2.98,
+          "flyRide": 3.3
         },
         "mega": {
-          "noPotion": 18.2,
-          "fly": 20.1,
-          "ride": 19.2,
-          "flyRide": 21.2
+          "noPotion": 11.45,
+          "fly": 13.1,
+          "ride": 12.45,
+          "flyRide": 14.2
         }
       }
     },
@@ -3710,16 +3710,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.05,
+          "noPotion": 0.048,
           "fly": 0.24,
           "ride": 0.24,
-          "flyRide": 0.5
+          "flyRide": 0.498
         },
         "neon": {
-          "noPotion": 0.29,
+          "noPotion": 0.287,
           "fly": 0.56,
           "ride": 0.56,
-          "flyRide": 0.84
+          "flyRide": 0.837
         },
         "mega": {
           "noPotion": 1.25,
@@ -3846,26 +3846,26 @@
       "name": "Dango Penguins",
       "rarity": "l",
       "image": "/assets/pets/dango-penguins.png",
-      "sourceUrl": "https://adoptmevalues.app/values/dango-penguins",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 2.5,
-          "fly": 2.8,
-          "ride": 2.8,
-          "flyRide": 3.2
+          "noPotion": 1.25,
+          "fly": 1.55,
+          "ride": 1.55,
+          "flyRide": 1.95
         },
         "neon": {
-          "noPotion": 11.25,
-          "fly": 12.2,
-          "ride": 12.2,
-          "flyRide": 13
+          "noPotion": 6.25,
+          "fly": 7.2,
+          "ride": 7.2,
+          "flyRide": 8
         },
         "mega": {
-          "noPotion": 51,
-          "fly": 52.9,
-          "ride": 52,
-          "flyRide": 54
+          "noPotion": 31,
+          "fly": 32.9,
+          "ride": 32,
+          "flyRide": 34
         }
       }
     },
@@ -4522,16 +4522,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.02,
+          "noPotion": 0.015,
           "fly": 0.21,
           "ride": 0.21,
-          "flyRide": 0.46
+          "flyRide": 0.465
         },
         "neon": {
-          "noPotion": 0.12,
+          "noPotion": 0.125,
           "fly": 0.4,
           "ride": 0.4,
-          "flyRide": 0.68
+          "flyRide": 0.675
         },
         "mega": {
           "noPotion": 0.6,
@@ -5162,26 +5162,26 @@
       "name": "Fallow Deer",
       "rarity": "l",
       "image": "/assets/pets/fallow-deer.png",
-      "sourceUrl": "https://adoptmevalues.app/values/fallow-deer",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 4,
-          "fly": 4.3,
-          "ride": 4.3,
-          "flyRide": 4.7
+          "noPotion": 5.5,
+          "fly": 5.85,
+          "ride": 5.8,
+          "flyRide": 6.25
         },
         "neon": {
-          "noPotion": 17.25,
-          "fly": 18.2,
-          "ride": 18.2,
-          "flyRide": 19
+          "noPotion": 23.25,
+          "fly": 24.2,
+          "ride": 24.2,
+          "flyRide": 25
         },
         "mega": {
-          "noPotion": 75,
-          "fly": 76.9,
-          "ride": 76,
-          "flyRide": 78
+          "noPotion": 101,
+          "fly": 102.9,
+          "ride": 102,
+          "flyRide": 104
         }
       }
     },
@@ -5250,16 +5250,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.02,
+          "noPotion": 0.015,
           "fly": 0.21,
           "ride": 0.21,
-          "flyRide": 0.46
+          "flyRide": 0.465
         },
         "neon": {
-          "noPotion": 0.12,
+          "noPotion": 0.125,
           "fly": 0.4,
           "ride": 0.4,
-          "flyRide": 0.68
+          "flyRide": 0.675
         },
         "mega": {
           "noPotion": 0.6,
@@ -5838,13 +5838,13 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.01,
+          "noPotion": 0.012,
           "fly": 0.21,
           "ride": 0.21,
-          "flyRide": 0.46
+          "flyRide": 0.462
         },
         "neon": {
-          "noPotion": 0.05,
+          "noPotion": 0.055,
           "fly": 0.33,
           "ride": 0.33,
           "flyRide": 0.6
@@ -5978,10 +5978,10 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.09,
+          "noPotion": 0.086,
           "fly": 0.28,
           "ride": 0.28,
-          "flyRide": 0.54
+          "flyRide": 0.536
         },
         "neon": {
           "noPotion": 0.53,
@@ -6650,16 +6650,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.02,
+          "noPotion": 0.025,
           "fly": 0.22,
           "ride": 0.22,
-          "flyRide": 0.48
+          "flyRide": 0.475
         },
         "neon": {
-          "noPotion": 0.17,
+          "noPotion": 0.175,
           "fly": 0.45,
           "ride": 0.45,
-          "flyRide": 0.72
+          "flyRide": 0.725
         },
         "mega": {
           "noPotion": 0.7,
@@ -6678,10 +6678,10 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.05,
+          "noPotion": 0.054,
           "fly": 0.25,
           "ride": 0.25,
-          "flyRide": 0.5
+          "flyRide": 0.504
         },
         "neon": {
           "noPotion": 0.47,
@@ -6706,16 +6706,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.52,
-          "fly": 0.82,
-          "ride": 0.82,
-          "flyRide": 1.23
+          "noPotion": 0.525,
+          "fly": 0.825,
+          "ride": 0.825,
+          "flyRide": 1.225
         },
         "neon": {
           "noPotion": 2.4,
-          "fly": 2.88,
-          "ride": 2.88,
-          "flyRide": 3.68
+          "fly": 2.875,
+          "ride": 2.875,
+          "flyRide": 3.675
         },
         "mega": {
           "noPotion": 11.3,
@@ -6902,16 +6902,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.57,
-          "fly": 0.88,
-          "ride": 0.88,
-          "flyRide": 1.27
+          "noPotion": 0.575,
+          "fly": 0.875,
+          "ride": 0.875,
+          "flyRide": 1.275
         },
         "neon": {
           "noPotion": 2.6,
-          "fly": 3.22,
-          "ride": 3.22,
-          "flyRide": 4.02
+          "fly": 3.225,
+          "ride": 3.225,
+          "flyRide": 4.025
         },
         "mega": {
           "noPotion": 12.7,
@@ -7514,26 +7514,26 @@
       "name": "Haetyphoon",
       "rarity": "l",
       "image": "/assets/pets/haetyphoon.png",
-      "sourceUrl": "https://adoptmevalues.app/values/haetyphoon",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 22,
-          "fly": 22.45,
-          "ride": 22.4,
-          "flyRide": 23
+          "noPotion": 2.25,
+          "fly": 2.6,
+          "ride": 2.55,
+          "flyRide": 3
         },
         "neon": {
-          "noPotion": 93,
-          "fly": 94,
-          "ride": 94,
-          "flyRide": 95
+          "noPotion": 10,
+          "fly": 11,
+          "ride": 11,
+          "flyRide": 12
         },
         "mega": {
-          "noPotion": 397,
-          "fly": 398.9,
-          "ride": 398,
-          "flyRide": 400
+          "noPotion": 47,
+          "fly": 48.9,
+          "ride": 48,
+          "flyRide": 50
         }
       }
     },
@@ -7910,16 +7910,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.57,
-          "fly": 0.88,
-          "ride": 0.88,
-          "flyRide": 1.27
+          "noPotion": 0.575,
+          "fly": 0.875,
+          "ride": 0.875,
+          "flyRide": 1.275
         },
         "neon": {
           "noPotion": 2.6,
-          "fly": 3.22,
-          "ride": 3.22,
-          "flyRide": 4.02
+          "fly": 3.225,
+          "ride": 3.225,
+          "flyRide": 4.025
         },
         "mega": {
           "noPotion": 12.7,
@@ -8102,26 +8102,26 @@
       "name": "Honey Badger",
       "rarity": "ur",
       "image": "/assets/pets/honey-badger.png",
-      "sourceUrl": "https://adoptmevalues.app/values/honey-badger",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 5.25,
-          "fly": 5.6,
-          "ride": 5.55,
-          "flyRide": 6
+          "noPotion": 6.75,
+          "fly": 7.1,
+          "ride": 7.05,
+          "flyRide": 7.5
         },
         "neon": {
-          "noPotion": 22,
-          "fly": 23,
-          "ride": 23,
-          "flyRide": 24
+          "noPotion": 28,
+          "fly": 29,
+          "ride": 29,
+          "flyRide": 30
         },
         "mega": {
-          "noPotion": 97,
-          "fly": 98.9,
-          "ride": 98,
-          "flyRide": 100
+          "noPotion": 121,
+          "fly": 122.9,
+          "ride": 122,
+          "flyRide": 124
         }
       }
     },
@@ -8162,16 +8162,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.04,
+          "noPotion": 0.035,
           "fly": 0.23,
           "ride": 0.23,
-          "flyRide": 0.48
+          "flyRide": 0.485
         },
         "neon": {
-          "noPotion": 0.28,
+          "noPotion": 0.275,
           "fly": 0.55,
           "ride": 0.55,
-          "flyRide": 0.82
+          "flyRide": 0.825
         },
         "mega": {
           "noPotion": 1.2,
@@ -8242,26 +8242,26 @@
       "name": "Husky",
       "rarity": "r",
       "image": "/assets/pets/husky.png",
-      "sourceUrl": "https://adoptmevalues.app/values/husky",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 2.25,
-          "fly": 2.55,
-          "ride": 2.55,
-          "flyRide": 2.95
+          "noPotion": 1.65,
+          "fly": 1.95,
+          "ride": 1.95,
+          "flyRide": 2.35
         },
         "neon": {
-          "noPotion": 10.5,
-          "fly": 11.25,
-          "ride": 11.25,
-          "flyRide": 12
+          "noPotion": 8,
+          "fly": 8.75,
+          "ride": 8.75,
+          "flyRide": 9.5
         },
         "mega": {
-          "noPotion": 47,
-          "fly": 48.9,
-          "ride": 48,
-          "flyRide": 50
+          "noPotion": 37,
+          "fly": 38.9,
+          "ride": 38,
+          "flyRide": 40
         }
       }
     },
@@ -8410,26 +8410,26 @@
       "name": "Ice Golem",
       "rarity": "l",
       "image": "/assets/pets/ice-golem.png",
-      "sourceUrl": "https://adoptmevalues.app/values/ice-golem",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 3.25,
-          "fly": 3.55,
-          "ride": 3.55,
-          "flyRide": 3.95
+          "noPotion": 2,
+          "fly": 2.3,
+          "ride": 2.3,
+          "flyRide": 2.7
         },
         "neon": {
-          "noPotion": 14.25,
-          "fly": 15.2,
-          "ride": 15.2,
-          "flyRide": 16
+          "noPotion": 9.25,
+          "fly": 10.2,
+          "ride": 10.2,
+          "flyRide": 11
         },
         "mega": {
-          "noPotion": 63,
-          "fly": 64.9,
-          "ride": 64,
-          "flyRide": 66
+          "noPotion": 43,
+          "fly": 44.9,
+          "ride": 44,
+          "flyRide": 46
         }
       }
     },
@@ -8694,16 +8694,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.02,
+          "noPotion": 0.025,
           "fly": 0.22,
           "ride": 0.22,
-          "flyRide": 0.48
+          "flyRide": 0.475
         },
         "neon": {
-          "noPotion": 0.17,
+          "noPotion": 0.175,
           "fly": 0.45,
           "ride": 0.45,
-          "flyRide": 0.72
+          "flyRide": 0.725
         },
         "mega": {
           "noPotion": 0.8,
@@ -8718,26 +8718,26 @@
       "name": "Jester Dragon",
       "rarity": "l",
       "image": "/assets/pets/jester-dragon.png",
-      "sourceUrl": "https://adoptmevalues.app/values/jester-dragon",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 8.5,
-          "fly": 8.95,
-          "ride": 8.9,
-          "flyRide": 9.5
+          "noPotion": 4.5,
+          "fly": 4.9,
+          "ride": 4.85,
+          "flyRide": 5.35
         },
         "neon": {
-          "noPotion": 33.5,
-          "fly": 35,
-          "ride": 34.5,
-          "flyRide": 36
+          "noPotion": 18.5,
+          "fly": 20,
+          "ride": 19.5,
+          "flyRide": 21
         },
         "mega": {
-          "noPotion": 147,
-          "fly": 148.9,
-          "ride": 148,
-          "flyRide": 150
+          "noPotion": 77,
+          "fly": 78.9,
+          "ride": 78,
+          "flyRide": 80
         }
       }
     },
@@ -8750,10 +8750,10 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.02,
+          "noPotion": 0.015,
           "fly": 0.21,
           "ride": 0.21,
-          "flyRide": 0.46
+          "flyRide": 0.465
         },
         "neon": {
           "noPotion": 0.08,
@@ -9418,26 +9418,26 @@
       "name": "Latte Kitsune",
       "rarity": "l",
       "image": "/assets/pets/latte-kitsune.png",
-      "sourceUrl": "https://adoptmevalues.app/values/latte-kitsune",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 3.75,
-          "fly": 4.1,
-          "ride": 4.05,
-          "flyRide": 4.5
+          "noPotion": 2.25,
+          "fly": 2.6,
+          "ride": 2.55,
+          "flyRide": 3
         },
         "neon": {
-          "noPotion": 16.25,
-          "fly": 17.2,
-          "ride": 17.2,
-          "flyRide": 18
+          "noPotion": 10.25,
+          "fly": 11.2,
+          "ride": 11.2,
+          "flyRide": 12
         },
         "mega": {
-          "noPotion": 73,
-          "fly": 74.9,
-          "ride": 74,
-          "flyRide": 76
+          "noPotion": 49,
+          "fly": 50.9,
+          "ride": 50,
+          "flyRide": 52
         }
       }
     },
@@ -9646,16 +9646,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.06,
+          "noPotion": 0.055,
           "fly": 0.25,
           "ride": 0.25,
-          "flyRide": 0.5
+          "flyRide": 0.505
         },
         "neon": {
-          "noPotion": 0.32,
+          "noPotion": 0.325,
           "fly": 0.6,
           "ride": 0.6,
-          "flyRide": 0.88
+          "flyRide": 0.875
         },
         "mega": {
           "noPotion": 1.4,
@@ -9667,7 +9667,7 @@
     },
     {
       "slug": "llama",
-      "name": "Lloma",
+      "name": "Llama",
       "rarity": "ur",
       "image": "/assets/pets/llama.png",
       "sourceUrl": "https://adoptmevalues.app/values/llama",
@@ -10006,26 +10006,26 @@
       "name": "Magpie",
       "rarity": "u",
       "image": "/assets/pets/magpie.png",
-      "sourceUrl": "https://adoptmevalues.app/values/magpie",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.05,
-          "fly": 0.25,
-          "ride": 0.25,
-          "flyRide": 0.5
+          "noPotion": 0.04,
+          "fly": 0.24,
+          "ride": 0.24,
+          "flyRide": 0.49
         },
         "neon": {
-          "noPotion": 0.4,
-          "fly": 0.68,
-          "ride": 0.68,
-          "flyRide": 0.95
+          "noPotion": 0.3,
+          "fly": 0.58,
+          "ride": 0.58,
+          "flyRide": 0.85
         },
         "mega": {
-          "noPotion": 1.75,
-          "fly": 2.5,
-          "ride": 2.5,
-          "flyRide": 3.25
+          "noPotion": 1.3,
+          "fly": 2.05,
+          "ride": 2.05,
+          "flyRide": 2.8
         }
       }
     },
@@ -10116,28 +10116,26 @@
     {
       "slug": "malayan-tapir",
       "name": "Malayan Tapir",
-      "sourceUrl": "https://adoptmetradingvalues.com/what-is-worth/1542?id=1541&q=Malaysian_Tapir",
-      "sourceType": "manual",
-      "resolution": "manualTradable",
-      "notes": "Mapped to Malaysian Tapir on AMTV.",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
+      "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.12,
-          "fly": 0.18,
-          "ride": 0.18,
-          "flyRide": 0.24
+          "noPotion": 0.21,
+          "fly": 0.41,
+          "ride": 0.41,
+          "flyRide": 0.66
         },
         "neon": {
-          "noPotion": 0.48,
-          "fly": 0.72,
-          "ride": 0.72,
-          "flyRide": 0.96
+          "noPotion": 1.15,
+          "fly": 1.43,
+          "ride": 1.43,
+          "flyRide": 1.7
         },
         "mega": {
-          "noPotion": 1.92,
-          "fly": 2.88,
-          "ride": 2.88,
-          "flyRide": 3.84
+          "noPotion": 4.9,
+          "fly": 5.95,
+          "ride": 5.95,
+          "flyRide": 7
         }
       }
     },
@@ -10514,16 +10512,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.03,
+          "noPotion": 0.028,
           "fly": 0.22,
           "ride": 0.22,
-          "flyRide": 0.48
+          "flyRide": 0.478
         },
         "neon": {
-          "noPotion": 0.19,
+          "noPotion": 0.188,
           "fly": 0.46,
           "ride": 0.46,
-          "flyRide": 0.74
+          "flyRide": 0.738
         },
         "mega": {
           "noPotion": 0.75,
@@ -10570,16 +10568,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.02,
+          "noPotion": 0.025,
           "fly": 0.22,
           "ride": 0.22,
-          "flyRide": 0.48
+          "flyRide": 0.475
         },
         "neon": {
-          "noPotion": 0.17,
+          "noPotion": 0.175,
           "fly": 0.45,
           "ride": 0.45,
-          "flyRide": 0.72
+          "flyRide": 0.725
         },
         "mega": {
           "noPotion": 0.7,
@@ -10704,28 +10702,26 @@
     {
       "slug": "mole-pet",
       "name": "Mole Pet",
-      "sourceUrl": "https://adoptmetradingvalues.com/what-is-worth.php?id=2248&q=",
-      "sourceType": "manual",
-      "resolution": "manualTradable",
-      "notes": "Mapped to Mole on AMTV.",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
+      "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.06,
-          "fly": 0.09,
-          "ride": 0.09,
-          "flyRide": 0.12
+          "noPotion": 0.05,
+          "fly": 0.25,
+          "ride": 0.25,
+          "flyRide": 0.5
         },
         "neon": {
-          "noPotion": 0.24,
-          "fly": 0.36,
-          "ride": 0.36,
-          "flyRide": 0.48
+          "noPotion": 0.4,
+          "fly": 0.68,
+          "ride": 0.68,
+          "flyRide": 0.95
         },
         "mega": {
-          "noPotion": 0.96,
-          "fly": 1.44,
-          "ride": 1.44,
-          "flyRide": 1.92
+          "noPotion": 1.75,
+          "fly": 2.5,
+          "ride": 2.5,
+          "flyRide": 3.25
         }
       }
     },
@@ -11018,10 +11014,10 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.01,
+          "noPotion": 0.011,
           "fly": 0.21,
           "ride": 0.21,
-          "flyRide": 0.46
+          "flyRide": 0.461
         },
         "neon": {
           "noPotion": 0.06,
@@ -11102,13 +11098,13 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.01,
+          "noPotion": 0.012,
           "fly": 0.21,
           "ride": 0.21,
-          "flyRide": 0.46
+          "flyRide": 0.462
         },
         "neon": {
-          "noPotion": 0.05,
+          "noPotion": 0.055,
           "fly": 0.33,
           "ride": 0.33,
           "flyRide": 0.6
@@ -11154,7 +11150,7 @@
       "name": "Mummy Spider",
       "rarity": "r",
       "image": "/assets/pets/mummy-spider.png",
-      "sourceUrl": "https://adoptmevalues.app/values/mummy-spider",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
       "sourceType": "tracker",
       "values": {
         "default": {
@@ -11164,16 +11160,16 @@
           "flyRide": 0.48
         },
         "neon": {
-          "noPotion": 0.25,
-          "fly": 0.53,
-          "ride": 0.53,
-          "flyRide": 0.8
+          "noPotion": 0.2,
+          "fly": 0.48,
+          "ride": 0.48,
+          "flyRide": 0.75
         },
         "mega": {
-          "noPotion": 1.1,
-          "fly": 1.85,
-          "ride": 1.85,
-          "flyRide": 2.6
+          "noPotion": 0.8,
+          "fly": 1.55,
+          "ride": 1.55,
+          "flyRide": 2.3
         }
       }
     },
@@ -11182,26 +11178,26 @@
       "name": "Munchkin Cat",
       "rarity": "r",
       "image": "/assets/pets/munchkin-cat.png",
-      "sourceUrl": "https://adoptmevalues.app/values/munchkin-cat",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 11.5,
-          "fly": 12,
-          "ride": 11.95,
-          "flyRide": 13
+          "noPotion": 12,
+          "fly": 12.9,
+          "ride": 12.5,
+          "flyRide": 14
         },
         "neon": {
-          "noPotion": 40.5,
-          "fly": 41.25,
-          "ride": 41.25,
-          "flyRide": 42
+          "noPotion": 36.5,
+          "fly": 37.25,
+          "ride": 37.25,
+          "flyRide": 38
         },
         "mega": {
-          "noPotion": 142,
-          "fly": 143.9,
-          "ride": 143,
-          "flyRide": 145
+          "noPotion": 99,
+          "fly": 100.9,
+          "ride": 100,
+          "flyRide": 102
         }
       }
     },
@@ -11270,16 +11266,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.02,
+          "noPotion": 0.025,
           "fly": 0.22,
           "ride": 0.22,
-          "flyRide": 0.48
+          "flyRide": 0.475
         },
         "neon": {
-          "noPotion": 0.17,
+          "noPotion": 0.175,
           "fly": 0.45,
           "ride": 0.45,
-          "flyRide": 0.72
+          "flyRide": 0.725
         },
         "mega": {
           "noPotion": 0.8,
@@ -11858,10 +11854,10 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.01,
+          "noPotion": 0.011,
           "fly": 0.21,
           "ride": 0.21,
-          "flyRide": 0.46
+          "flyRide": 0.461
         },
         "neon": {
           "noPotion": 0.06,
@@ -11910,26 +11906,26 @@
       "name": "Pain au Chat",
       "rarity": "ur",
       "image": "/assets/pets/pain-au-chat.webp",
-      "sourceUrl": "https://adoptmevalues.app/values/pain-au-chat",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.5,
-          "fly": 0.72,
-          "ride": 0.72,
-          "flyRide": 1
+          "noPotion": 0.23,
+          "fly": 0.43,
+          "ride": 0.43,
+          "flyRide": 0.68
         },
         "neon": {
-          "noPotion": 2.65,
-          "fly": 2.55,
-          "ride": 2.55,
-          "flyRide": 3.3
+          "noPotion": 1.35,
+          "fly": 1.2,
+          "ride": 1.2,
+          "flyRide": 1.95
         },
         "mega": {
-          "noPotion": 11.45,
-          "fly": 13.1,
-          "ride": 12.45,
-          "flyRide": 14.2
+          "noPotion": 6,
+          "fly": 7.15,
+          "ride": 7,
+          "flyRide": 8.25
         }
       }
     },
@@ -11970,16 +11966,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.04,
+          "noPotion": 0.042,
           "fly": 0.24,
           "ride": 0.24,
-          "flyRide": 0.49
+          "flyRide": 0.492
         },
         "neon": {
-          "noPotion": 0.26,
+          "noPotion": 0.262,
           "fly": 0.54,
           "ride": 0.54,
-          "flyRide": 0.81
+          "flyRide": 0.812
         },
         "mega": {
           "noPotion": 1.15,
@@ -12446,13 +12442,13 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.01,
+          "noPotion": 0.012,
           "fly": 0.21,
           "ride": 0.21,
-          "flyRide": 0.46
+          "flyRide": 0.462
         },
         "neon": {
-          "noPotion": 0.05,
+          "noPotion": 0.055,
           "fly": 0.33,
           "ride": 0.33,
           "flyRide": 0.6
@@ -12720,28 +12716,26 @@
     {
       "slug": "praying-mantis-pet",
       "name": "Praying Mantis Pet",
-      "sourceUrl": "https://adoptmetradingvalues.com/what-is-worth.php?id=2251&q=",
-      "sourceType": "manual",
-      "resolution": "manualTradable",
-      "notes": "Mapped to Praying Mantis on AMTV.",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
+      "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.32,
-          "fly": 0.48,
-          "ride": 0.48,
-          "flyRide": 0.64
+          "noPotion": 0.16,
+          "fly": 0.36,
+          "ride": 0.36,
+          "flyRide": 0.61
         },
         "neon": {
-          "noPotion": 1.28,
-          "fly": 1.92,
-          "ride": 1.92,
-          "flyRide": 2.56
+          "noPotion": 1.05,
+          "fly": 1.33,
+          "ride": 1.33,
+          "flyRide": 1.6
         },
         "mega": {
-          "noPotion": 5.12,
-          "fly": 7.68,
-          "ride": 7.68,
-          "flyRide": 10.24
+          "noPotion": 4.5,
+          "fly": 5.5,
+          "ride": 5.5,
+          "flyRide": 6.5
         }
       }
     },
@@ -13090,16 +13084,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.02,
+          "noPotion": 0.015,
           "fly": 0.21,
           "ride": 0.21,
-          "flyRide": 0.46
+          "flyRide": 0.465
         },
         "neon": {
-          "noPotion": 0.12,
+          "noPotion": 0.125,
           "fly": 0.4,
           "ride": 0.4,
-          "flyRide": 0.68
+          "flyRide": 0.675
         },
         "mega": {
           "noPotion": 0.6,
@@ -13370,16 +13364,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.02,
+          "noPotion": 0.022,
           "fly": 0.22,
           "ride": 0.22,
-          "flyRide": 0.47
+          "flyRide": 0.472
         },
         "neon": {
-          "noPotion": 0.16,
+          "noPotion": 0.162,
           "fly": 0.44,
           "ride": 0.44,
-          "flyRide": 0.71
+          "flyRide": 0.712
         },
         "mega": {
           "noPotion": 0.65,
@@ -13678,16 +13672,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.04,
+          "noPotion": 0.035,
           "fly": 0.23,
           "ride": 0.23,
-          "flyRide": 0.48
+          "flyRide": 0.485
         },
         "neon": {
-          "noPotion": 0.22,
+          "noPotion": 0.225,
           "fly": 0.5,
           "ride": 0.5,
-          "flyRide": 0.78
+          "flyRide": 0.775
         },
         "mega": {
           "noPotion": 1,
@@ -14042,16 +14036,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.04,
+          "noPotion": 0.038,
           "fly": 0.23,
           "ride": 0.23,
-          "flyRide": 0.49
+          "flyRide": 0.488
         },
         "neon": {
-          "noPotion": 0.24,
+          "noPotion": 0.237,
           "fly": 0.51,
           "ride": 0.51,
-          "flyRide": 0.79
+          "flyRide": 0.788
         },
         "mega": {
           "noPotion": 1.05,
@@ -14350,13 +14344,13 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.01,
+          "noPotion": 0.013,
           "fly": 0.21,
           "ride": 0.21,
-          "flyRide": 0.46
+          "flyRide": 0.463
         },
         "neon": {
-          "noPotion": 0.06,
+          "noPotion": 0.065,
           "fly": 0.34,
           "ride": 0.34,
           "flyRide": 0.61
@@ -14430,26 +14424,26 @@
       "name": "Sakura Spirit",
       "rarity": "l",
       "image": "/assets/pets/sakura-spirit.png",
-      "sourceUrl": "https://adoptmevalues.app/values/sakura-spirit",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 10,
-          "fly": 10.45,
-          "ride": 10.4,
-          "flyRide": 11
+          "noPotion": 5.5,
+          "fly": 5.95,
+          "ride": 5.9,
+          "flyRide": 6.5
         },
         "neon": {
-          "noPotion": 42.25,
-          "fly": 43.2,
-          "ride": 43.2,
-          "flyRide": 44
+          "noPotion": 23.25,
+          "fly": 24.2,
+          "ride": 24.2,
+          "flyRide": 25
         },
         "mega": {
-          "noPotion": 175,
-          "fly": 176.9,
-          "ride": 176,
-          "flyRide": 178
+          "noPotion": 99,
+          "fly": 100.9,
+          "ride": 100,
+          "flyRide": 102
         }
       }
     },
@@ -15134,16 +15128,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.04,
+          "noPotion": 0.035,
           "fly": 0.23,
           "ride": 0.23,
-          "flyRide": 0.48
+          "flyRide": 0.485
         },
         "neon": {
-          "noPotion": 0.22,
+          "noPotion": 0.225,
           "fly": 0.5,
           "ride": 0.5,
-          "flyRide": 0.78
+          "flyRide": 0.775
         },
         "mega": {
           "noPotion": 1,
@@ -15218,16 +15212,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.02,
+          "noPotion": 0.022,
           "fly": 0.22,
           "ride": 0.22,
-          "flyRide": 0.47
+          "flyRide": 0.472
         },
         "neon": {
-          "noPotion": 0.16,
+          "noPotion": 0.162,
           "fly": 0.44,
           "ride": 0.44,
-          "flyRide": 0.71
+          "flyRide": 0.712
         },
         "mega": {
           "noPotion": 0.75,
@@ -15582,16 +15576,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.02,
+          "noPotion": 0.015,
           "fly": 0.21,
           "ride": 0.21,
-          "flyRide": 0.46
+          "flyRide": 0.465
         },
         "neon": {
-          "noPotion": 0.12,
+          "noPotion": 0.125,
           "fly": 0.4,
           "ride": 0.4,
-          "flyRide": 0.68
+          "flyRide": 0.675
         },
         "mega": {
           "noPotion": 0.6,
@@ -16107,7 +16101,7 @@
     },
     {
       "slug": "stingray",
-      "name": "Stingroy",
+      "name": "Stingray",
       "rarity": "c",
       "image": "/assets/pets/stingray.png",
       "sourceUrl": "https://adoptmevalues.app/values/stingray",
@@ -16366,16 +16360,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.03,
+          "noPotion": 0.028,
           "fly": 0.22,
           "ride": 0.22,
-          "flyRide": 0.48
+          "flyRide": 0.478
         },
         "neon": {
-          "noPotion": 0.19,
+          "noPotion": 0.188,
           "fly": 0.46,
           "ride": 0.46,
-          "flyRide": 0.74
+          "flyRide": 0.738
         },
         "mega": {
           "noPotion": 0.75,
@@ -16450,16 +16444,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.52,
-          "fly": 0.82,
-          "ride": 0.82,
-          "flyRide": 1.23
+          "noPotion": 0.525,
+          "fly": 0.825,
+          "ride": 0.825,
+          "flyRide": 1.225
         },
         "neon": {
           "noPotion": 2.4,
-          "fly": 2.88,
-          "ride": 2.88,
-          "flyRide": 3.68
+          "fly": 2.875,
+          "ride": 2.875,
+          "flyRide": 3.675
         },
         "mega": {
           "noPotion": 11.3,
@@ -16534,16 +16528,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.04,
+          "noPotion": 0.038,
           "fly": 0.23,
           "ride": 0.23,
-          "flyRide": 0.49
+          "flyRide": 0.488
         },
         "neon": {
-          "noPotion": 0.24,
+          "noPotion": 0.237,
           "fly": 0.51,
           "ride": 0.51,
-          "flyRide": 0.79
+          "flyRide": 0.788
         },
         "mega": {
           "noPotion": 1.05,
@@ -17150,16 +17144,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.02,
+          "noPotion": 0.025,
           "fly": 0.22,
           "ride": 0.22,
-          "flyRide": 0.48
+          "flyRide": 0.475
         },
         "neon": {
-          "noPotion": 0.22,
+          "noPotion": 0.225,
           "fly": 0.5,
           "ride": 0.5,
-          "flyRide": 0.78
+          "flyRide": 0.775
         },
         "mega": {
           "noPotion": 1,
@@ -17479,7 +17473,7 @@
     },
     {
       "slug": "vermilion-butterfly",
-      "name": "Vermillion Butterfly",
+      "name": "Vermilion Butterfly",
       "rarity": "ur",
       "image": "/assets/pets/vermilion-butterfly.png",
       "sourceUrl": "https://adoptmevalues.app/values/vermilion-butterfly",
@@ -17570,16 +17564,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.04,
+          "noPotion": 0.035,
           "fly": 0.23,
           "ride": 0.23,
-          "flyRide": 0.48
+          "flyRide": 0.485
         },
         "neon": {
-          "noPotion": 0.22,
+          "noPotion": 0.225,
           "fly": 0.5,
           "ride": 0.5,
-          "flyRide": 0.78
+          "flyRide": 0.775
         },
         "mega": {
           "noPotion": 0.9,
@@ -17816,28 +17810,26 @@
     {
       "slug": "weevil-pet",
       "name": "Weevil Pet",
-      "sourceUrl": "https://adoptmetradingvalues.com/what-is-worth/2249",
-      "sourceType": "manual",
-      "resolution": "manualTradable",
-      "notes": "Mapped to Weevil on AMTV.",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
+      "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.1,
-          "fly": 0.15,
-          "ride": 0.15,
-          "flyRide": 0.2
+          "noPotion": 0.04,
+          "fly": 0.24,
+          "ride": 0.24,
+          "flyRide": 0.49
         },
         "neon": {
           "noPotion": 0.4,
-          "fly": 0.6,
-          "ride": 0.6,
-          "flyRide": 0.8
+          "fly": 0.68,
+          "ride": 0.68,
+          "flyRide": 0.95
         },
         "mega": {
-          "noPotion": 1.6,
-          "fly": 2.4,
-          "ride": 2.4,
-          "flyRide": 3.2
+          "noPotion": 1.75,
+          "fly": 2.5,
+          "ride": 2.5,
+          "flyRide": 3.25
         }
       }
     },
@@ -17878,16 +17870,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.05,
+          "noPotion": 0.048,
           "fly": 0.24,
           "ride": 0.24,
-          "flyRide": 0.5
+          "flyRide": 0.498
         },
         "neon": {
-          "noPotion": 0.29,
+          "noPotion": 0.287,
           "fly": 0.56,
           "ride": 0.56,
-          "flyRide": 0.84
+          "flyRide": 0.837
         },
         "mega": {
           "noPotion": 1.25,
@@ -18018,16 +18010,16 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.52,
-          "fly": 0.82,
-          "ride": 0.82,
-          "flyRide": 1.23
+          "noPotion": 0.525,
+          "fly": 0.825,
+          "ride": 0.825,
+          "flyRide": 1.225
         },
         "neon": {
           "noPotion": 2.4,
-          "fly": 2.88,
-          "ride": 2.88,
-          "flyRide": 3.68
+          "fly": 2.875,
+          "ride": 2.875,
+          "flyRide": 3.675
         },
         "mega": {
           "noPotion": 11.3,
@@ -18235,7 +18227,7 @@
     },
     {
       "slug": "wooly-rhino",
-      "name": "Wooly Rhino",
+      "name": "Woolly Rhino",
       "rarity": "ur",
       "image": "/assets/pets/wooly-rhino.png",
       "sourceUrl": "https://adoptmevalues.app/values/wooly-rhino",
@@ -18263,7 +18255,7 @@
     },
     {
       "slug": "wren",
-      "name": "Wron",
+      "name": "Wren",
       "rarity": "r",
       "image": "/assets/pets/wren.png",
       "sourceUrl": "https://adoptmevalues.app/values/wren",
@@ -18406,26 +18398,26 @@
       "name": "Yule Log Dog",
       "rarity": "l",
       "image": "/assets/pets/yule-log-dog.png",
-      "sourceUrl": "https://adoptmevalues.app/values/yule-log-dog",
+      "sourceUrl": "https://www.adoptmevalues.app/values",
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 1.85,
-          "fly": 2.15,
-          "ride": 2.15,
-          "flyRide": 2.55
+          "noPotion": 1.35,
+          "fly": 1.65,
+          "ride": 1.65,
+          "flyRide": 2.05
         },
         "neon": {
-          "noPotion": 8.75,
-          "fly": 9.7,
-          "ride": 9.7,
-          "flyRide": 10.5
+          "noPotion": 6.75,
+          "fly": 7.7,
+          "ride": 7.7,
+          "flyRide": 8.5
         },
         "mega": {
-          "noPotion": 41,
-          "fly": 42.9,
-          "ride": 42,
-          "flyRide": 44
+          "noPotion": 33,
+          "fly": 34.9,
+          "ride": 34,
+          "flyRide": 36
         }
       }
     },
@@ -18596,6 +18588,1546 @@
           "flyRide": 27.4
         }
       }
+    },
+    {
+      "slug": "reindeer-dragon",
+      "name": "Reindeer Dragon",
+      "rarity": "l",
+      "image": "/assets/pets/reindeer-dragon.png",
+      "values": {
+        "default": {
+          "noPotion": 0.5,
+          "fly": 0.8,
+          "ride": 0.8,
+          "flyRide": 1.2
+        },
+        "neon": {
+          "noPotion": 2.25,
+          "fly": 2.7,
+          "ride": 2.7,
+          "flyRide": 3.5
+        },
+        "mega": {
+          "noPotion": 10.65,
+          "fly": 12.55,
+          "ride": 11.65,
+          "flyRide": 13.65
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "slug": "snowshoe-hare",
+      "name": "Snowshoe Hare",
+      "rarity": "r",
+      "image": "/assets/pets/snowshoe-hare.png",
+      "values": {
+        "default": {
+          "noPotion": 0.05,
+          "fly": 0.25,
+          "ride": 0.25,
+          "flyRide": 0.5
+        },
+        "neon": {
+          "noPotion": 0.45,
+          "fly": 0.73,
+          "ride": 0.73,
+          "flyRide": 1
+        },
+        "mega": {
+          "noPotion": 2,
+          "fly": 2.75,
+          "ride": 2.75,
+          "flyRide": 3.5
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "slug": "pom-pom-lemming",
+      "name": "Pom Pom Lemming",
+      "rarity": "u",
+      "image": "/assets/pets/pom-pom-lemming.png",
+      "values": {
+        "default": {
+          "noPotion": 0.035,
+          "fly": 0.23,
+          "ride": 0.23,
+          "flyRide": 0.485
+        },
+        "neon": {
+          "noPotion": 0.275,
+          "fly": 0.55,
+          "ride": 0.55,
+          "flyRide": 0.825
+        },
+        "mega": {
+          "noPotion": 1.2,
+          "fly": 1.95,
+          "ride": 1.95,
+          "flyRide": 2.7
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "slug": "pupcicle",
+      "name": "Pupcicle",
+      "rarity": "ur",
+      "image": "/assets/pets/pupcicle.png",
+      "values": {
+        "default": {
+          "noPotion": 0.4,
+          "fly": 0.6,
+          "ride": 0.6,
+          "flyRide": 0.85
+        },
+        "neon": {
+          "noPotion": 2.15,
+          "fly": 2.48,
+          "ride": 2.48,
+          "flyRide": 2.8
+        },
+        "mega": {
+          "noPotion": 9.45,
+          "fly": 11.1,
+          "ride": 10.45,
+          "flyRide": 12.2
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "slug": "tilcayo",
+      "name": "Tilcayo",
+      "rarity": "l",
+      "image": "/assets/pets/tilcayo.png",
+      "values": {
+        "default": {
+          "noPotion": 17,
+          "fly": 17.45,
+          "ride": 17.4,
+          "flyRide": 18
+        },
+        "neon": {
+          "noPotion": 73,
+          "fly": 74,
+          "ride": 74,
+          "flyRide": 75
+        },
+        "mega": {
+          "noPotion": 310,
+          "fly": 311.9,
+          "ride": 311,
+          "flyRide": 313
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "slug": "hooray",
+      "name": "Hooray",
+      "rarity": "ur",
+      "image": "/assets/pets/hooray.png",
+      "values": {
+        "default": {
+          "noPotion": 0.23,
+          "fly": 0.43,
+          "ride": 0.43,
+          "flyRide": 0.68
+        },
+        "neon": {
+          "noPotion": 1.35,
+          "fly": 1.65,
+          "ride": 1.65,
+          "flyRide": 1.95
+        },
+        "mega": {
+          "noPotion": 6,
+          "fly": 7.15,
+          "ride": 7,
+          "flyRide": 8.25
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "slug": "strawberry-hatchlings",
+      "name": "Strawberry Hatchlings",
+      "rarity": "l",
+      "image": "/assets/pets/strawberry-hatchlings.png",
+      "values": {
+        "default": {
+          "noPotion": 12.75,
+          "fly": 13.2,
+          "ride": 13.15,
+          "flyRide": 13.75
+        },
+        "neon": {
+          "noPotion": 53,
+          "fly": 54,
+          "ride": 54,
+          "flyRide": 55
+        },
+        "mega": {
+          "noPotion": 223,
+          "fly": 224.9,
+          "ride": 224,
+          "flyRide": 226
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "slug": "clockwork-mouse",
+      "name": "Clockwork Mouse",
+      "rarity": "c",
+      "image": "/assets/pets/clockwork-mouse.png",
+      "values": {
+        "default": {
+          "noPotion": 0.02,
+          "fly": 0.22,
+          "ride": 0.22,
+          "flyRide": 0.47
+        },
+        "neon": {
+          "noPotion": 0.15,
+          "fly": 0.43,
+          "ride": 0.43,
+          "flyRide": 0.7
+        },
+        "mega": {
+          "noPotion": 0.7,
+          "fly": 1.45,
+          "ride": 1.45,
+          "flyRide": 2.2
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "slug": "teddy-bear-friend",
+      "name": "Teddy Bear Friend",
+      "rarity": "u",
+      "image": "/assets/pets/teddy-bear-friend.png",
+      "values": {
+        "default": {
+          "noPotion": 0.03,
+          "fly": 0.23,
+          "ride": 0.23,
+          "flyRide": 0.48
+        },
+        "neon": {
+          "noPotion": 0.2,
+          "fly": 0.48,
+          "ride": 0.48,
+          "flyRide": 0.75
+        },
+        "mega": {
+          "noPotion": 0.9,
+          "fly": 1.65,
+          "ride": 1.65,
+          "flyRide": 2.4
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "slug": "ezo-flying-squirrel",
+      "name": "Ezo Flying Squirrel",
+      "rarity": "ur",
+      "image": "/assets/pets/ezo-flying-squirrel.png",
+      "values": {
+        "default": {
+          "noPotion": 0.08,
+          "fly": 0.28,
+          "ride": 0.28,
+          "flyRide": 0.53
+        },
+        "neon": {
+          "noPotion": 0.6,
+          "fly": 0.88,
+          "ride": 0.88,
+          "flyRide": 1.15
+        },
+        "mega": {
+          "noPotion": 2.6,
+          "fly": 3.43,
+          "ride": 3.43,
+          "flyRide": 4.25
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "slug": "chocolate-guinea-pig",
+      "name": "Chocolate Dutch Guinea Pig",
+      "rarity": "ur",
+      "image": "/assets/pets/chocolate-guinea-pig.png",
+      "values": {
+        "default": {
+          "noPotion": 1.7,
+          "fly": 1.95,
+          "ride": 1.95,
+          "flyRide": 2.25
+        },
+        "neon": {
+          "noPotion": 8.25,
+          "fly": 8.8,
+          "ride": 8.8,
+          "flyRide": 9.35
+        },
+        "mega": {
+          "noPotion": 35.4,
+          "fly": 37.3,
+          "ride": 36.4,
+          "flyRide": 38.4
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "slug": "easter-bunny",
+      "name": "Easter Bunny",
+      "rarity": "l",
+      "image": "/assets/pets/easter-bunny.png",
+      "values": {
+        "default": {
+          "noPotion": 0.12,
+          "fly": 0.42,
+          "ride": 0.42,
+          "flyRide": 0.82
+        },
+        "neon": {
+          "noPotion": 0.54,
+          "fly": 0.85,
+          "ride": 0.85,
+          "flyRide": 1.6
+        },
+        "mega": {
+          "noPotion": 2.5,
+          "fly": 4.4,
+          "ride": 3.5,
+          "flyRide": 5.5
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "slug": "electric-hornet",
+      "name": "Electric Hornet",
+      "rarity": "ur",
+      "image": "/assets/pets/electric-hornet.png",
+      "values": {
+        "default": {
+          "noPotion": 0.1,
+          "fly": 0.3,
+          "ride": 0.3,
+          "flyRide": 0.55
+        },
+        "neon": {
+          "noPotion": 0.7,
+          "fly": 0.98,
+          "ride": 0.98,
+          "flyRide": 1.25
+        },
+        "mega": {
+          "noPotion": 3,
+          "fly": 3.88,
+          "ride": 3.88,
+          "flyRide": 4.75
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "slug": "flash-weasel",
+      "name": "Flash Weasel",
+      "rarity": "l",
+      "image": "/assets/pets/flash-weasel.png",
+      "values": {
+        "default": {
+          "noPotion": 2.15,
+          "fly": 2.5,
+          "ride": 2.45,
+          "flyRide": 2.9
+        },
+        "neon": {
+          "noPotion": 9.5,
+          "fly": 10.5,
+          "ride": 10.5,
+          "flyRide": 11.5
+        },
+        "mega": {
+          "noPotion": 45,
+          "fly": 46.9,
+          "ride": 46,
+          "flyRide": 48
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "slug": "red-guinea-pig",
+      "name": "Red Dutch Guinea Pig",
+      "rarity": "l",
+      "image": "/assets/pets/red-guinea-pig.png",
+      "values": {
+        "default": {
+          "noPotion": 3.75,
+          "fly": 4.1,
+          "ride": 4.05,
+          "flyRide": 4.5
+        },
+        "neon": {
+          "noPotion": 17.25,
+          "fly": 18.2,
+          "ride": 18.2,
+          "flyRide": 19
+        },
+        "mega": {
+          "noPotion": 77,
+          "fly": 78.9,
+          "ride": 78,
+          "flyRide": 80
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "slug": "thunderfisher",
+      "name": "Thunderfisher",
+      "rarity": "r",
+      "image": "/assets/pets/thunderfisher.png",
+      "values": {
+        "default": {
+          "noPotion": 0.05,
+          "fly": 0.25,
+          "ride": 0.25,
+          "flyRide": 0.5
+        },
+        "neon": {
+          "noPotion": 0.35,
+          "fly": 0.15,
+          "ride": 0.15,
+          "flyRide": 0.9
+        },
+        "mega": {
+          "noPotion": 1.5,
+          "fly": 2.25,
+          "ride": 2.25,
+          "flyRide": 3
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "slug": "tortoiseshell-guinea-pig",
+      "name": "Tortoiseshell Guinea Pig",
+      "rarity": "l",
+      "image": "/assets/pets/tortoiseshell-guinea-pig.png",
+      "values": {
+        "default": {
+          "noPotion": 11,
+          "fly": 11.45,
+          "ride": 11.4,
+          "flyRide": 12
+        },
+        "neon": {
+          "noPotion": 46,
+          "fly": 47,
+          "ride": 47,
+          "flyRide": 48
+        },
+        "mega": {
+          "noPotion": 191,
+          "fly": 192.9,
+          "ride": 192,
+          "flyRide": 194
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "2D Doggy",
+      "slug": "2d-doggy",
+      "image": "/assets/pets/2d-doggy.png",
+      "rarity": "l",
+      "values": {
+        "default": {
+          "noPotion": 1.25,
+          "fly": 1.55,
+          "ride": 1.55,
+          "flyRide": 1.95
+        },
+        "neon": {
+          "noPotion": 6.25,
+          "fly": 7.2,
+          "ride": 7.2,
+          "flyRide": 8
+        },
+        "mega": {
+          "noPotion": 31,
+          "fly": 32.9,
+          "ride": 32,
+          "flyRide": 34
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Aestus",
+      "slug": "aestus",
+      "image": "/assets/pets/aestus.png",
+      "rarity": "l",
+      "values": {
+        "default": {
+          "noPotion": 2.5,
+          "fly": 2.9,
+          "ride": 2.85,
+          "flyRide": 3.35
+        },
+        "neon": {
+          "noPotion": 11,
+          "fly": 12,
+          "ride": 12,
+          "flyRide": 13
+        },
+        "mega": {
+          "noPotion": 51,
+          "fly": 52.9,
+          "ride": 52,
+          "flyRide": 54
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Bee",
+      "slug": "bee",
+      "image": "/assets/pets/bee.png",
+      "rarity": "ur",
+      "values": {
+        "default": {
+          "noPotion": 0.11,
+          "fly": 0.31,
+          "ride": 0.31,
+          "flyRide": 0.56
+        },
+        "neon": {
+          "noPotion": 0.8,
+          "fly": 1.08,
+          "ride": 1.08,
+          "flyRide": 1.35
+        },
+        "mega": {
+          "noPotion": 3.4,
+          "fly": 4.33,
+          "ride": 4.33,
+          "flyRide": 5.25
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Bobageist",
+      "slug": "bobageist",
+      "image": "/assets/pets/bobageist.png",
+      "rarity": "ur",
+      "values": {
+        "default": {
+          "noPotion": 0.06,
+          "fly": 0.26,
+          "ride": 0.26,
+          "flyRide": 0.51
+        },
+        "neon": {
+          "noPotion": 0.35,
+          "fly": 0.63,
+          "ride": 0.63,
+          "flyRide": 0.9
+        },
+        "mega": {
+          "noPotion": 1.5,
+          "fly": 2.25,
+          "ride": 2.25,
+          "flyRide": 3
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Bubblegeist",
+      "slug": "bubblegeist",
+      "image": "/assets/pets/bubblegeist.png",
+      "rarity": "l",
+      "values": {
+        "default": {
+          "noPotion": 0.18,
+          "fly": 0.48,
+          "ride": 0.48,
+          "flyRide": 0.88
+        },
+        "neon": {
+          "noPotion": 0.85,
+          "fly": 1.1,
+          "ride": 1.1,
+          "flyRide": 1.9
+        },
+        "mega": {
+          "noPotion": 4.25,
+          "fly": 6.15,
+          "ride": 5.25,
+          "flyRide": 7.25
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Burger Bear",
+      "slug": "burger-bear",
+      "image": "/assets/pets/burger-bear.png",
+      "rarity": "ur",
+      "values": {
+        "default": {
+          "noPotion": 0.55,
+          "fly": 0.77,
+          "ride": 0.77,
+          "flyRide": 1.05
+        },
+        "neon": {
+          "noPotion": 2.8,
+          "fly": 3.18,
+          "ride": 3.18,
+          "flyRide": 3.55
+        },
+        "mega": {
+          "noPotion": 12.2,
+          "fly": 14.1,
+          "ride": 13.2,
+          "flyRide": 15.2
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Caramelgeist",
+      "slug": "caramelgeist",
+      "image": "/assets/pets/caramelgeist.png",
+      "rarity": "u",
+      "values": {
+        "default": {
+          "noPotion": 0.025,
+          "fly": 0.22,
+          "ride": 0.22,
+          "flyRide": 0.475
+        },
+        "neon": {
+          "noPotion": 0.175,
+          "fly": 0.45,
+          "ride": 0.45,
+          "flyRide": 0.725
+        },
+        "mega": {
+          "noPotion": 0.8,
+          "fly": 1.55,
+          "ride": 1.55,
+          "flyRide": 2.3
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Chestnut Glyptodon",
+      "slug": "chestnut-glyptodon",
+      "image": "/assets/pets/chestnut-glyptodon.png",
+      "rarity": "r",
+      "values": {
+        "default": {
+          "noPotion": 0.04,
+          "fly": 0.24,
+          "ride": 0.24,
+          "flyRide": 0.49
+        },
+        "neon": {
+          "noPotion": 0.25,
+          "fly": 0.53,
+          "ride": 0.53,
+          "flyRide": 0.8
+        },
+        "mega": {
+          "noPotion": 1.1,
+          "fly": 1.85,
+          "ride": 1.85,
+          "flyRide": 2.6
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Chihuahua",
+      "slug": "chihuahua",
+      "image": "/assets/pets/chihuahua.png",
+      "rarity": "ur",
+      "values": {
+        "default": {
+          "noPotion": 0.29,
+          "fly": 0.49,
+          "ride": 0.49,
+          "flyRide": 0.74
+        },
+        "neon": {
+          "noPotion": 1.65,
+          "fly": 1.95,
+          "ride": 1.95,
+          "flyRide": 2.25
+        },
+        "mega": {
+          "noPotion": 7.25,
+          "fly": 8.65,
+          "ride": 8.25,
+          "flyRide": 9.75
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Clubtail Dragonfly",
+      "slug": "clubtail-dragonfly",
+      "image": "/assets/pets/clubtail-dragonfly.png",
+      "rarity": "u",
+      "values": {
+        "default": {
+          "noPotion": 0.022,
+          "fly": 0.22,
+          "ride": 0.22,
+          "flyRide": 0.472
+        },
+        "neon": {
+          "noPotion": 0.162,
+          "fly": 0.44,
+          "ride": 0.44,
+          "flyRide": 0.712
+        },
+        "mega": {
+          "noPotion": 0.75,
+          "fly": 1.5,
+          "ride": 1.5,
+          "flyRide": 2.25
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Forest Sprite",
+      "slug": "forest-sprite",
+      "image": "/assets/pets/forest-sprite.png",
+      "rarity": "c",
+      "values": {
+        "default": {
+          "noPotion": 0.02,
+          "fly": 0.22,
+          "ride": 0.22,
+          "flyRide": 0.47
+        },
+        "neon": {
+          "noPotion": 0.15,
+          "fly": 0.43,
+          "ride": 0.43,
+          "flyRide": 0.7
+        },
+        "mega": {
+          "noPotion": 0.7,
+          "fly": 1.45,
+          "ride": 1.45,
+          "flyRide": 2.2
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Gaelic Fae",
+      "slug": "gaelic-fae",
+      "image": "/assets/pets/gaelic-fae.png",
+      "rarity": "ur",
+      "values": {
+        "default": {
+          "noPotion": 1.83,
+          "fly": 2.08,
+          "ride": 2.08,
+          "flyRide": 2.38
+        },
+        "neon": {
+          "noPotion": 8.9,
+          "fly": 9.45,
+          "ride": 9.45,
+          "flyRide": 10
+        },
+        "mega": {
+          "noPotion": 38,
+          "fly": 39.9,
+          "ride": 39,
+          "flyRide": 41
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Gecko Ducky",
+      "slug": "gecko-ducky",
+      "image": "/assets/pets/gecko-ducky.png",
+      "rarity": "c",
+      "values": {
+        "default": {
+          "noPotion": 0.04,
+          "fly": 0.24,
+          "ride": 0.24,
+          "flyRide": 0.49
+        },
+        "neon": {
+          "noPotion": 0.3,
+          "fly": 0.58,
+          "ride": 0.58,
+          "flyRide": 0.85
+        },
+        "mega": {
+          "noPotion": 1.3,
+          "fly": 2.05,
+          "ride": 2.05,
+          "flyRide": 2.8
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "General Sheepdog",
+      "slug": "general-sheepdog",
+      "image": "/assets/pets/general-sheepdog.png",
+      "rarity": "r",
+      "values": {
+        "default": {
+          "noPotion": 0.4,
+          "fly": 0.6,
+          "ride": 0.6,
+          "flyRide": 0.85
+        },
+        "neon": {
+          "noPotion": 2.1,
+          "fly": 2.43,
+          "ride": 2.43,
+          "flyRide": 2.75
+        },
+        "mega": {
+          "noPotion": 9.25,
+          "fly": 10.9,
+          "ride": 10.25,
+          "flyRide": 12
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Irish Setter",
+      "slug": "irish-setter",
+      "image": "/assets/pets/irish-setter.png",
+      "rarity": "u",
+      "values": {
+        "default": {
+          "noPotion": 0.03,
+          "fly": 0.23,
+          "ride": 0.23,
+          "flyRide": 0.48
+        },
+        "neon": {
+          "noPotion": 0.2,
+          "fly": 0.48,
+          "ride": 0.48,
+          "flyRide": 0.75
+        },
+        "mega": {
+          "noPotion": 0.9,
+          "fly": 1.65,
+          "ride": 1.65,
+          "flyRide": 2.4
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Jacobin Pigeon",
+      "slug": "jacobin-pigeon",
+      "image": "/assets/pets/jacobin-pigeon.png",
+      "rarity": "c",
+      "values": {
+        "default": {
+          "noPotion": 0.03,
+          "fly": 0.23,
+          "ride": 0.23,
+          "flyRide": 0.48
+        },
+        "neon": {
+          "noPotion": 0.2,
+          "fly": 0.48,
+          "ride": 0.48,
+          "flyRide": 0.75
+        },
+        "mega": {
+          "noPotion": 0.9,
+          "fly": 1.65,
+          "ride": 1.65,
+          "flyRide": 2.4
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Jumpscare",
+      "slug": "jumpscare",
+      "image": "/assets/pets/jumpscare.png",
+      "rarity": "r",
+      "values": {
+        "default": {
+          "noPotion": 0.05,
+          "fly": 0.25,
+          "ride": 0.25,
+          "flyRide": 0.5
+        },
+        "neon": {
+          "noPotion": 0.35,
+          "fly": 0.63,
+          "ride": 0.63,
+          "flyRide": 0.9
+        },
+        "mega": {
+          "noPotion": 1.5,
+          "fly": 2.25,
+          "ride": 2.25,
+          "flyRide": 3
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Kiwi Kiwi",
+      "slug": "kiwi-kiwi",
+      "image": "/assets/pets/kiwi-kiwi.png",
+      "rarity": "l",
+      "values": {
+        "default": {
+          "noPotion": 0.575,
+          "fly": 0.925,
+          "ride": 0.875,
+          "flyRide": 1.325
+        },
+        "neon": {
+          "noPotion": 2.275,
+          "fly": 3.225,
+          "ride": 3.225,
+          "flyRide": 4.025
+        },
+        "mega": {
+          "noPotion": 12.7,
+          "fly": 14.6,
+          "ride": 13.7,
+          "flyRide": 15.7
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Nurse Shark",
+      "slug": "nurse-shark",
+      "image": "/assets/pets/nurse-shark.png",
+      "rarity": "r",
+      "values": {
+        "default": {
+          "noPotion": 0.05,
+          "fly": 0.25,
+          "ride": 0.25,
+          "flyRide": 0.5
+        },
+        "neon": {
+          "noPotion": 0.35,
+          "fly": 0.63,
+          "ride": 0.63,
+          "flyRide": 0.9
+        },
+        "mega": {
+          "noPotion": 1.5,
+          "fly": 2.25,
+          "ride": 2.25,
+          "flyRide": 3
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Oakee",
+      "slug": "oakee",
+      "image": "/assets/pets/oakee.png",
+      "rarity": "u",
+      "values": {
+        "default": {
+          "noPotion": 0.025,
+          "fly": 0.22,
+          "ride": 0.22,
+          "flyRide": 0.475
+        },
+        "neon": {
+          "noPotion": 0.175,
+          "fly": 0.45,
+          "ride": 0.45,
+          "flyRide": 0.725
+        },
+        "mega": {
+          "noPotion": 0.8,
+          "fly": 1.55,
+          "ride": 1.55,
+          "flyRide": 2.3
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Oakee Knight",
+      "slug": "oakee-knight",
+      "image": "/assets/pets/oakee-knight.png",
+      "rarity": "ur",
+      "values": {
+        "default": {
+          "noPotion": 0.05,
+          "fly": 0.25,
+          "ride": 0.25,
+          "flyRide": 0.5
+        },
+        "neon": {
+          "noPotion": 0.3,
+          "fly": 0.58,
+          "ride": 0.58,
+          "flyRide": 0.85
+        },
+        "mega": {
+          "noPotion": 1.3,
+          "fly": 2.05,
+          "ride": 2.05,
+          "flyRide": 2.8
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Oakee Wizard",
+      "slug": "oakee-wizard",
+      "image": "/assets/pets/oakee-wizard.png",
+      "rarity": "l",
+      "values": {
+        "default": {
+          "noPotion": 0.13,
+          "fly": 0.43,
+          "ride": 0.43,
+          "flyRide": 0.83
+        },
+        "neon": {
+          "noPotion": 0.59,
+          "fly": 0.85,
+          "ride": 0.85,
+          "flyRide": 1.65
+        },
+        "mega": {
+          "noPotion": 2.75,
+          "fly": 4.65,
+          "ride": 3.75,
+          "flyRide": 5.75
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Pandaguin Glooptodog",
+      "slug": "pandaguin-glooptodog",
+      "image": "/assets/pets/pandaguin-glooptodog.png",
+      "rarity": "r",
+      "values": {
+        "default": {
+          "noPotion": 0.05,
+          "fly": 0.25,
+          "ride": 0.25,
+          "flyRide": 0.5
+        },
+        "neon": {
+          "noPotion": 0.45,
+          "fly": 0.73,
+          "ride": 0.73,
+          "flyRide": 1
+        },
+        "mega": {
+          "noPotion": 2,
+          "fly": 2.75,
+          "ride": 2.75,
+          "flyRide": 3.5
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Pilot Gull",
+      "slug": "pilot-gull",
+      "image": "/assets/pets/pilot-gull.png",
+      "rarity": "r",
+      "values": {
+        "default": {
+          "noPotion": 0.03,
+          "fly": 0.23,
+          "ride": 0.23,
+          "flyRide": 0.48
+        },
+        "neon": {
+          "noPotion": 0.2,
+          "fly": 0.48,
+          "ride": 0.48,
+          "flyRide": 0.75
+        },
+        "mega": {
+          "noPotion": 0.8,
+          "fly": 1.55,
+          "ride": 1.55,
+          "flyRide": 2.3
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Rainbow Trout",
+      "slug": "rainbow-trout",
+      "image": "/assets/pets/rainbow-trout.png",
+      "rarity": "ur",
+      "values": {
+        "default": {
+          "noPotion": 0.05,
+          "fly": 0.25,
+          "ride": 0.25,
+          "flyRide": 0.5
+        },
+        "neon": {
+          "noPotion": 0.3,
+          "fly": 0.58,
+          "ride": 0.58,
+          "flyRide": 0.85
+        },
+        "mega": {
+          "noPotion": 1.3,
+          "fly": 2.05,
+          "ride": 2.05,
+          "flyRide": 2.8
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Red Panda Ducky",
+      "slug": "red-panda-ducky",
+      "image": "/assets/pets/red-panda-ducky.png",
+      "rarity": "c",
+      "values": {
+        "default": {
+          "noPotion": 0.06,
+          "fly": 0.26,
+          "ride": 0.26,
+          "flyRide": 0.51
+        },
+        "neon": {
+          "noPotion": 0.4,
+          "fly": 0.68,
+          "ride": 0.68,
+          "flyRide": 0.95
+        },
+        "mega": {
+          "noPotion": 1.75,
+          "fly": 2.5,
+          "ride": 2.5,
+          "flyRide": 3.25
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "River Otter",
+      "slug": "river-otter",
+      "image": "/assets/pets/river-otter.png",
+      "rarity": "r",
+      "values": {
+        "default": {
+          "noPotion": 0.035,
+          "fly": 0.23,
+          "ride": 0.23,
+          "flyRide": 0.485
+        },
+        "neon": {
+          "noPotion": 0.275,
+          "fly": 0.55,
+          "ride": 0.55,
+          "flyRide": 0.825
+        },
+        "mega": {
+          "noPotion": 1.2,
+          "fly": 1.95,
+          "ride": 1.95,
+          "flyRide": 2.7
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Ruddy Duck",
+      "slug": "ruddy-duck",
+      "image": "/assets/pets/ruddy-duck.png",
+      "rarity": "r",
+      "values": {
+        "default": {
+          "noPotion": 0.028,
+          "fly": 0.22,
+          "ride": 0.22,
+          "flyRide": 0.477
+        },
+        "neon": {
+          "noPotion": 0.188,
+          "fly": 0.46,
+          "ride": 0.46,
+          "flyRide": 0.738
+        },
+        "mega": {
+          "noPotion": 0.75,
+          "fly": 1.5,
+          "ride": 1.5,
+          "flyRide": 2.25
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "S'mores Raccoon",
+      "slug": "smores-raccoon",
+      "image": "/assets/pets/smores-raccoon.png",
+      "rarity": "ur",
+      "values": {
+        "default": {
+          "noPotion": 0.97,
+          "fly": 1.19,
+          "ride": 1.19,
+          "flyRide": 1.47
+        },
+        "neon": {
+          "noPotion": 4.65,
+          "fly": 5.15,
+          "ride": 5.15,
+          "flyRide": 5.65
+        },
+        "mega": {
+          "noPotion": 20.6,
+          "fly": 22.5,
+          "ride": 21.6,
+          "flyRide": 23.6
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Sheepdog Ducky",
+      "slug": "sheepdog-ducky",
+      "image": "/assets/pets/sheepdog-ducky.png",
+      "rarity": "c",
+      "values": {
+        "default": {
+          "noPotion": 0.03,
+          "fly": 0.23,
+          "ride": 0.23,
+          "flyRide": 0.48
+        },
+        "neon": {
+          "noPotion": 0.2,
+          "fly": 0.48,
+          "ride": 0.48,
+          "flyRide": 0.75
+        },
+        "mega": {
+          "noPotion": 0.9,
+          "fly": 1.65,
+          "ride": 1.65,
+          "flyRide": 2.4
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Skelicorn",
+      "slug": "skelicorn",
+      "image": "/assets/pets/skelicorn.png",
+      "rarity": "l",
+      "values": {
+        "default": {
+          "noPotion": 0.14,
+          "fly": 0.44,
+          "ride": 0.44,
+          "flyRide": 0.84
+        },
+        "neon": {
+          "noPotion": 0.63,
+          "fly": 1,
+          "ride": 1,
+          "flyRide": 1.7
+        },
+        "mega": {
+          "noPotion": 3,
+          "fly": 4.9,
+          "ride": 4,
+          "flyRide": 6
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Solaris",
+      "slug": "solaris",
+      "image": "/assets/pets/solaris.png",
+      "rarity": "l",
+      "values": {
+        "default": {
+          "noPotion": 2.25,
+          "fly": 2.65,
+          "ride": 2.6,
+          "flyRide": 3.1
+        },
+        "neon": {
+          "noPotion": 10,
+          "fly": 11,
+          "ride": 11,
+          "flyRide": 12
+        },
+        "mega": {
+          "noPotion": 47,
+          "fly": 48.9,
+          "ride": 48,
+          "flyRide": 50
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Storm Condor",
+      "slug": "storm-condor",
+      "image": "/assets/pets/storm-condor.png",
+      "rarity": "ur",
+      "values": {
+        "default": {
+          "noPotion": 0.06,
+          "fly": 0.26,
+          "ride": 0.26,
+          "flyRide": 0.51
+        },
+        "neon": {
+          "noPotion": 0.35,
+          "fly": 0.63,
+          "ride": 0.63,
+          "flyRide": 0.9
+        },
+        "mega": {
+          "noPotion": 1.5,
+          "fly": 2.25,
+          "ride": 2.25,
+          "flyRide": 3
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Strawberry Tortle",
+      "slug": "strawberry-tortle",
+      "image": "/assets/pets/strawberry-tortle.png",
+      "rarity": "l",
+      "values": {
+        "default": {
+          "noPotion": 15,
+          "fly": 15.45,
+          "ride": 15.4,
+          "flyRide": 16
+        },
+        "neon": {
+          "noPotion": 63,
+          "fly": 64,
+          "ride": 64,
+          "flyRide": 65
+        },
+        "mega": {
+          "noPotion": 259,
+          "fly": 260.9,
+          "ride": 260,
+          "flyRide": 262
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Stygian Owl",
+      "slug": "stygian-owl",
+      "image": "/assets/pets/stygian-owl.png",
+      "rarity": "ur",
+      "values": {
+        "default": {
+          "noPotion": 0.04,
+          "fly": 0.24,
+          "ride": 0.24,
+          "flyRide": 0.49
+        },
+        "neon": {
+          "noPotion": 0.25,
+          "fly": 0.53,
+          "ride": 0.53,
+          "flyRide": 0.8
+        },
+        "mega": {
+          "noPotion": 1.1,
+          "fly": 1.85,
+          "ride": 1.85,
+          "flyRide": 2.6
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Sushi Penguin",
+      "slug": "sushi-penguin",
+      "image": "/assets/pets/sushi-penguin.png",
+      "rarity": "l",
+      "values": {
+        "default": {
+          "noPotion": 0.87,
+          "fly": 1.17,
+          "ride": 1.17,
+          "flyRide": 1.57
+        },
+        "neon": {
+          "noPotion": 4.2,
+          "fly": 5.29,
+          "ride": 5.29,
+          "flyRide": 6.09
+        },
+        "mega": {
+          "noPotion": 21.4,
+          "fly": 23.3,
+          "ride": 22.4,
+          "flyRide": 24.4
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Tealwood Monster",
+      "slug": "tealwood-monster",
+      "image": "/assets/pets/tealwood-monster.png",
+      "rarity": "l",
+      "values": {
+        "default": {
+          "noPotion": 0.13,
+          "fly": 0.43,
+          "ride": 0.43,
+          "flyRide": 0.83
+        },
+        "neon": {
+          "noPotion": 0.59,
+          "fly": 0.85,
+          "ride": 0.85,
+          "flyRide": 1.65
+        },
+        "mega": {
+          "noPotion": 2.75,
+          "fly": 4.65,
+          "ride": 3.75,
+          "flyRide": 5.75
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
+    },
+    {
+      "name": "Tuxedo Cat",
+      "slug": "tuxedo-cat",
+      "image": "/assets/pets/tuxedo-cat.png",
+      "rarity": "ur",
+      "values": {
+        "default": {
+          "noPotion": 0.92,
+          "fly": 1.14,
+          "ride": 1.14,
+          "flyRide": 1.42
+        },
+        "neon": {
+          "noPotion": 4.4,
+          "fly": 4.9,
+          "ride": 4.9,
+          "flyRide": 5.4
+        },
+        "mega": {
+          "noPotion": 19.6,
+          "fly": 21.5,
+          "ride": 20.6,
+          "flyRide": 22.6
+        }
+      },
+      "sourceType": "tracker",
+      "sourceUrl": "https://www.adoptmevalues.app/values"
     }
   ]
 }

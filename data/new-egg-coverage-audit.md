@@ -1,19 +1,20 @@
 # New Egg Coverage Audit
 
 - Date: 2026-12-12
-- Main egg records: 41
-- Verified egg records: 41
-- Shared egg IDs: 41
+- Main egg records: 42
+- Verified egg records: 42
+- Shared egg IDs: 42
 - Main-only egg IDs: 0
 - Verified-only egg IDs: 0
-- Guide data IDs covered: 34
-- Guide order IDs covered: 41
-- Local exact egg art IDs covered: 41
+- Guide data IDs covered: 35
+- Guide order IDs covered: 42
+- Local exact egg art IDs covered: 42
 - Guide wiring present: Yes
 - Calculator wiring present: Yes
 
 | Egg | Main | Verified | Guide Data | Guide Order | Local Exact Art |
 | --- | --- | --- | --- | --- | --- |
+| Admin Abuse Egg | Yes | Yes | Yes | Yes | Yes |
 | Aussie Egg | Yes | Yes | Yes | Yes | Yes |
 | Aztec Egg | Yes | Yes | No | Yes | Yes |
 | Basic Egg | Yes | Yes | Yes | Yes | Yes |

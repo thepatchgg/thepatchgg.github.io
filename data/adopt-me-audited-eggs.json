@@ -1,508 +1,7 @@
 {
-  "updatedAt": "2026-08-30",
-  "source": "Merged audited egg dataset for pet origin details and egg guides.",
+  "updatedAt": "2026-12-12",
+  "source": "Adopt Me directory and release notes, with eggvalues.com December hatch lists and Throwback Egg retirement from Adopt Me Wiki. Individual odds omitted where unconfirmed.",
   "eggs": [
-    {
-      "id": "aussie",
-      "name": "Aussie Egg",
-      "cost": "750 Bucks",
-      "type": "robux",
-      "status": "retired",
-      "released": "Feb 2020",
-      "retired": "Oct 2020",
-      "img": "1/16/Aussie_Egg.png",
-      "chances": {
-        "Common": "30%",
-        "Uncommon": "25%",
-        "Rare": "27%",
-        "Ultra-Rare": "15%",
-        "Legendary": "3%"
-      },
-      "pets": [
-        [
-          "Bandicoot",
-          "Common"
-        ],
-        [
-          "Dingo",
-          "Uncommon"
-        ],
-        [
-          "Australian Kelpie",
-          "Rare"
-        ],
-        [
-          "Emu",
-          "Rare"
-        ],
-        [
-          "Frog",
-          "Ultra-Rare"
-        ],
-        [
-          "Koala",
-          "Ultra-Rare"
-        ],
-        [
-          "Kangaroo",
-          "Legendary"
-        ],
-        [
-          "Turtle",
-          "Legendary"
-        ]
-      ],
-      "rarityChances": {
-        "Common": "30%",
-        "Uncommon": "25%",
-        "Rare": "27%",
-        "Ultra-Rare": "15%",
-        "Legendary": "3%"
-      }
-    },
-    {
-      "id": "aztec",
-      "name": "Aztec Egg",
-      "cost": "750 Robux",
-      "type": "robux",
-      "status": "retired",
-      "released": "Aug 2025",
-      "retired": "Feb 2026",
-      "img": "c/cc/Aztec_Egg.png",
-      "chances": {
-        "Common": "35%",
-        "Uncommon": "25%",
-        "Rare": "24%",
-        "Ultra-Rare": "12%",
-        "Legendary": "4%"
-      },
-      "pets": [
-        [
-          "Tegu",
-          "6/69/Tegu.png",
-          "Common"
-        ],
-        [
-          "Tree Frog",
-          "1/13/Tree_Frog.png",
-          "Uncommon"
-        ],
-        [
-          "Chanekeh",
-          "a/a3/Chanekeh.png",
-          "Rare"
-        ],
-        [
-          "Water Opossum",
-          "b/b3/Water_Opossum.png",
-          "Rare"
-        ],
-        [
-          "Ehecatl",
-          "2/20/Ehecatl.png",
-          "Ultra-Rare"
-        ],
-        [
-          "Onza",
-          "c/ce/Onza.png",
-          "Ultra-Rare"
-        ],
-        [
-          "Quetzalcoatl",
-          "6/61/Quetzalcoatl.png",
-          "Legendary"
-        ],
-        [
-          "Temple Friend",
-          "e/e2/Temple_Friend.png",
-          "Legendary"
-        ]
-      ]
-    },
-    {
-      "id": "basic",
-      "name": "Basic Egg",
-      "cost": "400 Tickets",
-      "type": "tickets",
-      "status": "available",
-      "released": "Sep 2025",
-      "img": "f/fa/Basic_Egg.png",
-      "chances": {
-        "Common": "59.75%",
-        "Uncommon": "35%",
-        "Rare": "4%",
-        "Ultra-Rare": "0.99%",
-        "Legendary": "0.26%"
-      },
-      "pets": [
-        [
-          "Ant",
-          "Common",
-          "11.95%"
-        ],
-        [
-          "California Condor",
-          "Common",
-          "11.95%"
-        ],
-        [
-          "Galapagos Sea Lion",
-          "Common",
-          "11.95%"
-        ],
-        [
-          "Jiggly Jerboa",
-          "Common",
-          "11.95%"
-        ],
-        [
-          "Mouse",
-          "Common",
-          "11.95%"
-        ],
-        [
-          "Black Tiger",
-          "Uncommon",
-          "3.89%"
-        ],
-        [
-          "Camel",
-          "Uncommon",
-          "3.89%"
-        ],
-        [
-          "Cocoadile",
-          "Uncommon",
-          "3.89%"
-        ],
-        [
-          "Donkey",
-          "Uncommon",
-          "3.89%"
-        ],
-        [
-          "Kakapo",
-          "Uncommon",
-          "3.89%"
-        ],
-        [
-          "Mahi Mahi",
-          "Uncommon",
-          "3.89%"
-        ],
-        [
-          "Muskrat",
-          "Uncommon",
-          "3.89%"
-        ],
-        [
-          "Poodle",
-          "Uncommon",
-          "3.89%"
-        ],
-        [
-          "Shih Tzu",
-          "Uncommon",
-          "3.89%"
-        ],
-        [
-          "Abyssinian Cat",
-          "Rare",
-          "0.5%"
-        ],
-        [
-          "Black Rhino",
-          "Rare",
-          "0.5%"
-        ],
-        [
-          "Mexican Wolf",
-          "Rare",
-          "0.5%"
-        ],
-        [
-          "Milk Choccybunny",
-          "Rare",
-          "0.5%"
-        ],
-        [
-          "Ocelot",
-          "Rare",
-          "0.5%"
-        ],
-        [
-          "Orangutan",
-          "Rare",
-          "0.5%"
-        ],
-        [
-          "Parakeet",
-          "Rare",
-          "0.5%"
-        ],
-        [
-          "Zebra",
-          "Rare",
-          "0.5%"
-        ],
-        [
-          "Badger",
-          "Ultra-Rare",
-          "0.0619%"
-        ],
-        [
-          "Black-Footed Ferret",
-          "Ultra-Rare",
-          "0.0619%"
-        ],
-        [
-          "Corgi",
-          "Ultra-Rare",
-          "0.0619%"
-        ],
-        [
-          "Ginger Cat",
-          "Ultra-Rare",
-          "0.0619%"
-        ],
-        [
-          "Gold Mahi Mahi",
-          "Ultra-Rare",
-          "0.0619%"
-        ],
-        [
-          "Grinmoire",
-          "Ultra-Rare",
-          "0.0619%"
-        ],
-        [
-          "Orca",
-          "Ultra-Rare",
-          "0.0619%"
-        ],
-        [
-          "Pangolin",
-          "Ultra-Rare",
-          "0.0619%"
-        ],
-        [
-          "Pomeranian",
-          "Ultra-Rare",
-          "0.0619%"
-        ],
-        [
-          "Ribbon Seal",
-          "Ultra-Rare",
-          "0.0619%"
-        ],
-        [
-          "Robot",
-          "Ultra-Rare",
-          "0.0619%"
-        ],
-        [
-          "Starfish",
-          "Ultra-Rare",
-          "0.0619%"
-        ],
-        [
-          "Swordfish",
-          "Ultra-Rare",
-          "0.0619%"
-        ],
-        [
-          "Toucan",
-          "Ultra-Rare",
-          "0.0619%"
-        ],
-        [
-          "Waffle Wyrm",
-          "Ultra-Rare",
-          "0.0619%"
-        ],
-        [
-          "White Choccybunny",
-          "Ultra-Rare",
-          "0.0619%"
-        ],
-        [
-          "Alicorn",
-          "Legendary",
-          "0.0179%"
-        ],
-        [
-          "Ancient Dragon",
-          "Legendary",
-          "0.0179%"
-        ],
-        [
-          "Blue Whale",
-          "Legendary",
-          "0.0179%"
-        ],
-        [
-          "Dango Penguins",
-          "Legendary",
-          "0.0179%"
-        ],
-        [
-          "Dark Choccybunny",
-          "Legendary",
-          "0.0179%"
-        ],
-        [
-          "Diamond Dragon",
-          "Legendary",
-          "0.0179%"
-        ],
-        [
-          "Diamond Griffin",
-          "Legendary",
-          "0.0179%"
-        ],
-        [
-          "Diamond Mahi Mahi",
-          "Legendary",
-          "0.0179%"
-        ],
-        [
-          "Diamond Unicorn",
-          "Legendary",
-          "0.0179%"
-        ],
-        [
-          "Dragonfruit Fox",
-          "Legendary",
-          "0.0179%"
-        ],
-        [
-          "Dragonfly",
-          "Legendary",
-          "0.0179%"
-        ],
-        [
-          "Emberlight",
-          "Legendary",
-          "0.0179%"
-        ],
-        [
-          "Golden Dragon",
-          "Legendary",
-          "0.0179%"
-        ],
-        [
-          "Golden Griffin",
-          "Legendary",
-          "0.0179%"
-        ],
-        [
-          "Golden Unicorn",
-          "Legendary",
-          "0.0179%"
-        ],
-        [
-          "Sea Turtle",
-          "Legendary",
-          "0.0179%"
-        ],
-        [
-          "Silverback Gorilla",
-          "Legendary",
-          "0.01%"
-        ]
-      ],
-      "rarityChances": {
-        "Common": "59.75%",
-        "Uncommon": "35%",
-        "Rare": "4%",
-        "Ultra-Rare": "0.99%",
-        "Legendary": "0.26%"
-      },
-      "notes": "Current ticket-stall rotation reviewed April 10, 2026."
-    },
-    {
-      "id": "blue",
-      "name": "Blue Egg",
-      "cost": "100 Bucks (event quest)",
-      "status": "retired",
-      "released": "Jun 2019",
-      "retired": "Jun 2019",
-      "rarityChances": {
-        "Common": "0%",
-        "Uncommon": "100%",
-        "Rare": "0%",
-        "Ultra-Rare": "0%",
-        "Legendary": "0%"
-      },
-      "pets": [
-        [
-          "Blue Dog",
-          "Uncommon"
-        ]
-      ]
-    },
-    {
-      "id": "christmas",
-      "name": "Christmas Egg",
-      "cost": "1,440 Gingerbread or 4,300 Gingerbread",
-      "status": "retired",
-      "released": "Dec 2019",
-      "retired": "Jan 2020",
-      "rarityChances": {
-        "Common": "45%",
-        "Uncommon": "33%",
-        "Rare": "14.5%",
-        "Ultra-Rare": "6%",
-        "Legendary": "1.5%"
-      },
-      "pets": [
-        [
-          "Robin",
-          "Common"
-        ],
-        [
-          "Wolf",
-          "Uncommon"
-        ],
-        [
-          "Swan",
-          "Rare"
-        ],
-        [
-          "Polar Bear",
-          "Rare"
-        ],
-        [
-          "Arctic Fox",
-          "Ultra-Rare"
-        ],
-        [
-          "Arctic Reindeer",
-          "Legendary"
-        ]
-      ]
-    },
-    {
-      "id": "christmas-future",
-      "name": "Christmas Future Egg",
-      "cost": "Free (Winter Festival 2023)",
-      "status": "retired",
-      "released": "Dec 2023",
-      "retired": "Dec 2023",
-      "rarityChances": {
-        "Common": "0%",
-        "Uncommon": "100%",
-        "Rare": "0%",
-        "Ultra-Rare": "0%",
-        "Legendary": "0%"
-      },
-      "pets": [
-        [
-          "Eggnog Dog",
-          "Uncommon"
-        ]
-      ]
-    },
     {
       "id": "cracked",
       "name": "Cracked Egg",
@@ -582,1096 +81,6 @@
         "Rare": "14.5%",
         "Ultra-Rare": "6%",
         "Legendary": "1.5%"
-      }
-    },
-    {
-      "id": "crystal",
-      "name": "Crystal Egg",
-      "cost": "4,000 Tickets",
-      "type": "tickets",
-      "status": "available",
-      "released": "Sep 2025",
-      "img": "6/6d/Crystal_Egg.png",
-      "chances": {
-        "Common": "0%",
-        "Uncommon": "0%",
-        "Rare": "50%",
-        "Ultra-Rare": "44%",
-        "Legendary": "6%"
-      },
-      "pets": [
-        [
-          "Abyssinian Cat",
-          "Rare",
-          "6.25%"
-        ],
-        [
-          "Black Rhino",
-          "Rare",
-          "6.25%"
-        ],
-        [
-          "Mexican Wolf",
-          "Rare",
-          "6.25%"
-        ],
-        [
-          "Milk Choccybunny",
-          "Rare",
-          "6.25%"
-        ],
-        [
-          "Ocelot",
-          "Rare",
-          "6.25%"
-        ],
-        [
-          "Orangutan",
-          "Rare",
-          "6.25%"
-        ],
-        [
-          "Parakeet",
-          "Rare",
-          "6.25%"
-        ],
-        [
-          "Zebra",
-          "Rare",
-          "6.25%"
-        ],
-        [
-          "Badger",
-          "Ultra-Rare",
-          "2.75%"
-        ],
-        [
-          "Black-Footed Ferret",
-          "Ultra-Rare",
-          "2.75%"
-        ],
-        [
-          "Corgi",
-          "Ultra-Rare",
-          "2.75%"
-        ],
-        [
-          "Ginger Cat",
-          "Ultra-Rare",
-          "2.75%"
-        ],
-        [
-          "Gold Mahi Mahi",
-          "Ultra-Rare",
-          "2.75%"
-        ],
-        [
-          "Grinmoire",
-          "Ultra-Rare",
-          "2.75%"
-        ],
-        [
-          "Orca",
-          "Ultra-Rare",
-          "2.75%"
-        ],
-        [
-          "Pangolin",
-          "Ultra-Rare",
-          "2.75%"
-        ],
-        [
-          "Pomeranian",
-          "Ultra-Rare",
-          "2.75%"
-        ],
-        [
-          "Ribbon Seal",
-          "Ultra-Rare",
-          "2.75%"
-        ],
-        [
-          "Robot",
-          "Ultra-Rare",
-          "2.75%"
-        ],
-        [
-          "Starfish",
-          "Ultra-Rare",
-          "2.75%"
-        ],
-        [
-          "Swordfish",
-          "Ultra-Rare",
-          "2.75%"
-        ],
-        [
-          "Toucan",
-          "Ultra-Rare",
-          "2.75%"
-        ],
-        [
-          "Waffle Wyrm",
-          "Ultra-Rare",
-          "2.75%"
-        ],
-        [
-          "White Choccybunny",
-          "Ultra-Rare",
-          "2.75%"
-        ],
-        [
-          "Alicorn",
-          "Legendary",
-          "0.4214%"
-        ],
-        [
-          "Ancient Dragon",
-          "Legendary",
-          "0.4214%"
-        ],
-        [
-          "Blue Whale",
-          "Legendary",
-          "0.4214%"
-        ],
-        [
-          "Dango Penguins",
-          "Legendary",
-          "0.4214%"
-        ],
-        [
-          "Dark Choccybunny",
-          "Legendary",
-          "0.4214%"
-        ],
-        [
-          "Diamond Dragon",
-          "Legendary",
-          "0.4214%"
-        ],
-        [
-          "Diamond Griffin",
-          "Legendary",
-          "0.4214%"
-        ],
-        [
-          "Diamond Mahi Mahi",
-          "Legendary",
-          "0.4214%"
-        ],
-        [
-          "Diamond Unicorn",
-          "Legendary",
-          "0.4214%"
-        ],
-        [
-          "Dragonfruit Fox",
-          "Legendary",
-          "0.4214%"
-        ],
-        [
-          "Dragonfly",
-          "Legendary",
-          "0.4214%"
-        ],
-        [
-          "Emberlight",
-          "Legendary",
-          "0.4214%"
-        ],
-        [
-          "Golden Dragon",
-          "Legendary",
-          "0.4214%"
-        ],
-        [
-          "Golden Griffin",
-          "Legendary",
-          "0.4214%"
-        ],
-        [
-          "Golden Unicorn",
-          "Legendary",
-          "0.4214%"
-        ],
-        [
-          "Sea Turtle",
-          "Legendary",
-          "0.4214%"
-        ],
-        [
-          "Silverback Gorilla",
-          "Legendary",
-          "0.1%"
-        ]
-      ],
-      "rarityChances": {
-        "Common": "0%",
-        "Uncommon": "0%",
-        "Rare": "50%",
-        "Ultra-Rare": "44%",
-        "Legendary": "6%"
-      },
-      "notes": "Current ticket-stall rotation reviewed April 10, 2026."
-    },
-    {
-      "id": "danger",
-      "name": "Danger Egg",
-      "cost": "750 Bucks",
-      "status": "retired",
-      "released": "Jun 2023",
-      "retired": "Aug 2023",
-      "rarityChances": {
-        "Common": "35%",
-        "Uncommon": "25%",
-        "Rare": "20%",
-        "Ultra-Rare": "16%",
-        "Legendary": "4%"
-      },
-      "pets": [
-        [
-          "Liger",
-          "Common"
-        ],
-        [
-          "Mosquito",
-          "Common"
-        ],
-        [
-          "Piranha",
-          "Common"
-        ],
-        [
-          "Angler Fish",
-          "Uncommon"
-        ],
-        [
-          "Borhyaena Gigantica",
-          "Uncommon"
-        ],
-        [
-          "Hippo",
-          "Rare"
-        ],
-        [
-          "Poison Dart Frog",
-          "Rare"
-        ],
-        [
-          "Blue Ringed Octopus",
-          "Ultra-Rare"
-        ],
-        [
-          "Lammergeier",
-          "Ultra-Rare"
-        ],
-        [
-          "Puffer Fish",
-          "Ultra-Rare"
-        ],
-        [
-          "Owlbear",
-          "Legendary"
-        ],
-        [
-          "Spinosaurus",
-          "Legendary"
-        ]
-      ]
-    },
-    {
-      "id": "desert",
-      "name": "Desert Egg",
-      "cost": "750 Robux",
-      "type": "robux",
-      "status": "retired",
-      "released": "Jan 2024",
-      "retired": "May 2024",
-      "img": "8/8d/Desert_Egg.png",
-      "chances": {
-        "Common": "40%",
-        "Uncommon": "25%",
-        "Rare": "17%",
-        "Ultra-Rare": "14%",
-        "Legendary": "4%"
-      },
-      "pets": [
-        [
-          "Armadillo",
-          "9/9f/Armadillo.png",
-          "Common"
-        ],
-        [
-          "Coyote",
-          "0/02/Coyote.png",
-          "Common"
-        ],
-        [
-          "Sandfish",
-          "b/bb/Sandfish.png",
-          "Common"
-        ],
-        [
-          "Gila Monster",
-          "5/59/Gila_Monster.png",
-          "Uncommon"
-        ],
-        [
-          "Rattlesnake",
-          "6/6c/Rattlesnake.png",
-          "Uncommon"
-        ],
-        [
-          "Oryx",
-          "6/64/Oryx.png",
-          "Uncommon"
-        ],
-        [
-          "Thorny Devil",
-          "f/fc/Thorny_Devil.png",
-          "Rare"
-        ],
-        [
-          "Deathstalker Scorpion",
-          "1/1f/Deathstalker_Scorpion.png",
-          "Rare"
-        ],
-        [
-          "Roadrunner",
-          "0/05/Roadrunner.png",
-          "Ultra-Rare"
-        ],
-        [
-          "Vulture",
-          "0/01/Vulture.png",
-          "Ultra-Rare"
-        ],
-        [
-          "Cactus Friend",
-          "e/e8/Cactus_Friend_%28Pet%29.png",
-          "Legendary"
-        ],
-        [
-          "Criosphinx",
-          "0/01/Criosphinx.png",
-          "Legendary"
-        ]
-      ]
-    },
-    {
-      "id": "diamond",
-      "name": "Diamond Egg",
-      "cost": "660 Stars",
-      "status": "available",
-      "released": "Mar 2020",
-      "rarityChances": {
-        "Common": "0%",
-        "Uncommon": "0%",
-        "Rare": "0%",
-        "Ultra-Rare": "0%",
-        "Legendary": "100%"
-      },
-      "pets": [
-        [
-          "Diamond Griffin",
-          "Legendary",
-          "33.33%"
-        ],
-        [
-          "Diamond Dragon",
-          "Legendary",
-          "33.33%"
-        ],
-        [
-          "Diamond Unicorn",
-          "Legendary",
-          "33.33%"
-        ]
-      ]
-    },
-    {
-      "id": "easter-2020",
-      "name": "Easter 2020 Egg",
-      "cost": "Free (Easter 2020 event)",
-      "status": "retired",
-      "released": "Apr 2020",
-      "retired": "Apr 2020",
-      "rarityChances": {
-        "Common": "100%",
-        "Uncommon": "0%",
-        "Rare": "0%",
-        "Ultra-Rare": "0%",
-        "Legendary": "0%"
-      },
-      "pets": [
-        [
-          "Chick",
-          "Common"
-        ]
-      ]
-    },
-    {
-      "id": "endangered",
-      "name": "Endangered Egg",
-      "cost": "750 Bucks",
-      "type": "bucks",
-      "status": "retired",
-      "released": "Feb 2026",
-      "retired": "Aug 2026",
-      "img": "c/ce/Endangered_Egg.png",
-      "chances": {
-        "Common": "35%",
-        "Uncommon": "30%",
-        "Rare": "20%",
-        "Ultra-Rare": "12%",
-        "Legendary": "3%"
-      },
-      "pets": [
-        [
-          "California Condor",
-          "6/6a/California_Condor.png",
-          "Common"
-        ],
-        [
-          "Galapagos Sea Lion",
-          "7/74/Galapagos_Sea_Lion.png",
-          "Common"
-        ],
-        [
-          "Black Tiger",
-          "0/0e/Black_Tiger.png",
-          "Uncommon"
-        ],
-        [
-          "Kakapo",
-          "4/45/Kakapo.png",
-          "Uncommon"
-        ],
-        [
-          "Black Rhino",
-          "0/0f/Black_Rhino.png",
-          "Rare"
-        ],
-        [
-          "Mexican Wolf",
-          "6/63/Mexican_Wolf.png",
-          "Rare"
-        ],
-        [
-          "Black-Footed Ferret",
-          "0/07/Black-Footed_Ferret.png",
-          "Rare"
-        ],
-        [
-          "Pangolin",
-          "2/28/Pangolin.png",
-          "Ultra-Rare"
-        ],
-        [
-          "Blue Whale",
-          "d/dc/Blue_Whale.png",
-          "Legendary"
-        ],
-        [
-          "Sea Turtle",
-          "f/f0/Sea_Turtle.png",
-          "Legendary"
-        ]
-      ]
-    },
-    {
-      "id": "fairytale",
-      "name": "Fairytale Egg",
-      "cost": "750 Bucks",
-      "type": "bucks",
-      "status": "available",
-      "released": "Aug 2026",
-      "img": "a/a1/Fairytale_Egg.png",
-      "chances": {
-        "Common": "35%",
-        "Uncommon": "30%",
-        "Rare": "20%",
-        "Ultra-Rare": "12%",
-        "Legendary": "3%"
-      },
-      "pets": [
-        ["Pinkypillar", "d/d8/Pinkypillar.png", "Common", "17.5%"],
-        ["Ms. Muffet", "6/6d/Ms._Muffet.png", "Common", "17.5%"],
-        ["Budgie Witch", "4/45/Budgie_Witch.png", "Uncommon", "15%"],
-        ["Princess Mare", "3/38/Princess_Mare.png", "Uncommon", "15%"],
-        ["Clumpty", "e/e8/Clumpty.png", "Rare", "10%"],
-        ["Granny Wolf", "d/dd/Granny_Wolf.png", "Rare", "10%"],
-        ["Little Lamb", "9/91/Little_Lamb.png", "Ultra-Rare", "6%"],
-        ["Crimson Cape", "3/37/Crimson_Cape.png", "Ultra-Rare", "6%"],
-        ["Huntsman Robin", "9/9f/Huntsman_Robin.png", "Legendary", "1.5%"],
-        ["Three Blind Mice", "4/4c/Three_Blind_Mice.png", "Legendary", "1.5%"]
-      ],
-      "rarityChances": {
-        "Common": "35%",
-        "Uncommon": "30%",
-        "Rare": "20%",
-        "Ultra-Rare": "12%",
-        "Legendary": "3%"
-      }
-    },
-    {
-      "id": "farm",
-      "name": "Farm Egg",
-      "cost": "750 Bucks",
-      "type": "robux",
-      "status": "retired",
-      "released": "Nov 2019",
-      "retired": "Feb 2020",
-      "img": "0/06/FarmEgg.png",
-      "chances": {
-        "Common": "20%",
-        "Uncommon": "35%",
-        "Rare": "27%",
-        "Ultra-Rare": "15%",
-        "Legendary": "3%"
-      },
-      "pets": [
-        [
-          "Chicken",
-          "Common"
-        ],
-        [
-          "Drake",
-          "Uncommon"
-        ],
-        [
-          "Silly Duck",
-          "Uncommon"
-        ],
-        [
-          "Cow",
-          "Rare"
-        ],
-        [
-          "Pig",
-          "Rare"
-        ],
-        [
-          "Llama",
-          "Ultra-Rare"
-        ],
-        [
-          "Turkey",
-          "Ultra-Rare"
-        ],
-        [
-          "Crow",
-          "Legendary"
-        ],
-        [
-          "Owl",
-          "Legendary"
-        ]
-      ],
-      "rarityChances": {
-        "Common": "20%",
-        "Uncommon": "35%",
-        "Rare": "27%",
-        "Ultra-Rare": "15%",
-        "Legendary": "3%"
-      }
-    },
-    {
-      "id": "fool",
-      "name": "Fool Egg",
-      "cost": "1,000 Bucks",
-      "status": "retired",
-      "released": "Apr 2023",
-      "retired": "Apr 2023",
-      "rarityChances": {
-        "Common": "0%",
-        "Uncommon": "0%",
-        "Rare": "65%",
-        "Ultra-Rare": "25%",
-        "Legendary": "10%"
-      },
-      "pets": [
-        [
-          "Pudding Cat",
-          "Rare"
-        ],
-        [
-          "Sprout Snail",
-          "Ultra-Rare"
-        ],
-        [
-          "Yule Log Dog",
-          "Legendary"
-        ]
-      ]
-    },
-    {
-      "id": "fossil",
-      "name": "Fossil Egg",
-      "cost": "750 Bucks",
-      "type": "robux",
-      "status": "retired",
-      "released": "Oct 2020",
-      "retired": "Apr 2021",
-      "img": "1/14/Fossil_Egg.png",
-      "chances": {
-        "Common": "25%",
-        "Uncommon": "30%",
-        "Rare": "25%",
-        "Ultra-Rare": "15%",
-        "Legendary": "5%"
-      },
-      "pets": [
-        [
-          "Tasmanian Tiger",
-          "Common"
-        ],
-        [
-          "Ground Sloth",
-          "Common"
-        ],
-        [
-          "Triceratops",
-          "Uncommon"
-        ],
-        [
-          "Stegosaurus",
-          "Uncommon"
-        ],
-        [
-          "Glyptodon",
-          "Uncommon"
-        ],
-        [
-          "Dilophosaurus",
-          "Rare"
-        ],
-        [
-          "Pterodactyl",
-          "Rare"
-        ],
-        [
-          "Woolly Mammoth",
-          "Rare"
-        ],
-        [
-          "Sabertooth",
-          "Ultra-Rare"
-        ],
-        [
-          "Deinonychus",
-          "Ultra-Rare"
-        ],
-        [
-          "Dodo",
-          "Legendary"
-        ],
-        [
-          "T-Rex",
-          "Legendary"
-        ]
-      ],
-      "rarityChances": {
-        "Common": "25%",
-        "Uncommon": "30%",
-        "Rare": "25%",
-        "Ultra-Rare": "15%",
-        "Legendary": "5%"
-      }
-    },
-    {
-      "id": "garden",
-      "name": "Garden Egg",
-      "cost": "750 Robux",
-      "type": "robux",
-      "status": "retired",
-      "released": "May 2024",
-      "retired": "Jan 2025",
-      "img": "3/3d/Garden_Egg.png",
-      "chances": {
-        "Common": "35%",
-        "Uncommon": "25%",
-        "Rare": "24%",
-        "Ultra-Rare": "12%",
-        "Legendary": "4%"
-      },
-      "pets": [
-        [
-          "Garden Snake",
-          "8/80/Garden_Snake.png",
-          "Common"
-        ],
-        [
-          "Mole",
-          "6/63/Mole.png",
-          "Uncommon"
-        ],
-        [
-          "Weevil",
-          "8/81/Weevil.png",
-          "Rare"
-        ],
-        [
-          "Blue Jay",
-          "8/87/Blue_Jay.png",
-          "Rare"
-        ],
-        [
-          "Praying Mantis",
-          "c/c7/Praying_Mantis.png",
-          "Ultra-Rare"
-        ],
-        [
-          "Skunk",
-          "7/79/Skunk.png",
-          "Ultra-Rare"
-        ],
-        [
-          "Rosy Maple Moth",
-          "5/59/Rosy_Maple_Moth.png",
-          "Legendary"
-        ],
-        [
-          "Mushroom Friend",
-          "e/ed/Mushroom_Friend.png",
-          "Legendary"
-        ]
-      ]
-    },
-    {
-      "id": "golden",
-      "name": "Golden Egg",
-      "cost": "660 Stars",
-      "status": "available",
-      "released": "Mar 2020",
-      "rarityChances": {
-        "Common": "0%",
-        "Uncommon": "0%",
-        "Rare": "0%",
-        "Ultra-Rare": "0%",
-        "Legendary": "100%"
-      },
-      "pets": [
-        [
-          "Golden Griffin",
-          "Legendary",
-          "33.33%"
-        ],
-        [
-          "Golden Dragon",
-          "Legendary",
-          "33.33%"
-        ],
-        [
-          "Golden Unicorn",
-          "Legendary",
-          "33.33%"
-        ]
-      ]
-    },
-    {
-      "id": "japan",
-      "name": "Japan Egg",
-      "cost": "750 Bucks",
-      "type": "robux",
-      "status": "retired",
-      "released": "Sep 2022",
-      "retired": "Mar 2023",
-      "img": "2/25/Japan_Egg.png",
-      "chances": {
-        "Common": "22%",
-        "Uncommon": "19%",
-        "Rare": "34%",
-        "Ultra-Rare": "20%",
-        "Legendary": "5%"
-      },
-      "pets": [
-        [
-          "Dugong",
-          "Common"
-        ],
-        [
-          "Sado Mole",
-          "Common"
-        ],
-        [
-          "Rhino Beetle",
-          "Uncommon"
-        ],
-        [
-          "Tanuki",
-          "Uncommon"
-        ],
-        [
-          "Ibis",
-          "Rare"
-        ],
-        [
-          "Koi Carp",
-          "Rare"
-        ],
-        [
-          "Leopard Cat",
-          "Rare"
-        ],
-        [
-          "Red Crowned Crane",
-          "Ultra-Rare"
-        ],
-        [
-          "Spider Crab",
-          "Ultra-Rare"
-        ],
-        [
-          "Trapdoor Snail",
-          "Ultra-Rare"
-        ],
-        [
-          "Baku",
-          "Legendary"
-        ],
-        [
-          "Maneki-Neko",
-          "Legendary"
-        ]
-      ],
-      "rarityChances": {
-        "Common": "22%",
-        "Uncommon": "19%",
-        "Rare": "34%",
-        "Ultra-Rare": "20%",
-        "Legendary": "5%"
-      }
-    },
-    {
-      "id": "jungle",
-      "name": "Jungle Egg",
-      "cost": "750 Bucks",
-      "type": "robux",
-      "status": "retired",
-      "released": "Aug 2019",
-      "retired": "Nov 2019",
-      "img": "c/c9/Jungle_Egg.png",
-      "chances": {
-        "Common": "0%",
-        "Uncommon": "45%",
-        "Rare": "37%",
-        "Ultra-Rare": "15%",
-        "Legendary": "3%"
-      },
-      "pets": [
-        [
-          "Black Panther",
-          "Uncommon"
-        ],
-        [
-          "Capybara",
-          "Uncommon"
-        ],
-        [
-          "Brown Bear",
-          "Rare"
-        ],
-        [
-          "Rhino",
-          "Rare"
-        ],
-        [
-          "Crocodile",
-          "Ultra-Rare"
-        ],
-        [
-          "Platypus",
-          "Ultra-Rare"
-        ],
-        [
-          "Parrot",
-          "Legendary"
-        ]
-      ],
-      "rarityChances": {
-        "Common": "0%",
-        "Uncommon": "45%",
-        "Rare": "37%",
-        "Ultra-Rare": "15%",
-        "Legendary": "3%"
-      }
-    },
-    {
-      "id": "moon",
-      "name": "Moon Egg",
-      "cost": "750 Robux",
-      "type": "robux",
-      "status": "retired",
-      "released": "Feb 2025",
-      "retired": "Aug 2025",
-      "img": "0/01/Moon_Egg.png",
-      "chances": {
-        "Common": "35%",
-        "Uncommon": "25%",
-        "Rare": "24%",
-        "Ultra-Rare": "12%",
-        "Legendary": "4%"
-      },
-      "pets": [
-        [
-          "Hopbop",
-          "c/c5/HopBop.png",
-          "Common"
-        ],
-        [
-          "Snorgle",
-          "5/5b/Snorgle.png",
-          "Uncommon"
-        ],
-        [
-          "Moonpine",
-          "4/4e/Moonpine.png",
-          "Rare"
-        ],
-        [
-          "Zeopod",
-          "7/7c/Zeopod.png",
-          "Rare"
-        ],
-        [
-          "Puptune",
-          "2/29/Puptune.png",
-          "Ultra-Rare"
-        ],
-        [
-          "Starmite",
-          "1/1b/Starmite.png",
-          "Ultra-Rare"
-        ],
-        [
-          "Dimension Drifter",
-          "a/a9/Dimension_Drifter.png",
-          "Ultra-Rare"
-        ],
-        [
-          "Sunglider",
-          "e/ea/Sunglider.png",
-          "Legendary"
-        ]
-      ]
-    },
-    {
-      "id": "mythic",
-      "name": "Mythic Egg",
-      "cost": "750 Robux",
-      "type": "robux",
-      "status": "retired",
-      "released": "Aug 2021",
-      "retired": "Mar 2022",
-      "img": "9/92/Mythic_Egg.png",
-      "chances": {
-        "Common": "22%",
-        "Uncommon": "19%",
-        "Rare": "34%",
-        "Ultra-Rare": "20%",
-        "Legendary": "5%"
-      },
-      "pets": [
-        [
-          "Wolpertinger",
-          "2/20/Wolpertinger.png",
-          "Common"
-        ],
-        [
-          "Kirin",
-          "8/84/KirinIcon.png",
-          "Uncommon"
-        ],
-        [
-          "Merhorse",
-          "f/f3/MerhorseIcon.png",
-          "Rare"
-        ],
-        [
-          "Sasquatch",
-          "6/65/SasquatchIcon.png",
-          "Rare"
-        ],
-        [
-          "Hydra",
-          "0/03/HydraIcon.png",
-          "Ultra-Rare"
-        ],
-        [
-          "Wyvern",
-          "7/77/WyvernIcon.png",
-          "Ultra-Rare"
-        ],
-        [
-          "Goldhorn",
-          "0/0b/GoldenHornMain-Render.png",
-          "Legendary"
-        ],
-        [
-          "Phoenix",
-          "2/2a/PhoenixIcon.png",
-          "Legendary"
-        ]
-      ]
-    },
-    {
-      "id": "ocean",
-      "name": "Ocean Egg",
-      "cost": "750 Bucks",
-      "type": "robux",
-      "status": "retired",
-      "released": "Apr 2021",
-      "retired": "Aug 2021",
-      "img": "a/a5/Images-Ocean-Egg.png",
-      "chances": {
-        "Common": "20%",
-        "Uncommon": "35%",
-        "Rare": "30%",
-        "Ultra-Rare": "10%",
-        "Legendary": "5%"
-      },
-      "pets": [
-        [
-          "Stingray",
-          "Common"
-        ],
-        [
-          "Crab",
-          "Uncommon"
-        ],
-        [
-          "Dolphin",
-          "Uncommon"
-        ],
-        [
-          "Narwhal",
-          "Rare"
-        ],
-        [
-          "Seahorse",
-          "Rare"
-        ],
-        [
-          "Clownfish",
-          "Ultra-Rare"
-        ],
-        [
-          "Octopus",
-          "Legendary"
-        ],
-        [
-          "Shark",
-          "Legendary"
-        ]
-      ],
-      "rarityChances": {
-        "Common": "20%",
-        "Uncommon": "35%",
-        "Rare": "30%",
-        "Ultra-Rare": "10%",
-        "Legendary": "5%"
       }
     },
     {
@@ -1756,25 +165,77 @@
       }
     },
     {
-      "id": "pink",
-      "name": "Pink Egg",
-      "cost": "100 Bucks (Pet Countdown event)",
-      "status": "retired",
+      "id": "royal",
+      "name": "Royal Egg",
+      "cost": "1,450 Bucks",
+      "type": "bucks",
+      "status": "available",
       "released": "Jun 2019",
-      "retired": "Jun 2019",
-      "rarityChances": {
+      "img": "3/32/AM_Royal_Egg.png",
+      "chances": {
         "Common": "0%",
-        "Uncommon": "100%",
-        "Rare": "0%",
-        "Ultra-Rare": "0%",
-        "Legendary": "0%"
+        "Uncommon": "25%",
+        "Rare": "37%",
+        "Ultra-Rare": "30%",
+        "Legendary": "8%"
       },
       "pets": [
         [
-          "Pink Cat",
+          "Camel",
           "Uncommon"
+        ],
+        [
+          "Donkey",
+          "Uncommon"
+        ],
+        [
+          "Poodle",
+          "Uncommon"
+        ],
+        [
+          "Orangutan",
+          "Rare"
+        ],
+        [
+          "Parakeet",
+          "Rare"
+        ],
+        [
+          "Zebra",
+          "Rare"
+        ],
+        [
+          "Corgi",
+          "Ultra-Rare"
+        ],
+        [
+          "Robot",
+          "Ultra-Rare"
+        ],
+        [
+          "Swordfish",
+          "Ultra-Rare"
+        ],
+        [
+          "Alicorn",
+          "Legendary"
+        ],
+        [
+          "Ancient Dragon",
+          "Legendary"
+        ],
+        [
+          "Dragonfly",
+          "Legendary"
         ]
-      ]
+      ],
+      "rarityChances": {
+        "Common": "0%",
+        "Uncommon": "25%",
+        "Rare": "37%",
+        "Ultra-Rare": "30%",
+        "Legendary": "8%"
+      }
     },
     {
       "id": "retired",
@@ -1875,222 +336,6 @@
       ]
     },
     {
-      "id": "royal-aztec",
-      "name": "Royal Aztec Egg",
-      "cost": "15 Golden Aztec Skulls",
-      "status": "retired",
-      "released": "Aug 2025",
-      "retired": "Aug 2025",
-      "rarityChances": {
-        "Common": "0%",
-        "Uncommon": "35%",
-        "Rare": "34%",
-        "Ultra-Rare": "25%",
-        "Legendary": "6%"
-      },
-      "pets": [
-        [
-          "Tree Frog",
-          "Uncommon"
-        ],
-        [
-          "Chanekeh",
-          "Rare"
-        ],
-        [
-          "Water Opossum",
-          "Rare"
-        ],
-        [
-          "Ehecatl",
-          "Ultra-Rare"
-        ],
-        [
-          "Onza",
-          "Ultra-Rare"
-        ],
-        [
-          "Quetzalcoatl",
-          "Legendary"
-        ],
-        [
-          "Temple Friend",
-          "Legendary"
-        ]
-      ]
-    },
-    {
-      "id": "royal-desert",
-      "name": "Royal Desert Egg",
-      "cost": "Free (Sphinx's Solution event)",
-      "status": "retired",
-      "released": "Jan 2024",
-      "retired": "Jan 2024",
-      "rarityChances": {
-        "Common": "0%",
-        "Uncommon": "25%",
-        "Rare": "37%",
-        "Ultra-Rare": "30%",
-        "Legendary": "8%"
-      },
-      "pets": [
-        [
-          "Rattlesnake",
-          "Uncommon"
-        ],
-        [
-          "Gila Monster",
-          "Uncommon"
-        ],
-        [
-          "Oryx",
-          "Rare"
-        ],
-        [
-          "Thorny Devil",
-          "Rare"
-        ],
-        [
-          "Deathstalker Scorpion",
-          "Ultra-Rare"
-        ],
-        [
-          "Roadrunner",
-          "Ultra-Rare"
-        ],
-        [
-          "Vulture",
-          "Ultra-Rare"
-        ],
-        [
-          "Cactus Friend",
-          "Legendary"
-        ],
-        [
-          "Criosphinx",
-          "Legendary"
-        ]
-      ]
-    },
-    {
-      "id": "royal",
-      "name": "Royal Egg",
-      "cost": "1,450 Bucks",
-      "type": "bucks",
-      "status": "available",
-      "released": "Jun 2019",
-      "img": "3/32/AM_Royal_Egg.png",
-      "chances": {
-        "Common": "0%",
-        "Uncommon": "25%",
-        "Rare": "37%",
-        "Ultra-Rare": "30%",
-        "Legendary": "8%"
-      },
-      "pets": [
-        [
-          "Camel",
-          "Uncommon"
-        ],
-        [
-          "Donkey",
-          "Uncommon"
-        ],
-        [
-          "Poodle",
-          "Uncommon"
-        ],
-        [
-          "Orangutan",
-          "Rare"
-        ],
-        [
-          "Parakeet",
-          "Rare"
-        ],
-        [
-          "Zebra",
-          "Rare"
-        ],
-        [
-          "Corgi",
-          "Ultra-Rare"
-        ],
-        [
-          "Robot",
-          "Ultra-Rare"
-        ],
-        [
-          "Swordfish",
-          "Ultra-Rare"
-        ],
-        [
-          "Alicorn",
-          "Legendary"
-        ],
-        [
-          "Ancient Dragon",
-          "Legendary"
-        ],
-        [
-          "Dragonfly",
-          "Legendary"
-        ]
-      ],
-      "rarityChances": {
-        "Common": "0%",
-        "Uncommon": "25%",
-        "Rare": "37%",
-        "Ultra-Rare": "30%",
-        "Legendary": "8%"
-      }
-    },
-    {
-      "id": "royal-moon",
-      "name": "Royal Moon Egg",
-      "cost": "18 Moon Beams",
-      "status": "retired",
-      "released": "Feb 2025",
-      "retired": "Feb 2025",
-      "rarityChances": {
-        "Common": "0%",
-        "Uncommon": "35%",
-        "Rare": "34%",
-        "Ultra-Rare": "25%",
-        "Legendary": "6%"
-      },
-      "pets": [
-        [
-          "Snorgle",
-          "Uncommon"
-        ],
-        [
-          "Moonpine",
-          "Rare"
-        ],
-        [
-          "Zeopod",
-          "Rare"
-        ],
-        [
-          "Puptune",
-          "Ultra-Rare"
-        ],
-        [
-          "Starmite",
-          "Ultra-Rare"
-        ],
-        [
-          "Dimension Drifter",
-          "Legendary"
-        ],
-        [
-          "Sunglider",
-          "Legendary"
-        ]
-      ]
-    },
-    {
       "id": "safari",
       "name": "Safari Egg",
       "cost": "750 Bucks",
@@ -2142,6 +387,1687 @@
         "Rare": "37%",
         "Ultra-Rare": "15%",
         "Legendary": "3%"
+      }
+    },
+    {
+      "id": "jungle",
+      "name": "Jungle Egg",
+      "cost": "750 Bucks",
+      "type": "robux",
+      "status": "retired",
+      "released": "Aug 2019",
+      "retired": "Nov 2019",
+      "img": "c/c9/Jungle_Egg.png",
+      "chances": {
+        "Common": "0%",
+        "Uncommon": "45%",
+        "Rare": "37%",
+        "Ultra-Rare": "15%",
+        "Legendary": "3%"
+      },
+      "pets": [
+        [
+          "Black Panther",
+          "Uncommon"
+        ],
+        [
+          "Capybara",
+          "Uncommon"
+        ],
+        [
+          "Brown Bear",
+          "Rare"
+        ],
+        [
+          "Rhino",
+          "Rare"
+        ],
+        [
+          "Crocodile",
+          "Ultra-Rare"
+        ],
+        [
+          "Platypus",
+          "Ultra-Rare"
+        ],
+        [
+          "Parrot",
+          "Legendary"
+        ]
+      ],
+      "rarityChances": {
+        "Common": "0%",
+        "Uncommon": "45%",
+        "Rare": "37%",
+        "Ultra-Rare": "15%",
+        "Legendary": "3%"
+      }
+    },
+    {
+      "id": "farm",
+      "name": "Farm Egg",
+      "cost": "750 Bucks",
+      "type": "robux",
+      "status": "retired",
+      "released": "Nov 2019",
+      "retired": "Feb 2020",
+      "img": "0/06/FarmEgg.png",
+      "chances": {
+        "Common": "20%",
+        "Uncommon": "35%",
+        "Rare": "27%",
+        "Ultra-Rare": "15%",
+        "Legendary": "3%"
+      },
+      "pets": [
+        [
+          "Chicken",
+          "Common"
+        ],
+        [
+          "Drake",
+          "Uncommon"
+        ],
+        [
+          "Silly Duck",
+          "Uncommon"
+        ],
+        [
+          "Cow",
+          "Rare"
+        ],
+        [
+          "Pig",
+          "Rare"
+        ],
+        [
+          "Llama",
+          "Ultra-Rare"
+        ],
+        [
+          "Turkey",
+          "Ultra-Rare"
+        ],
+        [
+          "Crow",
+          "Legendary"
+        ],
+        [
+          "Owl",
+          "Legendary"
+        ]
+      ],
+      "rarityChances": {
+        "Common": "20%",
+        "Uncommon": "35%",
+        "Rare": "27%",
+        "Ultra-Rare": "15%",
+        "Legendary": "3%"
+      }
+    },
+    {
+      "id": "aussie",
+      "name": "Aussie Egg",
+      "cost": "750 Bucks",
+      "type": "robux",
+      "status": "retired",
+      "released": "Feb 2020",
+      "retired": "Oct 2020",
+      "img": "1/16/Aussie_Egg.png",
+      "chances": {
+        "Common": "30%",
+        "Uncommon": "25%",
+        "Rare": "27%",
+        "Ultra-Rare": "15%",
+        "Legendary": "3%"
+      },
+      "pets": [
+        [
+          "Bandicoot",
+          "Common"
+        ],
+        [
+          "Dingo",
+          "Uncommon"
+        ],
+        [
+          "Australian Kelpie",
+          "Rare"
+        ],
+        [
+          "Emu",
+          "Rare"
+        ],
+        [
+          "Frog",
+          "Ultra-Rare"
+        ],
+        [
+          "Koala",
+          "Ultra-Rare"
+        ],
+        [
+          "Kangaroo",
+          "Legendary"
+        ],
+        [
+          "Turtle",
+          "Legendary"
+        ]
+      ],
+      "rarityChances": {
+        "Common": "30%",
+        "Uncommon": "25%",
+        "Rare": "27%",
+        "Ultra-Rare": "15%",
+        "Legendary": "3%"
+      }
+    },
+    {
+      "id": "fossil",
+      "name": "Fossil Egg",
+      "cost": "750 Bucks",
+      "type": "robux",
+      "status": "retired",
+      "released": "Oct 2020",
+      "retired": "Apr 2021",
+      "img": "1/14/Fossil_Egg.png",
+      "chances": {
+        "Common": "25%",
+        "Uncommon": "30%",
+        "Rare": "25%",
+        "Ultra-Rare": "15%",
+        "Legendary": "5%"
+      },
+      "pets": [
+        [
+          "Tasmanian Tiger",
+          "Common"
+        ],
+        [
+          "Ground Sloth",
+          "Common"
+        ],
+        [
+          "Triceratops",
+          "Uncommon"
+        ],
+        [
+          "Stegosaurus",
+          "Uncommon"
+        ],
+        [
+          "Glyptodon",
+          "Uncommon"
+        ],
+        [
+          "Dilophosaurus",
+          "Rare"
+        ],
+        [
+          "Pterodactyl",
+          "Rare"
+        ],
+        [
+          "Woolly Mammoth",
+          "Rare"
+        ],
+        [
+          "Sabertooth",
+          "Ultra-Rare"
+        ],
+        [
+          "Deinonychus",
+          "Ultra-Rare"
+        ],
+        [
+          "Dodo",
+          "Legendary"
+        ],
+        [
+          "T-Rex",
+          "Legendary"
+        ]
+      ],
+      "rarityChances": {
+        "Common": "25%",
+        "Uncommon": "30%",
+        "Rare": "25%",
+        "Ultra-Rare": "15%",
+        "Legendary": "5%"
+      }
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean Egg",
+      "cost": "750 Bucks",
+      "type": "robux",
+      "status": "retired",
+      "released": "Apr 2021",
+      "retired": "Aug 2021",
+      "img": "a/a5/Images-Ocean-Egg.png",
+      "chances": {
+        "Common": "20%",
+        "Uncommon": "35%",
+        "Rare": "30%",
+        "Ultra-Rare": "10%",
+        "Legendary": "5%"
+      },
+      "pets": [
+        [
+          "Stingray",
+          "Common"
+        ],
+        [
+          "Crab",
+          "Uncommon"
+        ],
+        [
+          "Dolphin",
+          "Uncommon"
+        ],
+        [
+          "Narwhal",
+          "Rare"
+        ],
+        [
+          "Seahorse",
+          "Rare"
+        ],
+        [
+          "Clownfish",
+          "Ultra-Rare"
+        ],
+        [
+          "Octopus",
+          "Legendary"
+        ],
+        [
+          "Shark",
+          "Legendary"
+        ]
+      ],
+      "rarityChances": {
+        "Common": "20%",
+        "Uncommon": "35%",
+        "Rare": "30%",
+        "Ultra-Rare": "10%",
+        "Legendary": "5%"
+      }
+    },
+    {
+      "id": "mythic",
+      "name": "Mythic Egg",
+      "cost": "750 Robux",
+      "type": "robux",
+      "status": "retired",
+      "released": "Aug 2021",
+      "retired": "Mar 2022",
+      "img": "9/92/Mythic_Egg.png",
+      "chances": {
+        "Common": "22%",
+        "Uncommon": "19%",
+        "Rare": "34%",
+        "Ultra-Rare": "20%",
+        "Legendary": "5%"
+      },
+      "pets": [
+        [
+          "Wolpertinger",
+          "2/20/Wolpertinger.png",
+          "Common"
+        ],
+        [
+          "Kirin",
+          "8/84/KirinIcon.png",
+          "Uncommon"
+        ],
+        [
+          "Merhorse",
+          "f/f3/MerhorseIcon.png",
+          "Rare"
+        ],
+        [
+          "Sasquatch",
+          "6/65/SasquatchIcon.png",
+          "Rare"
+        ],
+        [
+          "Hydra",
+          "0/03/HydraIcon.png",
+          "Ultra-Rare"
+        ],
+        [
+          "Wyvern",
+          "7/77/WyvernIcon.png",
+          "Ultra-Rare"
+        ],
+        [
+          "Goldhorn",
+          "0/0b/GoldenHornMain-Render.png",
+          "Legendary"
+        ],
+        [
+          "Phoenix",
+          "2/2a/PhoenixIcon.png",
+          "Legendary"
+        ]
+      ]
+    },
+    {
+      "id": "japan",
+      "name": "Japan Egg",
+      "cost": "750 Bucks",
+      "type": "robux",
+      "status": "retired",
+      "released": "Sep 2022",
+      "retired": "Mar 2023",
+      "img": "2/25/Japan_Egg.png",
+      "chances": {
+        "Common": "22%",
+        "Uncommon": "19%",
+        "Rare": "34%",
+        "Ultra-Rare": "20%",
+        "Legendary": "5%"
+      },
+      "pets": [
+        [
+          "Dugong",
+          "Common"
+        ],
+        [
+          "Sado Mole",
+          "Common"
+        ],
+        [
+          "Rhino Beetle",
+          "Uncommon"
+        ],
+        [
+          "Tanuki",
+          "Uncommon"
+        ],
+        [
+          "Ibis",
+          "Rare"
+        ],
+        [
+          "Koi Carp",
+          "Rare"
+        ],
+        [
+          "Leopard Cat",
+          "Rare"
+        ],
+        [
+          "Red Crowned Crane",
+          "Ultra-Rare"
+        ],
+        [
+          "Spider Crab",
+          "Ultra-Rare"
+        ],
+        [
+          "Trapdoor Snail",
+          "Ultra-Rare"
+        ],
+        [
+          "Baku",
+          "Legendary"
+        ],
+        [
+          "Maneki-Neko",
+          "Legendary"
+        ]
+      ],
+      "rarityChances": {
+        "Common": "22%",
+        "Uncommon": "19%",
+        "Rare": "34%",
+        "Ultra-Rare": "20%",
+        "Legendary": "5%"
+      }
+    },
+    {
+      "id": "woodland",
+      "name": "Woodland Egg",
+      "cost": "750 Bucks",
+      "type": "robux",
+      "status": "retired",
+      "released": "Mar 2022",
+      "retired": "Sep 2022",
+      "img": "2/22/Woodland_Egg.png",
+      "chances": {
+        "Common": "22%",
+        "Uncommon": "19%",
+        "Rare": "34%",
+        "Ultra-Rare": "20%",
+        "Legendary": "5%"
+      },
+      "pets": [
+        [
+          "Bullfrog",
+          "Common"
+        ],
+        [
+          "Red Cardinal",
+          "Uncommon"
+        ],
+        [
+          "Red Fox",
+          "Rare"
+        ],
+        [
+          "Woodpecker",
+          "Rare"
+        ],
+        [
+          "Pine Marten",
+          "Ultra-Rare"
+        ],
+        [
+          "Salamander",
+          "Ultra-Rare"
+        ],
+        [
+          "Fallow Deer",
+          "Legendary"
+        ],
+        [
+          "Hawk",
+          "Legendary"
+        ]
+      ],
+      "rarityChances": {
+        "Common": "22%",
+        "Uncommon": "19%",
+        "Rare": "34%",
+        "Ultra-Rare": "20%",
+        "Legendary": "5%"
+      }
+    },
+    {
+      "id": "desert",
+      "name": "Desert Egg",
+      "cost": "750 Robux",
+      "type": "robux",
+      "status": "retired",
+      "released": "Jan 2024",
+      "retired": "May 2024",
+      "img": "8/8d/Desert_Egg.png",
+      "chances": {
+        "Common": "40%",
+        "Uncommon": "25%",
+        "Rare": "17%",
+        "Ultra-Rare": "14%",
+        "Legendary": "4%"
+      },
+      "pets": [
+        [
+          "Armadillo",
+          "9/9f/Armadillo.png",
+          "Common"
+        ],
+        [
+          "Coyote",
+          "0/02/Coyote.png",
+          "Common"
+        ],
+        [
+          "Sandfish",
+          "b/bb/Sandfish.png",
+          "Common"
+        ],
+        [
+          "Gila Monster",
+          "5/59/Gila_Monster.png",
+          "Uncommon"
+        ],
+        [
+          "Rattlesnake",
+          "6/6c/Rattlesnake.png",
+          "Uncommon"
+        ],
+        [
+          "Oryx",
+          "6/64/Oryx.png",
+          "Uncommon"
+        ],
+        [
+          "Thorny Devil",
+          "f/fc/Thorny_Devil.png",
+          "Rare"
+        ],
+        [
+          "Deathstalker Scorpion",
+          "1/1f/Deathstalker_Scorpion.png",
+          "Rare"
+        ],
+        [
+          "Roadrunner",
+          "0/05/Roadrunner.png",
+          "Ultra-Rare"
+        ],
+        [
+          "Vulture",
+          "0/01/Vulture.png",
+          "Ultra-Rare"
+        ],
+        [
+          "Cactus Friend",
+          "e/e8/Cactus_Friend_%28Pet%29.png",
+          "Legendary"
+        ],
+        [
+          "Criosphinx",
+          "0/01/Criosphinx.png",
+          "Legendary"
+        ]
+      ]
+    },
+    {
+      "id": "garden",
+      "name": "Garden Egg",
+      "cost": "750 Robux",
+      "type": "robux",
+      "status": "retired",
+      "released": "May 2024",
+      "retired": "Jan 2025",
+      "img": "3/3d/Garden_Egg.png",
+      "chances": {
+        "Common": "35%",
+        "Uncommon": "25%",
+        "Rare": "24%",
+        "Ultra-Rare": "12%",
+        "Legendary": "4%"
+      },
+      "pets": [
+        [
+          "Garden Snake",
+          "8/80/Garden_Snake.png",
+          "Common"
+        ],
+        [
+          "Mole",
+          "6/63/Mole.png",
+          "Uncommon"
+        ],
+        [
+          "Weevil",
+          "8/81/Weevil.png",
+          "Rare"
+        ],
+        [
+          "Blue Jay",
+          "8/87/Blue_Jay.png",
+          "Rare"
+        ],
+        [
+          "Praying Mantis",
+          "c/c7/Praying_Mantis.png",
+          "Ultra-Rare"
+        ],
+        [
+          "Skunk",
+          "7/79/Skunk.png",
+          "Ultra-Rare"
+        ],
+        [
+          "Rosy Maple Moth",
+          "5/59/Rosy_Maple_Moth.png",
+          "Legendary"
+        ],
+        [
+          "Mushroom Friend",
+          "e/ed/Mushroom_Friend.png",
+          "Legendary"
+        ]
+      ]
+    },
+    {
+      "id": "moon",
+      "name": "Moon Egg",
+      "cost": "750 Robux",
+      "type": "robux",
+      "status": "retired",
+      "released": "Feb 2025",
+      "retired": "Aug 2025",
+      "img": "0/01/Moon_Egg.png",
+      "chances": {
+        "Common": "35%",
+        "Uncommon": "25%",
+        "Rare": "24%",
+        "Ultra-Rare": "12%",
+        "Legendary": "4%"
+      },
+      "pets": [
+        [
+          "Hopbop",
+          "c/c5/HopBop.png",
+          "Common"
+        ],
+        [
+          "Snorgle",
+          "5/5b/Snorgle.png",
+          "Uncommon"
+        ],
+        [
+          "Moonpine",
+          "4/4e/Moonpine.png",
+          "Rare"
+        ],
+        [
+          "Zeopod",
+          "7/7c/Zeopod.png",
+          "Rare"
+        ],
+        [
+          "Puptune",
+          "2/29/Puptune.png",
+          "Ultra-Rare"
+        ],
+        [
+          "Starmite",
+          "1/1b/Starmite.png",
+          "Ultra-Rare"
+        ],
+        [
+          "Dimension Drifter",
+          "a/a9/Dimension_Drifter.png",
+          "Ultra-Rare"
+        ],
+        [
+          "Sunglider",
+          "e/ea/Sunglider.png",
+          "Legendary"
+        ]
+      ]
+    },
+    {
+      "id": "aztec",
+      "name": "Aztec Egg",
+      "cost": "750 Robux",
+      "type": "robux",
+      "status": "retired",
+      "released": "Aug 2025",
+      "retired": "Feb 2026",
+      "img": "c/cc/Aztec_Egg.png",
+      "chances": {
+        "Common": "35%",
+        "Uncommon": "25%",
+        "Rare": "24%",
+        "Ultra-Rare": "12%",
+        "Legendary": "4%"
+      },
+      "pets": [
+        [
+          "Tegu",
+          "6/69/Tegu.png",
+          "Common"
+        ],
+        [
+          "Tree Frog",
+          "1/13/Tree_Frog.png",
+          "Uncommon"
+        ],
+        [
+          "Chanekeh",
+          "a/a3/Chanekeh.png",
+          "Rare"
+        ],
+        [
+          "Water Opossum",
+          "b/b3/Water_Opossum.png",
+          "Rare"
+        ],
+        [
+          "Ehecatl",
+          "2/20/Ehecatl.png",
+          "Ultra-Rare"
+        ],
+        [
+          "Onza",
+          "c/ce/Onza.png",
+          "Ultra-Rare"
+        ],
+        [
+          "Quetzalcoatl",
+          "6/61/Quetzalcoatl.png",
+          "Legendary"
+        ],
+        [
+          "Temple Friend",
+          "e/e2/Temple_Friend.png",
+          "Legendary"
+        ]
+      ]
+    },
+    {
+      "id": "endangered",
+      "name": "Endangered Egg",
+      "cost": "750 Bucks",
+      "type": "bucks",
+      "status": "retired",
+      "released": "Feb 2026",
+      "retired": "Aug 2026",
+      "img": "c/ce/Endangered_Egg.png",
+      "chances": {
+        "Common": "35%",
+        "Uncommon": "30%",
+        "Rare": "20%",
+        "Ultra-Rare": "12%",
+        "Legendary": "3%"
+      },
+      "pets": [
+        [
+          "California Condor",
+          "6/6a/California_Condor.png",
+          "Common"
+        ],
+        [
+          "Galapagos Sea Lion",
+          "7/74/Galapagos_Sea_Lion.png",
+          "Common"
+        ],
+        [
+          "Black Tiger",
+          "0/0e/Black_Tiger.png",
+          "Uncommon"
+        ],
+        [
+          "Kakapo",
+          "4/45/Kakapo.png",
+          "Uncommon"
+        ],
+        [
+          "Black Rhino",
+          "0/0f/Black_Rhino.png",
+          "Rare"
+        ],
+        [
+          "Mexican Wolf",
+          "6/63/Mexican_Wolf.png",
+          "Rare"
+        ],
+        [
+          "Black-Footed Ferret",
+          "0/07/Black-Footed_Ferret.png",
+          "Rare"
+        ],
+        [
+          "Pangolin",
+          "2/28/Pangolin.png",
+          "Ultra-Rare"
+        ],
+        [
+          "Blue Whale",
+          "d/dc/Blue_Whale.png",
+          "Legendary"
+        ],
+        [
+          "Sea Turtle",
+          "f/f0/Sea_Turtle.png",
+          "Legendary"
+        ]
+      ]
+    },
+    {
+      "id": "fairytale",
+      "name": "Fairytale Egg",
+      "cost": "750 Bucks",
+      "status": "available",
+      "released": "Aug 2026",
+      "rarityChances": {
+        "Common": "35%",
+        "Uncommon": "30%",
+        "Rare": "20%",
+        "Ultra-Rare": "12%",
+        "Legendary": "3%"
+      },
+      "notes": "Current Gumball Machine egg released August 29, 2026. Takes five tasks to hatch; a four-egg bundle is also available for 99 Robux.",
+      "pets": [
+        [
+          "Pinkypillar",
+          "Common",
+          "17.5%"
+        ],
+        [
+          "Ms. Muffet",
+          "Common",
+          "17.5%"
+        ],
+        [
+          "Budgie Witch",
+          "Uncommon",
+          "15%"
+        ],
+        [
+          "Princess Mare",
+          "Uncommon",
+          "15%"
+        ],
+        [
+          "Clumpty",
+          "Rare",
+          "10%"
+        ],
+        [
+          "Granny Wolf",
+          "Rare",
+          "10%"
+        ],
+        [
+          "Little Lamb",
+          "Ultra-Rare",
+          "6%"
+        ],
+        [
+          "Crimson Cape",
+          "Ultra-Rare",
+          "6%"
+        ],
+        [
+          "Huntsman Robin",
+          "Legendary",
+          "1.5%"
+        ],
+        [
+          "Three Blind Mice",
+          "Legendary",
+          "1.5%"
+        ]
+      ],
+      "img": "/assets/eggs/fairytale.webp",
+      "chances": {
+        "Common": "35%",
+        "Uncommon": "30%",
+        "Rare": "20%",
+        "Ultra-Rare": "12%",
+        "Legendary": "3%"
+      }
+    },
+    {
+      "id": "basic",
+      "name": "Basic Egg",
+      "cost": "400 Tickets",
+      "type": "tickets",
+      "status": "available",
+      "released": "Sep 2025",
+      "img": "f/fa/Basic_Egg.png",
+      "chances": {
+        "Common": "59.75%",
+        "Uncommon": "35%",
+        "Rare": "4%",
+        "Ultra-Rare": "0.99%",
+        "Legendary": "0.26%"
+      },
+      "pets": [
+        [
+          "Ant",
+          "Common"
+        ],
+        [
+          "Jacobin Pigeon",
+          "Common"
+        ],
+        [
+          "Mouse",
+          "Common"
+        ],
+        [
+          "Ms. Muffet",
+          "Common"
+        ],
+        [
+          "Pinkypillar",
+          "Common"
+        ],
+        [
+          "Bolt",
+          "Uncommon"
+        ],
+        [
+          "Budgie Witch",
+          "Uncommon"
+        ],
+        [
+          "Camel",
+          "Uncommon"
+        ],
+        [
+          "Caramelgeist",
+          "Uncommon"
+        ],
+        [
+          "Donkey",
+          "Uncommon"
+        ],
+        [
+          "Mahi Mahi",
+          "Uncommon"
+        ],
+        [
+          "Muskrat",
+          "Uncommon"
+        ],
+        [
+          "Poodle",
+          "Uncommon"
+        ],
+        [
+          "Princess Mare",
+          "Uncommon"
+        ],
+        [
+          "Shih Tzu",
+          "Uncommon"
+        ],
+        [
+          "Shoebill",
+          "Uncommon"
+        ],
+        [
+          "Abyssinian Cat",
+          "Rare"
+        ],
+        [
+          "Boohoo",
+          "Rare"
+        ],
+        [
+          "Clumpty",
+          "Rare"
+        ],
+        [
+          "Granny Wolf",
+          "Rare"
+        ],
+        [
+          "Jumpscare",
+          "Rare"
+        ],
+        [
+          "Ocelot",
+          "Rare"
+        ],
+        [
+          "Orangutan",
+          "Rare"
+        ],
+        [
+          "Pandaguin Glooptodog",
+          "Rare"
+        ],
+        [
+          "Parakeet",
+          "Rare"
+        ],
+        [
+          "Zebra",
+          "Rare"
+        ],
+        [
+          "Badger",
+          "Ultra-Rare"
+        ],
+        [
+          "Bobageist",
+          "Ultra-Rare"
+        ],
+        [
+          "Chihuahua",
+          "Ultra-Rare"
+        ],
+        [
+          "Corgi",
+          "Ultra-Rare"
+        ],
+        [
+          "Crimson Cape",
+          "Ultra-Rare"
+        ],
+        [
+          "Ginger Cat",
+          "Ultra-Rare"
+        ],
+        [
+          "Gold Mahi Mahi",
+          "Ultra-Rare"
+        ],
+        [
+          "Grinmoire",
+          "Ultra-Rare"
+        ],
+        [
+          "Hooray",
+          "Ultra-Rare"
+        ],
+        [
+          "Pain au Chat",
+          "Ultra-Rare"
+        ],
+        [
+          "Little Lamb",
+          "Ultra-Rare"
+        ],
+        [
+          "Orca",
+          "Ultra-Rare"
+        ],
+        [
+          "Pomeranian",
+          "Ultra-Rare"
+        ],
+        [
+          "Ribbon Seal",
+          "Ultra-Rare"
+        ],
+        [
+          "Robot",
+          "Ultra-Rare"
+        ],
+        [
+          "Starfish",
+          "Ultra-Rare"
+        ],
+        [
+          "Stitches",
+          "Ultra-Rare"
+        ],
+        [
+          "Swordfish",
+          "Ultra-Rare"
+        ],
+        [
+          "Toucan",
+          "Ultra-Rare"
+        ],
+        [
+          "Alicorn",
+          "Legendary"
+        ],
+        [
+          "Ancient Dragon",
+          "Legendary"
+        ],
+        [
+          "Bubblegeist",
+          "Legendary"
+        ],
+        [
+          "Dango Penguins",
+          "Legendary"
+        ],
+        [
+          "Diamond Dragon",
+          "Legendary"
+        ],
+        [
+          "Diamond Griffin",
+          "Legendary"
+        ],
+        [
+          "Diamond Mahi Mahi",
+          "Legendary"
+        ],
+        [
+          "Dragonfruit Fox",
+          "Legendary"
+        ],
+        [
+          "Dragonfly",
+          "Legendary"
+        ],
+        [
+          "Golden Dragon",
+          "Legendary"
+        ],
+        [
+          "Golden Griffin",
+          "Legendary"
+        ],
+        [
+          "Golden Unicorn",
+          "Legendary"
+        ],
+        [
+          "Huntsman Robin",
+          "Legendary"
+        ],
+        [
+          "Kiwi Kiwi",
+          "Legendary"
+        ],
+        [
+          "Three Blind Mice",
+          "Legendary"
+        ],
+        [
+          "Strawberry Tortle",
+          "Legendary"
+        ]
+      ],
+      "rarityChances": {
+        "Common": "59.75%",
+        "Uncommon": "35%",
+        "Rare": "4%",
+        "Ultra-Rare": "0.99%",
+        "Legendary": "0.26%"
+      },
+      "notes": "The ticket egg selection changes. Check the Releaser Stand before spending tickets. Hooray and Kiwi Kiwi are among the possible hatches.",
+      "chanceMode": "variable"
+    },
+    {
+      "id": "crystal",
+      "name": "Crystal Egg",
+      "cost": "4,000 Tickets",
+      "type": "tickets",
+      "status": "available",
+      "released": "Sep 2025",
+      "img": "6/6d/Crystal_Egg.png",
+      "chances": {
+        "Common": "0%",
+        "Uncommon": "0%",
+        "Rare": "50%",
+        "Ultra-Rare": "44%",
+        "Legendary": "6%"
+      },
+      "pets": [
+        [
+          "Abyssinian Cat",
+          "Rare"
+        ],
+        [
+          "Boohoo",
+          "Rare"
+        ],
+        [
+          "Clumpty",
+          "Rare"
+        ],
+        [
+          "Granny Wolf",
+          "Rare"
+        ],
+        [
+          "Jumpscare",
+          "Rare"
+        ],
+        [
+          "Ocelot",
+          "Rare"
+        ],
+        [
+          "Orangutan",
+          "Rare"
+        ],
+        [
+          "Pandaguin Glooptodog",
+          "Rare"
+        ],
+        [
+          "Parakeet",
+          "Rare"
+        ],
+        [
+          "Zebra",
+          "Rare"
+        ],
+        [
+          "Badger",
+          "Ultra-Rare"
+        ],
+        [
+          "Bobageist",
+          "Ultra-Rare"
+        ],
+        [
+          "Chihuahua",
+          "Ultra-Rare"
+        ],
+        [
+          "Corgi",
+          "Ultra-Rare"
+        ],
+        [
+          "Crimson Cape",
+          "Ultra-Rare"
+        ],
+        [
+          "Ginger Cat",
+          "Ultra-Rare"
+        ],
+        [
+          "Gold Mahi Mahi",
+          "Ultra-Rare"
+        ],
+        [
+          "Grinmoire",
+          "Ultra-Rare"
+        ],
+        [
+          "Hooray",
+          "Ultra-Rare"
+        ],
+        [
+          "Pain au Chat",
+          "Ultra-Rare"
+        ],
+        [
+          "Little Lamb",
+          "Ultra-Rare"
+        ],
+        [
+          "Orca",
+          "Ultra-Rare"
+        ],
+        [
+          "Pomeranian",
+          "Ultra-Rare"
+        ],
+        [
+          "Ribbon Seal",
+          "Ultra-Rare"
+        ],
+        [
+          "Robot",
+          "Ultra-Rare"
+        ],
+        [
+          "Starfish",
+          "Ultra-Rare"
+        ],
+        [
+          "Stitches",
+          "Ultra-Rare"
+        ],
+        [
+          "Swordfish",
+          "Ultra-Rare"
+        ],
+        [
+          "Toucan",
+          "Ultra-Rare"
+        ],
+        [
+          "Alicorn",
+          "Legendary"
+        ],
+        [
+          "Ancient Dragon",
+          "Legendary"
+        ],
+        [
+          "Bubblegeist",
+          "Legendary"
+        ],
+        [
+          "Dango Penguins",
+          "Legendary"
+        ],
+        [
+          "Diamond Dragon",
+          "Legendary"
+        ],
+        [
+          "Diamond Griffin",
+          "Legendary"
+        ],
+        [
+          "Diamond Mahi Mahi",
+          "Legendary"
+        ],
+        [
+          "Dragonfruit Fox",
+          "Legendary"
+        ],
+        [
+          "Dragonfly",
+          "Legendary"
+        ],
+        [
+          "Golden Dragon",
+          "Legendary"
+        ],
+        [
+          "Golden Griffin",
+          "Legendary"
+        ],
+        [
+          "Golden Unicorn",
+          "Legendary"
+        ],
+        [
+          "Huntsman Robin",
+          "Legendary"
+        ],
+        [
+          "Kiwi Kiwi",
+          "Legendary"
+        ],
+        [
+          "Three Blind Mice",
+          "Legendary"
+        ],
+        [
+          "Strawberry Tortle",
+          "Legendary"
+        ]
+      ],
+      "rarityChances": {
+        "Common": "0%",
+        "Uncommon": "0%",
+        "Rare": "50%",
+        "Ultra-Rare": "44%",
+        "Legendary": "6%"
+      },
+      "notes": "The ticket egg selection changes. Check the Releaser Stand before spending tickets. Hooray and Kiwi Kiwi are among the possible hatches.",
+      "chanceMode": "variable"
+    },
+    {
+      "id": "royal-fairytale",
+      "name": "Royal Fairytale Egg",
+      "cost": "14 Stars",
+      "status": "available",
+      "released": "Sep 11, 2026",
+      "rarityChances": {
+        "Common": "0%",
+        "Uncommon": "0%",
+        "Rare": "40%",
+        "Ultra-Rare": "50%",
+        "Legendary": "10%"
+      },
+      "chanceMode": "variable",
+      "notes": "Official September 11 Star Rewards egg. Rarity odds are published; individual pet odds are not specified in those notes.",
+      "pets": [
+        [
+          "Clumpty",
+          "Rare"
+        ],
+        [
+          "Granny Wolf",
+          "Rare"
+        ],
+        [
+          "Little Lamb",
+          "Ultra-Rare"
+        ],
+        [
+          "Crimson Cape",
+          "Ultra-Rare"
+        ],
+        [
+          "Huntsman Robin",
+          "Legendary"
+        ],
+        [
+          "Three Blind Mice",
+          "Legendary"
+        ]
+      ],
+      "img": "/assets/eggs/royal-fairytale.webp",
+      "chances": {
+        "Common": "0%",
+        "Uncommon": "0%",
+        "Rare": "40%",
+        "Ultra-Rare": "50%",
+        "Legendary": "10%"
+      }
+    },
+    {
+      "id": "starter",
+      "name": "Starter Egg",
+      "cost": "Free",
+      "status": "available",
+      "released": "Jun 2019",
+      "chanceMode": "variable",
+      "rarityChances": {
+        "Common": "100%",
+        "Uncommon": "0%",
+        "Rare": "0%",
+        "Ultra-Rare": "0%",
+        "Legendary": "0%"
+      },
+      "notes": "Starter Egg rewards use two hatch pools: Cat or Dog, then Ant or Mouse from later Guide eggs.",
+      "pets": [
+        [
+          "Cat",
+          "Common"
+        ],
+        [
+          "Dog",
+          "Common"
+        ],
+        [
+          "Ant",
+          "Common"
+        ],
+        [
+          "Mouse",
+          "Common"
+        ]
+      ],
+      "img": "/assets/eggs/starter.webp",
+      "chances": {
+        "Common": "100%",
+        "Uncommon": "0%",
+        "Rare": "0%",
+        "Ultra-Rare": "0%",
+        "Legendary": "0%"
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue Egg",
+      "cost": "100 Bucks (event quest)",
+      "status": "retired",
+      "released": "Jun 2019",
+      "retired": "Jun 2019",
+      "rarityChances": {
+        "Common": "0%",
+        "Uncommon": "100%",
+        "Rare": "0%",
+        "Ultra-Rare": "0%",
+        "Legendary": "0%"
+      },
+      "pets": [
+        [
+          "Blue Dog",
+          "Uncommon"
+        ]
+      ],
+      "img": "/assets/eggs/blue.webp",
+      "chances": {
+        "Common": "0%",
+        "Uncommon": "100%",
+        "Rare": "0%",
+        "Ultra-Rare": "0%",
+        "Legendary": "0%"
+      }
+    },
+    {
+      "id": "pink",
+      "name": "Pink Egg",
+      "cost": "100 Bucks (Pet Countdown event)",
+      "status": "retired",
+      "released": "Jun 2019",
+      "retired": "Jun 2019",
+      "rarityChances": {
+        "Common": "0%",
+        "Uncommon": "100%",
+        "Rare": "0%",
+        "Ultra-Rare": "0%",
+        "Legendary": "0%"
+      },
+      "pets": [
+        [
+          "Pink Cat",
+          "Uncommon"
+        ]
+      ],
+      "img": "/assets/eggs/pink.webp",
+      "chances": {
+        "Common": "0%",
+        "Uncommon": "100%",
+        "Rare": "0%",
+        "Ultra-Rare": "0%",
+        "Legendary": "0%"
+      }
+    },
+    {
+      "id": "christmas",
+      "name": "Christmas Egg",
+      "cost": "1,440 Gingerbread or 4,300 Gingerbread",
+      "status": "retired",
+      "released": "Dec 2019",
+      "retired": "Jan 2020",
+      "rarityChances": {
+        "Common": "45%",
+        "Uncommon": "33%",
+        "Rare": "14.5%",
+        "Ultra-Rare": "6%",
+        "Legendary": "1.5%"
+      },
+      "pets": [
+        [
+          "Robin",
+          "Common"
+        ],
+        [
+          "Wolf",
+          "Uncommon"
+        ],
+        [
+          "Swan",
+          "Rare"
+        ],
+        [
+          "Polar Bear",
+          "Rare"
+        ],
+        [
+          "Arctic Fox",
+          "Ultra-Rare"
+        ],
+        [
+          "Arctic Reindeer",
+          "Legendary"
+        ]
+      ],
+      "img": "/assets/eggs/christmas.webp",
+      "chances": {
+        "Common": "45%",
+        "Uncommon": "33%",
+        "Rare": "14.5%",
+        "Ultra-Rare": "6%",
+        "Legendary": "1.5%"
+      }
+    },
+    {
+      "id": "golden",
+      "name": "Golden Egg",
+      "cost": "660 Stars (former reward)",
+      "status": "retired",
+      "released": "Mar 2020",
+      "rarityChances": {
+        "Common": "0%",
+        "Uncommon": "0%",
+        "Rare": "0%",
+        "Ultra-Rare": "0%",
+        "Legendary": "100%"
+      },
+      "pets": [
+        [
+          "Golden Griffin",
+          "Legendary",
+          "33.33%"
+        ],
+        [
+          "Golden Dragon",
+          "Legendary",
+          "33.33%"
+        ],
+        [
+          "Golden Unicorn",
+          "Legendary",
+          "33.33%"
+        ]
+      ],
+      "img": "/assets/eggs/golden.webp",
+      "chances": {
+        "Common": "0%",
+        "Uncommon": "0%",
+        "Rare": "0%",
+        "Ultra-Rare": "0%",
+        "Legendary": "100%"
+      }
+    },
+    {
+      "id": "diamond",
+      "name": "Diamond Egg",
+      "cost": "660 Stars (former reward)",
+      "status": "retired",
+      "released": "Mar 2020",
+      "rarityChances": {
+        "Common": "0%",
+        "Uncommon": "0%",
+        "Rare": "0%",
+        "Ultra-Rare": "0%",
+        "Legendary": "100%"
+      },
+      "pets": [
+        [
+          "Diamond Griffin",
+          "Legendary",
+          "33.33%"
+        ],
+        [
+          "Diamond Dragon",
+          "Legendary",
+          "33.33%"
+        ],
+        [
+          "Diamond Unicorn",
+          "Legendary",
+          "33.33%"
+        ]
+      ],
+      "img": "/assets/eggs/diamond.webp",
+      "chances": {
+        "Common": "0%",
+        "Uncommon": "0%",
+        "Rare": "0%",
+        "Ultra-Rare": "0%",
+        "Legendary": "100%"
+      }
+    },
+    {
+      "id": "easter-2020",
+      "name": "Easter 2020 Egg",
+      "cost": "Free (Easter 2020 event)",
+      "status": "retired",
+      "released": "Apr 2020",
+      "retired": "Apr 2020",
+      "rarityChances": {
+        "Common": "100%",
+        "Uncommon": "0%",
+        "Rare": "0%",
+        "Ultra-Rare": "0%",
+        "Legendary": "0%"
+      },
+      "pets": [
+        [
+          "Chick",
+          "Common"
+        ]
+      ],
+      "img": "/assets/eggs/easter-2020.webp",
+      "chances": {
+        "Common": "100%",
+        "Uncommon": "0%",
+        "Rare": "0%",
+        "Ultra-Rare": "0%",
+        "Legendary": "0%"
       }
     },
     {
@@ -2207,45 +2133,166 @@
           "Tree Kangaroo",
           "Legendary"
         ]
-      ]
+      ],
+      "img": "/assets/eggs/southeast-asia.webp",
+      "chances": {
+        "Common": "35%",
+        "Uncommon": "25%",
+        "Rare": "20%",
+        "Ultra-Rare": "16%",
+        "Legendary": "4%"
+      }
     },
     {
-      "id": "starter",
-      "name": "Starter Egg",
-      "cost": "Free",
-      "status": "available",
-      "released": "Jun 2019",
-      "chanceMode": "variable",
+      "id": "fool",
+      "name": "Fool Egg",
+      "cost": "1,000 Bucks",
+      "status": "retired",
+      "released": "Apr 2023",
+      "retired": "Apr 2023",
       "rarityChances": {
-        "Common": "100%",
+        "Common": "0%",
         "Uncommon": "0%",
+        "Rare": "65%",
+        "Ultra-Rare": "25%",
+        "Legendary": "10%"
+      },
+      "pets": [
+        [
+          "Pudding Cat",
+          "Rare"
+        ],
+        [
+          "Sprout Snail",
+          "Ultra-Rare"
+        ],
+        [
+          "Yule Log Dog",
+          "Legendary"
+        ]
+      ],
+      "img": "/assets/eggs/fool.webp",
+      "chances": {
+        "Common": "0%",
+        "Uncommon": "0%",
+        "Rare": "65%",
+        "Ultra-Rare": "25%",
+        "Legendary": "10%"
+      }
+    },
+    {
+      "id": "danger",
+      "name": "Danger Egg",
+      "cost": "750 Bucks",
+      "status": "retired",
+      "released": "Jun 2023",
+      "retired": "Aug 2023",
+      "rarityChances": {
+        "Common": "35%",
+        "Uncommon": "25%",
+        "Rare": "20%",
+        "Ultra-Rare": "16%",
+        "Legendary": "4%"
+      },
+      "pets": [
+        [
+          "Liger",
+          "Common"
+        ],
+        [
+          "Mosquito",
+          "Common"
+        ],
+        [
+          "Piranha",
+          "Common"
+        ],
+        [
+          "Angler Fish",
+          "Uncommon"
+        ],
+        [
+          "Borhyaena Gigantica",
+          "Uncommon"
+        ],
+        [
+          "Hippo",
+          "Rare"
+        ],
+        [
+          "Poison Dart Frog",
+          "Rare"
+        ],
+        [
+          "Blue Ringed Octopus",
+          "Ultra-Rare"
+        ],
+        [
+          "Lammergeier",
+          "Ultra-Rare"
+        ],
+        [
+          "Puffer Fish",
+          "Ultra-Rare"
+        ],
+        [
+          "Owlbear",
+          "Legendary"
+        ],
+        [
+          "Spinosaurus",
+          "Legendary"
+        ]
+      ],
+      "img": "/assets/eggs/danger.webp",
+      "chances": {
+        "Common": "35%",
+        "Uncommon": "25%",
+        "Rare": "20%",
+        "Ultra-Rare": "16%",
+        "Legendary": "4%"
+      }
+    },
+    {
+      "id": "wrapped-doll",
+      "name": "Wrapped Doll",
+      "cost": "900 Bucks",
+      "status": "retired",
+      "released": "Jul 2023",
+      "retired": "Jul 2023",
+      "rarityChances": {
+        "Common": "0%",
+        "Uncommon": "100%",
         "Rare": "0%",
         "Ultra-Rare": "0%",
         "Legendary": "0%"
       },
-      "notes": "Starter Egg rewards use two hatch pools: Cat or Dog, then Ant or Mouse from later Guide eggs.",
+      "notes": "Acts like an egg-style doll container for River, Dylan, and Pistachio.",
       "pets": [
         [
-          "Cat",
-          "Common",
-          "Varies"
+          "River",
+          "Uncommon",
+          "33.3%"
         ],
         [
-          "Dog",
-          "Common",
-          "Varies"
+          "Dylan",
+          "Uncommon",
+          "33.3%"
         ],
         [
-          "Ant",
-          "Common",
-          "Varies"
-        ],
-        [
-          "Mouse",
-          "Common",
-          "Varies"
+          "Pistachio",
+          "Uncommon",
+          "33.3%"
         ]
-      ]
+      ],
+      "img": "/assets/eggs/wrapped-doll.webp",
+      "chances": {
+        "Common": "0%",
+        "Uncommon": "100%",
+        "Rare": "0%",
+        "Ultra-Rare": "0%",
+        "Legendary": "0%"
+      }
     },
     {
       "id": "urban",
@@ -2310,73 +2357,23 @@
           "Gargoyle",
           "Legendary"
         ]
-      ]
-    },
-    {
-      "id": "woodland",
-      "name": "Woodland Egg",
-      "cost": "750 Bucks",
-      "type": "robux",
-      "status": "retired",
-      "released": "Mar 2022",
-      "retired": "Sep 2022",
-      "img": "2/22/Woodland_Egg.png",
-      "chances": {
-        "Common": "22%",
-        "Uncommon": "19%",
-        "Rare": "34%",
-        "Ultra-Rare": "20%",
-        "Legendary": "5%"
-      },
-      "pets": [
-        [
-          "Bullfrog",
-          "Common"
-        ],
-        [
-          "Red Cardinal",
-          "Uncommon"
-        ],
-        [
-          "Red Fox",
-          "Rare"
-        ],
-        [
-          "Woodpecker",
-          "Rare"
-        ],
-        [
-          "Pine Marten",
-          "Ultra-Rare"
-        ],
-        [
-          "Salamander",
-          "Ultra-Rare"
-        ],
-        [
-          "Fallow Deer",
-          "Legendary"
-        ],
-        [
-          "Hawk",
-          "Legendary"
-        ]
       ],
-      "rarityChances": {
-        "Common": "22%",
-        "Uncommon": "19%",
-        "Rare": "34%",
-        "Ultra-Rare": "20%",
-        "Legendary": "5%"
+      "img": "/assets/eggs/urban.webp",
+      "chances": {
+        "Common": "35%",
+        "Uncommon": "25%",
+        "Rare": "20%",
+        "Ultra-Rare": "16%",
+        "Legendary": "4%"
       }
     },
     {
-      "id": "wrapped-doll",
-      "name": "Wrapped Doll",
-      "cost": "900 Bucks",
+      "id": "christmas-future",
+      "name": "Christmas Future Egg",
+      "cost": "Free (Winter Festival 2023)",
       "status": "retired",
-      "released": "Jul 2023",
-      "retired": "Jul 2023",
+      "released": "Dec 2023",
+      "retired": "Dec 2023",
       "rarityChances": {
         "Common": "0%",
         "Uncommon": "100%",
@@ -2384,24 +2381,289 @@
         "Ultra-Rare": "0%",
         "Legendary": "0%"
       },
-      "notes": "Acts like an egg-style doll container for River, Dylan, and Pistachio.",
       "pets": [
         [
-          "River",
-          "Uncommon",
-          "33.3%"
-        ],
-        [
-          "Dylan",
-          "Uncommon",
-          "33.3%"
-        ],
-        [
-          "Pistachio",
-          "Uncommon",
-          "33.3%"
+          "Eggnog Dog",
+          "Uncommon"
         ]
-      ]
+      ],
+      "img": "/assets/eggs/christmas-future.webp",
+      "chances": {
+        "Common": "0%",
+        "Uncommon": "100%",
+        "Rare": "0%",
+        "Ultra-Rare": "0%",
+        "Legendary": "0%"
+      }
+    },
+    {
+      "id": "royal-desert",
+      "name": "Royal Desert Egg",
+      "cost": "Free (Sphinx's Solution event)",
+      "status": "retired",
+      "released": "Jan 2024",
+      "retired": "Jan 2024",
+      "rarityChances": {
+        "Common": "0%",
+        "Uncommon": "25%",
+        "Rare": "37%",
+        "Ultra-Rare": "30%",
+        "Legendary": "8%"
+      },
+      "pets": [
+        [
+          "Rattlesnake",
+          "Uncommon"
+        ],
+        [
+          "Gila Monster",
+          "Uncommon"
+        ],
+        [
+          "Oryx",
+          "Rare"
+        ],
+        [
+          "Thorny Devil",
+          "Rare"
+        ],
+        [
+          "Deathstalker Scorpion",
+          "Ultra-Rare"
+        ],
+        [
+          "Roadrunner",
+          "Ultra-Rare"
+        ],
+        [
+          "Vulture",
+          "Ultra-Rare"
+        ],
+        [
+          "Cactus Friend",
+          "Legendary"
+        ],
+        [
+          "Criosphinx",
+          "Legendary"
+        ]
+      ],
+      "img": "/assets/eggs/royal-desert.webp",
+      "chances": {
+        "Common": "0%",
+        "Uncommon": "25%",
+        "Rare": "37%",
+        "Ultra-Rare": "30%",
+        "Legendary": "8%"
+      }
+    },
+    {
+      "id": "royal-moon",
+      "name": "Royal Moon Egg",
+      "cost": "18 Moon Beams",
+      "status": "retired",
+      "released": "Feb 2025",
+      "retired": "Feb 2025",
+      "rarityChances": {
+        "Common": "0%",
+        "Uncommon": "35%",
+        "Rare": "34%",
+        "Ultra-Rare": "25%",
+        "Legendary": "6%"
+      },
+      "pets": [
+        [
+          "Snorgle",
+          "Uncommon"
+        ],
+        [
+          "Moonpine",
+          "Rare"
+        ],
+        [
+          "Zeopod",
+          "Rare"
+        ],
+        [
+          "Puptune",
+          "Ultra-Rare"
+        ],
+        [
+          "Starmite",
+          "Ultra-Rare"
+        ],
+        [
+          "Dimension Drifter",
+          "Legendary"
+        ],
+        [
+          "Sunglider",
+          "Legendary"
+        ]
+      ],
+      "img": "/assets/eggs/royal-moon.webp",
+      "chances": {
+        "Common": "0%",
+        "Uncommon": "35%",
+        "Rare": "34%",
+        "Ultra-Rare": "25%",
+        "Legendary": "6%"
+      }
+    },
+    {
+      "id": "royal-aztec",
+      "name": "Royal Aztec Egg",
+      "cost": "15 Golden Aztec Skulls",
+      "status": "retired",
+      "released": "Aug 2025",
+      "retired": "Aug 2025",
+      "rarityChances": {
+        "Common": "0%",
+        "Uncommon": "35%",
+        "Rare": "34%",
+        "Ultra-Rare": "25%",
+        "Legendary": "6%"
+      },
+      "pets": [
+        [
+          "Tree Frog",
+          "Uncommon"
+        ],
+        [
+          "Chanekeh",
+          "Rare"
+        ],
+        [
+          "Water Opossum",
+          "Rare"
+        ],
+        [
+          "Ehecatl",
+          "Ultra-Rare"
+        ],
+        [
+          "Onza",
+          "Ultra-Rare"
+        ],
+        [
+          "Quetzalcoatl",
+          "Legendary"
+        ],
+        [
+          "Temple Friend",
+          "Legendary"
+        ]
+      ],
+      "img": "/assets/eggs/royal-aztec.webp",
+      "chances": {
+        "Common": "0%",
+        "Uncommon": "35%",
+        "Rare": "34%",
+        "Ultra-Rare": "25%",
+        "Legendary": "6%"
+      }
+    },
+    {
+      "id": "gemstone",
+      "name": "Gemstone Egg",
+      "cost": "28 Stars",
+      "status": "available",
+      "released": "Sep 2026",
+      "chanceMode": "variable",
+      "rarityChances": {
+        "Common": "0%",
+        "Uncommon": "0%",
+        "Rare": "0%",
+        "Ultra-Rare": "90%",
+        "Legendary": "9.95% + 0.05% chase"
+      },
+      "notes": "Tilcayo (Legendary) added November 27, 2026. Combined Legendary tier is 9.95%; Tilcayo's individual odds are unpublished. Amethyst Penguin remains a separate 0.05% chase.",
+      "pets": [
+        [
+          "Ginger Cat",
+          "Ultra-Rare"
+        ],
+        [
+          "Toucan",
+          "Ultra-Rare"
+        ],
+        [
+          "Starfish",
+          "Ultra-Rare"
+        ],
+        [
+          "Pomeranian",
+          "Ultra-Rare"
+        ],
+        [
+          "Orca",
+          "Ultra-Rare"
+        ],
+        [
+          "Golden Griffin",
+          "Legendary"
+        ],
+        [
+          "Golden Dragon",
+          "Legendary"
+        ],
+        [
+          "Golden Unicorn",
+          "Legendary"
+        ],
+        [
+          "Diamond Griffin",
+          "Legendary"
+        ],
+        [
+          "Diamond Dragon",
+          "Legendary"
+        ],
+        [
+          "Amethyst Penguin",
+          "Legendary",
+          "0.05%"
+        ],
+        [
+          "Tilcayo",
+          "Legendary"
+        ]
+      ],
+      "img": "/assets/eggs/gemstone.webp",
+      "chances": {
+        "Common": "0%",
+        "Uncommon": "0%",
+        "Rare": "0%",
+        "Ultra-Rare": "90%",
+        "Legendary": "9.95% + 0.05% chase"
+      }
+    },
+    {
+      "id": "throwback",
+      "name": "Throwback Egg",
+      "cost": "400 Bucks",
+      "status": "retired",
+      "released": "Sep 2026",
+      "chanceMode": "variable",
+      "rarityChances": {
+        "Unpublished": "Not published"
+      },
+      "notes": "The anniversary sale ended on September 28, 2026. Trade for a remaining egg to hatch Blue Cat or Pink Dog.",
+      "pets": [
+        [
+          "Blue Cat",
+          "Uncommon"
+        ],
+        [
+          "Pink Dog",
+          "Uncommon"
+        ]
+      ],
+      "img": "/assets/eggs/throwback.webp",
+      "chances": {
+        "Uncommon": "100%"
+      },
+      "retired": "Sep 28, 2026"
     },
     {
       "id": "zodiac-minion",
@@ -2420,6 +2682,246 @@
       "pets": [
         [
           "Zodiac Minion Chick",
+          "Legendary"
+        ]
+      ],
+      "img": "/assets/eggs/zodiac-minion.webp",
+      "chances": {
+        "Common": "0%",
+        "Uncommon": "0%",
+        "Rare": "0%",
+        "Ultra-Rare": "0%",
+        "Legendary": "100%"
+      }
+    },
+    {
+      "id": "admin-abuse",
+      "name": "Admin Abuse Egg",
+      "cost": "Free during select Admin Abuse events",
+      "type": "event",
+      "released": "Mar 2026",
+      "img": "/assets/eggs/admin-abuse.png",
+      "status": "available",
+      "chances": {
+        "Common": "0%",
+        "Uncommon": "40%",
+        "Rare": "35%",
+        "Ultra-Rare": "20%",
+        "Legendary": "5%"
+      },
+      "notes": "Event reward only. Check the event in game to see which rewards are available.",
+      "chanceMode": "variable",
+      "pets": [
+        [
+          "Bolt",
+          "Uncommon"
+        ],
+        [
+          "Budgie Witch",
+          "Uncommon"
+        ],
+        [
+          "Camel",
+          "Uncommon"
+        ],
+        [
+          "Caramelgeist",
+          "Uncommon"
+        ],
+        [
+          "Donkey",
+          "Uncommon"
+        ],
+        [
+          "Mahi Mahi",
+          "Uncommon"
+        ],
+        [
+          "Muskrat",
+          "Uncommon"
+        ],
+        [
+          "Poodle",
+          "Uncommon"
+        ],
+        [
+          "Princess Mare",
+          "Uncommon"
+        ],
+        [
+          "Shih Tzu",
+          "Uncommon"
+        ],
+        [
+          "Shoebill",
+          "Uncommon"
+        ],
+        [
+          "Abyssinian Cat",
+          "Rare"
+        ],
+        [
+          "Boohoo",
+          "Rare"
+        ],
+        [
+          "Clumpty",
+          "Rare"
+        ],
+        [
+          "Granny Wolf",
+          "Rare"
+        ],
+        [
+          "Jumpscare",
+          "Rare"
+        ],
+        [
+          "Ocelot",
+          "Rare"
+        ],
+        [
+          "Orangutan",
+          "Rare"
+        ],
+        [
+          "Pandaguin Glooptodog",
+          "Rare"
+        ],
+        [
+          "Parakeet",
+          "Rare"
+        ],
+        [
+          "Zebra",
+          "Rare"
+        ],
+        [
+          "Badger",
+          "Ultra-Rare"
+        ],
+        [
+          "Bobageist",
+          "Ultra-Rare"
+        ],
+        [
+          "Chihuahua",
+          "Ultra-Rare"
+        ],
+        [
+          "Corgi",
+          "Ultra-Rare"
+        ],
+        [
+          "Crimson Cape",
+          "Ultra-Rare"
+        ],
+        [
+          "Ginger Cat",
+          "Ultra-Rare"
+        ],
+        [
+          "Gold Mahi Mahi",
+          "Ultra-Rare"
+        ],
+        [
+          "Grinmoire",
+          "Ultra-Rare"
+        ],
+        [
+          "Little Lamb",
+          "Ultra-Rare"
+        ],
+        [
+          "Orca",
+          "Ultra-Rare"
+        ],
+        [
+          "Pomeranian",
+          "Ultra-Rare"
+        ],
+        [
+          "Ribbon Seal",
+          "Ultra-Rare"
+        ],
+        [
+          "Robot",
+          "Ultra-Rare"
+        ],
+        [
+          "Starfish",
+          "Ultra-Rare"
+        ],
+        [
+          "Stitches",
+          "Ultra-Rare"
+        ],
+        [
+          "Swordfish",
+          "Ultra-Rare"
+        ],
+        [
+          "Toucan",
+          "Ultra-Rare"
+        ],
+        [
+          "Alicorn",
+          "Legendary"
+        ],
+        [
+          "Ancient Dragon",
+          "Legendary"
+        ],
+        [
+          "Bubblegeist",
+          "Legendary"
+        ],
+        [
+          "Diamond Dragon",
+          "Legendary"
+        ],
+        [
+          "Diamond Griffin",
+          "Legendary"
+        ],
+        [
+          "Diamond Mahi Mahi",
+          "Legendary"
+        ],
+        [
+          "Dragonfly",
+          "Legendary"
+        ],
+        [
+          "Glormy Crab",
+          "Legendary"
+        ],
+        [
+          "Golden Dragon",
+          "Legendary"
+        ],
+        [
+          "Golden Griffin",
+          "Legendary"
+        ],
+        [
+          "Golden Unicorn",
+          "Legendary"
+        ],
+        [
+          "Huntsman Robin",
+          "Legendary"
+        ],
+        [
+          "Three Blind Mice",
+          "Legendary"
+        ],
+        [
+          "Sushi Penguin",
+          "Legendary"
+        ],
+        [
+          "Velocirooster",
           "Legendary"
         ]
       ]

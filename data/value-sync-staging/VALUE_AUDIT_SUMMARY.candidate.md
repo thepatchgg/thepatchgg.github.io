@@ -7,11 +7,11 @@
 - Reference source: adoptmevalues.app values index
 - Legacy calculator catalog: 738 pets
 - Benchmark/editorial pets currently handled outside the override layer: 101
-- Comparable non-benchmark pet coverage in this run: 664
-- Non-benchmark pets matched to public tracker feed: 655
-- Non-benchmark pets manually resolved: 9
+- Comparable non-benchmark pet coverage in this run: 719
+- Non-benchmark pets matched to public tracker feed: 714
+- Non-benchmark pets manually resolved: 5
 - Non-benchmark pets still unmatched: 0
-- Current production comparable non-benchmark coverage: 664
+- Current production comparable non-benchmark coverage: 719
 
 ## What Changed
 
@@ -30,11 +30,11 @@ These benchmark pets still deserve human review before any editorial benchmark c
 | Frostbite Bear | 34 | 11.5 | 195.7% |
 | Velocirooster | 10 | 3.5 | 185.7% |
 | Alpaca | 12 | 43.5 | -72.4% |
-| Siamese Cat | 12.5 | 27.5 | -54.5% |
 | Frost Unicorn | 26 | 17 | 52.9% |
 | Bush Elephant | 10.5 | 20.5 | -48.8% |
-| Orchid Butterfly | 59 | 110 | -46.4% |
-| Dragonfruit Fox | 3.2 | 2.2 | 45.5% |
+| Mini Pig | 31 | 54 | -42.6% |
+| Hot Doggo | 27.5 | 46 | -40.2% |
+| Black-Chested Pheasant | 8 | 13 | -38.5% |
 
 ## Recommendation
 

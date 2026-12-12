@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Adopt Me Trade Calculator &amp; Value Checker | The Patch</title>
-<meta name="description" content="Use The Patch Adopt Me trade calculator to compare 700+ pets, potion variants, and fair-trade value lanes in one fast checker.">
+<meta name="description" content="Use The Patch Adopt Me trade calculator to compare 700+ pets, potion variants, and fair-trade values in one fast checker.">
 <meta name="robots" content="max-image-preview:large">
 <meta name="theme-color" content="#08111f">
 <meta property="og:title" content="Adopt Me Trade Calculator &amp; Value Checker | The Patch">
-<meta property="og:description" content="Compare Adopt Me trades with 700+ pets, potion toggles, and shared value lanes from The Patch.">
+<meta property="og:description" content="Compare Adopt Me trades with 700+ pets, potion toggles, and shared values from The Patch.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://thepatchgg.github.io/pet-value-calculator.html">
 <meta property="og:site_name" content="The Patch">
@@ -16,7 +16,7 @@
 <meta property="og:image:alt" content="Shadow Dragon featured on The Patch trade calculator">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Adopt Me Trade Calculator &amp; Value Checker | The Patch">
-<meta name="twitter:description" content="Check fair Adopt Me trades with 700+ pets, potion toggles, and shared value lanes.">
+<meta name="twitter:description" content="Check fair Adopt Me trades with 700+ pets, potion toggles, and shared values.">
 <meta name="twitter:image" content="https://thepatchgg.github.io/assets/pets/shadow-dragon.png">
 <meta name="twitter:image:alt" content="Shadow Dragon featured on The Patch trade calculator">
 <link rel="canonical" href="https://thepatchgg.github.io/pet-value-calculator.html">
@@ -27,7 +27,7 @@
   "@context": "https://schema.org",
   "@type": "WebApplication",
   "name": "Adopt Me Trade Calculator",
-  "description": "Classic The Patch trade calculator with updated benchmark values and variant-aware comparisons.",
+  "description": "Compare offers for regular, Neon and Mega Neon pets.",
   "url": "https://thepatchgg.github.io/pet-value-calculator.html",
   "applicationCategory": "GameApplication",
   "operatingSystem": "Web",
@@ -86,7 +86,16 @@ img{display:block}
 .tog.sel{border-color:var(--accent);background:var(--accent-dim);color:var(--accent)}
 .tog:disabled{opacity:.35;cursor:not-allowed}
 .slot-remove{position:absolute;top:3px;right:3px;background:rgba(248,81,73,.12);border:1px solid rgba(248,81,73,.3);color:var(--red);cursor:pointer;font-size:.6rem;border-radius:4px;padding:1px 4px;line-height:1;transition:opacity .15s;opacity:0}
-.slot.filled:hover .slot-remove{opacity:1}
+.slot.filled .slot-remove{opacity:1;min-width:22px;min-height:22px}
+.slot.filled{aspect-ratio:auto;min-width:0;min-height:144px}
+.slot-name,.slot-val{font-size:.7rem}
+.slot-toggles{margin-top:auto}
+.tog-row{flex-wrap:wrap}
+.tog{min-height:21px;font-size:.6rem;color:var(--text)}
+.trade-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.slot.empty{width:100%;min-width:0}
+.slot-empty-icon,.slot-empty-lbl{opacity:.85}
+@media(max-width:360px){.trade-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .verdict-panel{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px 12px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px}
 .vbar{display:flex;gap:5px;justify-content:center}
 .vbar-item{padding:3px 9px;border-radius:12px;font-size:.62rem;font-weight:700;letter-spacing:.06em;transition:all .2s}
@@ -111,7 +120,9 @@ img{display:block}
 .vSLIGHTLOSS{color:#ef9a9a;background:rgba(239,154,154,.1)}
 .vLOSS{color:#e53935;background:rgba(229,57,53,.1)}
 .vBIGLOSS{color:#c62828;background:rgba(198,40,40,.1)}
-.vHUGELOSS{color:#b71c1c;background:rgba(183,28,28,.1)}
+.vHUGELOSS{background:rgba(183,28,28,.1)}
+.vHUGELOSS,.vBIGLOSS,.vLOSS,.vSLIGHTLOSS{color:#ff918b}
+.vHUGEWIN,.vBIGWIN,.vWIN,.vSLIGHTWIN{color:#74ed96}
 .picker-overlay{position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:200;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(4px)}
 .picker-overlay[hidden]{display:none!important}
 .picker-modal{background:var(--surface);border:1px solid var(--border);border-radius:14px;width:min(620px,95vw);max-height:82vh;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.6)}
@@ -160,7 +171,7 @@ img{display:block}
   .nav-toggle{display:flex}
 }
 </style>
-<script src="/assets/js/patch-ribbon.js"></script>
+<script src="/assets/js/patch-ribbon.js?v=20261212b"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-KXQR564341"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -191,34 +202,9 @@ img{display:block}
 
 <div class="page-hero">
   <h1>&#128014; Adopt Me Trade Calculator</h1>
-  <p class="hero-note">&#128197; Market review November 8, 2026: tracker values and 37 benchmark anchors refreshed</p>
-  <p>Classic slot-based calculator feel, a 700+ pet picker, full potion toggles, and local pet images that keep the trade view easy to use.</p>
+  <p>Tap + to add a pet, then choose its potions and Neon status.</p>
 </div>
-
-<div class="status-card">
-  <strong>Coverage:</strong> this calculator includes <span id="coverage-count">700+</span> pets.
-  43 benchmark anchors were checked against a matching second market source on November 12, 2026; 58 retain earlier dated references pending another check. Meanwhile <span id="tracker-audit-count">655</span> additional pets use the latest audited tracker values.
-  Another <span id="manual-audit-count">9</span> edge-case pets are filled in manually, leaving <span id="audit-unmatched">0</span> unmatched.
-  Thunderfisher, Electric Hornet, Haetyphoon, and Flash Weasel are searchable with values pending because current market sources disagree. Earlier Halloween and Cat Cafe pets now use the refreshed tracker lanes. Read the <a href="/articles/adopt-me-lightning-dimension-guide.html">Lightning Dimension guide</a> for bait costs and pet reward chances. Blue Cat and Pink Dog remain article and egg-guide coverage only because Adopt Me has not published their rarities.
-</div>
-
-<div class="status-card audit-mode" id="audit-mode-card" hidden>
-  <strong>Review Mode:</strong> this local preview is loading the audit-only candidate override file at
-  <code>/data/value-sync-staging/adopt-me-calculator-overrides.candidate.json</code>.
-  Use this page to spot-check flagged pets before promoting anything into production.
-</div>
-
-<div class="status-card">
-  <strong>Best next clicks:</strong> this calculator shares its value lanes with the rest of the active Patch trading surface, so you can sanity-check totals, browse pet pages, or scan movers without leaving the same data loop.
-  <div class="status-links">
-    <a class="status-link" href="/articles/adopt-me-halloween-stitches-spotlight-guide.html">Halloween: Stitches' Spotlight guide</a>
-    <a class="status-link" href="/articles/adopt-me-halloween-hauntlet-returns-guide.html">Halloween: Hauntlet Returns guide</a>
-    <a class="status-link" href="/articles/adopt-me-halloween-ghost-gallery-guide.html">Halloween: Ghost Gallery guide</a>
-    <a class="status-link" href="/articles/adopt-me-pet-value-list-2026.html">Open full value list</a>
-    <a class="status-link" href="/articles/adopt-me-pet-encyclopedia.html">Browse Pet Dex</a>
-    <a class="status-link" href="/market-movers.html">Check market movers</a>
-  </div>
-</div>
+<div class="status-card audit-mode" id="audit-mode-card" hidden>Preview prices</div>
 
 <div class="calc-wrap" data-tool-name="trade-calculator">
   <div class="trade-panel">
@@ -236,9 +222,9 @@ img{display:block}
     <div class="verdict-pts" id="v-pts" style="color:var(--text-muted)">&#177;0</div>
     <div class="verdict-sub">point difference</div>
     <div class="balance-wrap"><div class="balance-fill" id="v-bar"></div></div>
-    <div class="trade-totals"><span id="v-give">Give: 0</span><span id="v-recv">Recv: 0</span></div>
+    <div class="trade-totals"><span id="v-give">Give: 0</span><span id="v-recv">Receive: 0</span></div>
     <button class="clear-btn" id="clear-btn">&#128465; Clear All</button>
-    <div class="verdict-note">Potion row: No Pot, Fly, Ride, Fly Ride &middot; benchmark pets use Patch values, matched long-tail pets use audited live tracker lanes</div>
+    <div class="verdict-note">Values are estimates. Offers can vary.</div>
   </div>
 
   <div class="trade-panel">
@@ -271,11 +257,11 @@ img{display:block}
       <a href="/methodology.html">Methodology</a>
       <a href="/privacy.html">Privacy</a>
     </nav>
-    <div class="footer-legal">&#169; 2026 The Patch. Benchmark values are guidance only and can still move with live demand.</div>
+    <div class="footer-legal">&#169; 2026 The Patch. </div>
   </div>
 </footer>
 
-<script src="/assets/js/adopt-values.js"></script>
+<script src="/assets/js/adopt-values.js?v=20261212b"></script>
 <script src="/assets/js/adopt-analytics.js"></script>
 <script>
 var IMAGE_FALLBACK = "/favicon.svg";
@@ -285,7 +271,7 @@ var NEW_PET_OVERRIDE_DATA_PATH = "/data/adopt-me-new-pet-overrides.json";
 var PENDING_PET_DATA_PATH = "/data/adopt-me-pet-pages.json";
 var CANDIDATE_OVERRIDE_DATA_PATH = "/data/value-sync-staging/adopt-me-calculator-overrides.candidate.json";
 var urlParams = new URLSearchParams(window.location.search);
-var USE_CANDIDATE_VALUES = urlParams.get("candidateValues") === "1";
+var USE_CANDIDATE_VALUES = ["localhost", "127.0.0.1"].includes(location.hostname) && urlParams.get("candidateValues") === "1";
 var SLOTS = 9;
 var STAGE_OPTS = [
   {label:"Normal", key:"default"},
@@ -340,32 +326,11 @@ function stageMultiplier(key){
   return 1;
 }
 function prettyRarity(rarity){ return rarity.replace(/-/g, ""); }
-function benchmarkStageLane(pet, stageKey){
-  if (stageKey === "mega") {
-    return {
-      noPotion: pet.values.megaNoPotion ?? pet.values.mega ?? pet.values.default,
-      flyRide: pet.values.mega ?? pet.values.default
-    };
-  }
-  if (stageKey === "neon") {
-    return {
-      noPotion: pet.values.neonNoPotion ?? pet.values.neon ?? pet.values.default,
-      flyRide: pet.values.neon ?? pet.values.default
-    };
-  }
-  return {
-    noPotion: pet.values.noPotion ?? pet.values.default,
-    flyRide: pet.values.default
-  };
-}
-function interpolatePotion(noPotionValue, flyRideValue, potionKey){
-  if (potionKey === "noPotion") return noPotionValue;
-  if (potionKey === "flyRide") return flyRideValue;
-  return noPotionValue + ((flyRideValue - noPotionValue) * 0.7);
-}
 function resolveBenchmarkValue(pet, entry){
-  var lane = benchmarkStageLane(pet, entry.stage.key);
-  return interpolatePotion(lane.noPotion, lane.flyRide, entry.potion.key);
+  var stage = entry.stage.key, potion = entry.potion.key;
+  var key = stage === "default" ? (potion === "flyRide" ? "default" : potion)
+    : stage + (potion === "flyRide" ? "" : potion[0].toUpperCase() + potion.slice(1));
+  return pet.values[key];
 }
 function resolveOverrideValue(pet, entry){
   var stage = pet.matrix && pet.matrix[entry.stage.key];
@@ -425,7 +390,7 @@ function overridePetToCatalogPet(overridePet, legacyPet) {
     image: overridePet.image || (legacyPet && legacyPet.image) || slugImage(overridePet.slug),
     source: "override",
     matrix: overridePet.values,
-    values: { default: (overridePet.values.default && overridePet.values.default.noPotion) || (legacyPet && legacyPet.legacyValue) || 0 }
+    values: { default: overridePet.values.default.noPotion }
   };
 }
 function mergeCatalog(benchmarkPayload, legacyPayload, overridePayload, newPetOverridePayload, pendingPetPayload) {
@@ -489,6 +454,7 @@ function mergeCatalog(benchmarkPayload, legacyPayload, overridePayload, newPetOv
     });
   });
 
+  merged = merged.filter(function(pet){ return pet.source === "official-pending" || pet.values.default > 0; });
   merged.sort(function(a, b){
     var aValue = a.values && typeof a.values.default === "number" ? a.values.default : 0;
     var bValue = b.values && typeof b.values.default === "number" ? b.values.default : 0;
@@ -526,6 +492,7 @@ function renderSlots(side) {
 
         var rm = document.createElement("button");
         rm.className = "slot-remove";
+        rm.setAttribute("aria-label", "Remove " + entry.pet.name);
         rm.textContent = "X";
         rm.onclick = function(e){ e.stopPropagation(); removePet(side, idx); };
         slot.appendChild(rm);
@@ -545,10 +512,10 @@ function renderSlots(side) {
 
         var vEl = document.createElement("div");
         vEl.className = "slot-val";
-        vEl.textContent = entry.pet.source === "official-pending" ? "Value pending" : fmt(resolveValue(entry)) + " pts";
+        vEl.textContent = entry.pet.source === "official-pending" ? "No estimate" : fmt(resolveValue(entry)) + " pts";
         slot.appendChild(vEl);
 
-        if (entry.pet.source === "official-pending") {
+        if (entry.pet.source === "official-pending" || (entry.pet.matrix && !entry.pet.matrix.neon.noPotion)) {
           grid.appendChild(slot);
           return;
         }
@@ -670,7 +637,7 @@ function renderPickerGrid() {
     if (p.source === "official-pending") {
       var pending = document.createElement("div");
       pending.className = "pt-pending";
-      pending.textContent = "Value pending";
+      pending.textContent = "No estimate";
       tile.appendChild(pending);
     }
 
@@ -734,7 +701,7 @@ function classifyVerdict(diff, baseline) {
   for (var i = 0; i < VERDICTS.length; i++) {
     if (pct >= VERDICTS[i].pct) {
       return {
-        cls: VERDICTS[i].cls,
+        cls: diff < 0 ? VERDICTS[i].cls.replace("WIN","LOSS") : VERDICTS[i].cls,
         label: diff > 0 ? VERDICTS[i].win : diff < 0 ? VERDICTS[i].lose : "FAIR TRADE",
         pct: pct
       };
@@ -751,15 +718,15 @@ function updateVerdict() {
   if (hasPending) {
     var pendingLabel = document.getElementById("v-label");
     pendingLabel.className = "verdict-label vFAIR";
-    pendingLabel.textContent = "VALUE PENDING";
-    document.getElementById("v-pts").textContent = "New-pet market forming";
-    document.getElementById("v-give").textContent = "Give: pending pet included";
-    document.getElementById("v-recv").textContent = "Recv: no verdict yet";
+    pendingLabel.textContent = "NO ESTIMATE";
+    document.getElementById("v-pts").textContent = "Missing price";
+    document.getElementById("v-give").textContent = "Check each pet";
+    document.getElementById("v-recv").textContent = "";
     document.getElementById("v-bar").style.width = "0";
     return;
   }
   var gT = totalVal(state.givePets), rT = totalVal(state.recvPets);
-  var diff = rT - gT;
+  var diff = Number((rT - gT).toFixed(3));
   var baseline = Math.max(gT, rT);
   var verdict = classifyVerdict(diff, baseline);
 
@@ -768,12 +735,12 @@ function updateVerdict() {
   lbl.textContent = verdict.label;
 
   var pts = document.getElementById("v-pts");
-  var sign = diff > 0 ? "+" : diff < 0 ? "" : "\u00B1";
+  var sign = diff > 0 ? "+" : diff < 0 ? "-" : "\u00B1";
   pts.textContent = sign + fmt(Math.abs(diff));
   pts.style.color = diff > 0 ? "var(--green)" : diff < 0 ? "var(--red)" : "var(--text-muted)";
 
   document.getElementById("v-give").textContent = "Give: " + fmt(gT);
-  document.getElementById("v-recv").textContent = "Recv: " + fmt(rT);
+  document.getElementById("v-recv").textContent = "Receive: " + fmt(rT);
 
   var bar = document.getElementById("v-bar");
   var total = gT + rT;
@@ -816,10 +783,6 @@ function bootCalculator() {
     state.newPetOverridePayload = results[3];
     state.pendingPetPayload = results[4];
     state.pets = mergeCatalog(state.payload, state.legacyPayload, state.overridePayload, state.newPetOverridePayload, state.pendingPetPayload);
-    document.getElementById("coverage-count").textContent = state.pets.length;
-    document.getElementById("tracker-audit-count").textContent = state.overridePayload.trackerMatchedCount || 0;
-    document.getElementById("manual-audit-count").textContent = (state.overridePayload.manualResolvedCount || 0) + (state.newPetOverridePayload.manualResolvedCount || 0);
-    document.getElementById("audit-unmatched").textContent = state.overridePayload.remainingUnmatchedCount || 0;
     buildFilters();
     renderSlots("give");
     renderSlots("recv");

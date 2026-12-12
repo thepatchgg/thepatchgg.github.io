@@ -29,7 +29,7 @@
     if (typeof value === "number") {
       return value;
     }
-    return Number(String(value).replace("%", "")) / 100;
+    return window.ThePatchEggs.parseChance(value);
   }
 
   function toPetObject(pet) {
@@ -118,7 +118,7 @@
 
   function renderMeta(egg) {
     const chips = [
-      `<span class="egg-landing-pill ${egg.status === "available" ? "available" : "retired"}">${egg.status === "available" ? "Live" : "Retired"}</span>`,
+      `<span class="egg-landing-pill ${egg.status === "available" ? "available" : "retired"}">${egg.id === "admin-abuse" ? "Event" : egg.status === "available" ? "Live" : "Retired"}</span>`,
       `<span class="egg-landing-pill">${egg.cost}</span>`,
       `<span class="egg-landing-pill">Released ${egg.released}</span>`,
       `<span class="egg-landing-pill">${egg.petCount} hatchable pets</span>`
@@ -147,7 +147,7 @@
       .filter(Boolean);
 
     if (!picks.length) {
-      return `<div class="egg-highlight-card"><h3>Full hatch pool included</h3><p>This page lists every pet in the ${egg.name} with its rarity and current pull chance.</p></div>`;
+      return `<div class="egg-highlight-card"><h3>Full hatch pool included</h3><p>This page lists every pet in the ${egg.name} with its rarity and any known hatch chances.</p></div>`;
     }
 
     return picks.map((pet) => `
@@ -163,7 +163,7 @@
 
   function renderBenchmarkLinks(egg) {
     if (!egg.benchmarkPets.length) {
-      return `<p>This egg does not currently feed directly into the featured benchmark pet pages, but the full hatch pool is still listed below.</p>`;
+      return `<p>See the hatch list below for possible pets.</p>`;
     }
 
     return egg.benchmarkPets.map((pet) => `

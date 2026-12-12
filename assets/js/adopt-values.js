@@ -30,15 +30,7 @@
   };
 
   function formatValue(value) {
-    if (value >= 1000) {
-      return `${(value / 1000).toFixed(value % 1000 === 0 ? 0 : 1)}K`;
-    }
-
-    if (Number.isInteger(value)) {
-      return String(value);
-    }
-
-    return value.toFixed(value < 10 ? 2 : 1).replace(/\.0$/, "");
+    return String(Number(value.toFixed(3)));
   }
 
   async function loadAdoptValues() {

@@ -200,7 +200,7 @@
       }
     }
   </style>
-  <script src="/assets/js/patch-ribbon.js"></script>
+  <script src="/assets/js/patch-ribbon.js?v=20261212b"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-KXQR564341"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -231,7 +231,7 @@
     <div class="game-hero-inner">
       <div class="game-eyebrow" style="color: var(--am);">Pet Explorer</div>
       <h1>Browse the local Adopt Me catalog.<br><span style="color: var(--am);">Then jump into pet pages fast.</span></h1>
-      <p>Browse the local pet catalog, filter by rarity, and jump straight into the live Patch pet pages that matter most for trading.</p>
+      <p>Search by name or rarity to compare pets and see what they are worth.</p>
       <div class="game-meta-row">
         <span class="game-meta-item" id="total-count-chip">Loading total</span>
         <span class="game-meta-item" id="verified-count-chip">Loading rarity coverage</span>
@@ -260,8 +260,8 @@
           <select id="quick-select">
             <option value="all">All entries</option>
             <option value="pages">Pet pages only</option>
-            <option value="benchmark">Benchmark pets only</option>
-            <option value="review">Needs review only</option>
+            <option value="benchmark">Featured pets only</option>
+
           </select>
         </label>
       </div>
@@ -320,7 +320,7 @@
     </div>
   </footer>
 
-  <script src="/assets/js/adopt-values.js"></script>
+  <script src="/assets/js/adopt-values.js?v=20261212b"></script>
   <script src="/assets/js/adopt-analytics.js"></script>
   <script>
     const rarityLabels = { c: "Common", u: "Uncommon", r: "Rare", ur: "Ultra-Rare", l: "Legendary", event: "Event", review: "Needs review" };
@@ -339,7 +339,8 @@
     function getValueBadgeForEntry(entry) {
       const page = getPageForEntry(entry);
       if (!page || !page.values || typeof page.values.default !== "number") return "";
-      return `FR ${window.ThePatchValues.formatValue(page.values.default)}`;
+      if (entry.tradable === false) return "Not tradable";
+      return (page.values.neon ? "FR " : "") + window.ThePatchValues.formatValue(page.values.default);
     }
 
     function getFilteredEntries() {
@@ -371,9 +372,7 @@
       const empty = document.getElementById("empty-state");
 
       document.getElementById("results-headline").textContent = `${entries.length} matching entries`;
-      document.getElementById("results-note").textContent = state.catalog.counts.review
-        ? `${state.pageData.count} pet pages are live, and ${state.catalog.counts.review} special entries are still listed with a temporary rarity label. Value pills here use the pet page Fly Ride lane; the trade calculator opens on No Potion by default.`
-        : `${state.pageData.count} pet pages are live, and all listed entries currently have a rarity label. Value pills here use the pet page Fly Ride lane; the trade calculator opens on No Potion by default.`;
+      document.getElementById("results-note").textContent = "Prices are for Fly Ride pets unless marked otherwise. The calculator starts with no potions.";
 
       grid.innerHTML = entries.map((entry) => {
         const page = getPageForEntry(entry);
@@ -387,7 +386,7 @@
             <div class="catalog-meta">
               <span class="catalog-pill">${rarityLabels[entry.rarity] || "Unknown"}</span>
               ${page ? `<span class="catalog-pill benchmark">${page.pageLabel}</span>` : ""}
-              ${benchmarkValue !== null ? `<span class="catalog-pill benchmark">${valueBadge}</span>` : ""}
+              ${entry.tradable === false ? `<span class="catalog-pill">Not tradable</span>` : benchmarkValue !== null ? `<span class="catalog-pill benchmark">${valueBadge}</span>` : ""}
             </div>
             ${page ? `<div class="catalog-actions"><a href="/pets/${entry.slug}.html">Open pet page &#8594;</a></div>` : ""}
           </article>

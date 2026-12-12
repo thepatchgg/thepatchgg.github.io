@@ -677,7 +677,7 @@
     },
     {
       "slug": "llama",
-      "name": "Lloma",
+      "name": "Llama",
       "rarity": "ur",
       "image": "/assets/pets/llama.png",
       "legacyValue": 2
@@ -2980,7 +2980,7 @@
     },
     {
       "slug": "vermilion-butterfly",
-      "name": "Vermillion Butterfly",
+      "name": "Vermilion Butterfly",
       "rarity": "ur",
       "image": "/assets/pets/vermilion-butterfly.png",
       "legacyValue": 1
@@ -3092,7 +3092,7 @@
     },
     {
       "slug": "wooly-rhino",
-      "name": "Wooly Rhino",
+      "name": "Woolly Rhino",
       "rarity": "ur",
       "image": "/assets/pets/wooly-rhino.png",
       "legacyValue": 1
@@ -4044,7 +4044,7 @@
     },
     {
       "slug": "wren",
-      "name": "Wron",
+      "name": "Wren",
       "rarity": "r",
       "image": "/assets/pets/wren.png",
       "legacyValue": 0.5
@@ -5017,7 +5017,7 @@
     },
     {
       "slug": "stingray",
-      "name": "Stingroy",
+      "name": "Stingray",
       "rarity": "c",
       "image": "/assets/pets/stingray.png",
       "legacyValue": 0
