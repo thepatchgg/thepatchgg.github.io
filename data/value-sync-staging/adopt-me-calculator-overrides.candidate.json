@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "notes": "Bulk calculator override audit generated from the public Adopt Me Values values index source, with manual resolutions for edge-case pets. Benchmark pets remain on The Patch's shared benchmark layer.",
   "trackerMatchedCount": 655,
   "manualResolvedCount": 9,
@@ -126,22 +126,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 1.25,
-          "fly": 1.55,
-          "ride": 1.55,
-          "flyRide": 1.95
+          "noPotion": 0.95,
+          "fly": 1.25,
+          "ride": 1.25,
+          "flyRide": 1.65
         },
         "neon": {
-          "noPotion": 6.25,
-          "fly": 7.2,
-          "ride": 7.2,
-          "flyRide": 8
+          "noPotion": 4.6,
+          "fly": 5.85,
+          "ride": 5.85,
+          "flyRide": 6.65
         },
         "mega": {
-          "noPotion": 31,
-          "fly": 32.9,
-          "ride": 32,
-          "flyRide": 34
+          "noPotion": 23.9,
+          "fly": 25.8,
+          "ride": 24.9,
+          "flyRide": 26.9
         }
       }
     },
@@ -350,22 +350,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 106,
-          "fly": 107,
-          "ride": 107,
-          "flyRide": 108
+          "noPotion": 103,
+          "fly": 104,
+          "ride": 104,
+          "flyRide": 105
         },
         "neon": {
-          "noPotion": 436,
-          "fly": 437,
-          "ride": 437,
-          "flyRide": 438
+          "noPotion": 423,
+          "fly": 424,
+          "ride": 424,
+          "flyRide": 425
         },
         "mega": {
-          "noPotion": 1743,
-          "fly": 1744.9,
-          "ride": 1744,
-          "flyRide": 1746
+          "noPotion": 1717,
+          "fly": 1718.9,
+          "ride": 1718,
+          "flyRide": 1720
         }
       }
     },
@@ -630,22 +630,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 3.5,
-          "fly": 3.9,
-          "ride": 3.85,
-          "flyRide": 4.35
+          "noPotion": 3.25,
+          "fly": 3.65,
+          "ride": 3.6,
+          "flyRide": 4.1
         },
         "neon": {
-          "noPotion": 15.25,
-          "fly": 16.2,
-          "ride": 16.2,
-          "flyRide": 17
+          "noPotion": 13.75,
+          "fly": 14.7,
+          "ride": 14.7,
+          "flyRide": 15.5
         },
         "mega": {
-          "noPotion": 65,
-          "fly": 66.9,
-          "ride": 66,
-          "flyRide": 68
+          "noPotion": 59,
+          "fly": 60.9,
+          "ride": 60,
+          "flyRide": 62
         }
       }
     },
@@ -2406,10 +2406,10 @@
           "flyRide": 31
         },
         "mega": {
-          "noPotion": 131,
-          "fly": 124.9,
-          "ride": 124,
-          "flyRide": 126
+          "noPotion": 133,
+          "fly": 126.9,
+          "ride": 126,
+          "flyRide": 128
         }
       }
     },
@@ -2534,22 +2534,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.34,
-          "fly": 0.54,
-          "ride": 0.54,
-          "flyRide": 0.79
+          "noPotion": 0.4,
+          "fly": 0.6,
+          "ride": 0.6,
+          "flyRide": 0.85
         },
         "neon": {
-          "noPotion": 1.9,
-          "fly": 2.2,
-          "ride": 2.2,
-          "flyRide": 2.5
+          "noPotion": 2.15,
+          "fly": 2.48,
+          "ride": 2.48,
+          "flyRide": 2.8
         },
         "mega": {
-          "noPotion": 8.25,
-          "fly": 9.9,
-          "ride": 9.25,
-          "flyRide": 11
+          "noPotion": 9.45,
+          "fly": 11.1,
+          "ride": 10.45,
+          "flyRide": 12.2
         }
       }
     },
@@ -2730,22 +2730,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.88,
-          "fly": 1.1,
-          "ride": 1.1,
-          "flyRide": 1.38
+          "noPotion": 0.8,
+          "fly": 1.02,
+          "ride": 1.02,
+          "flyRide": 1.3
         },
         "neon": {
-          "noPotion": 4.2,
-          "fly": 4.7,
-          "ride": 4.7,
-          "flyRide": 5.2
+          "noPotion": 3.95,
+          "fly": 4.38,
+          "ride": 4.38,
+          "flyRide": 4.8
         },
         "mega": {
-          "noPotion": 18.8,
-          "fly": 20.7,
-          "ride": 19.8,
-          "flyRide": 21.8
+          "noPotion": 17.2,
+          "fly": 19.1,
+          "ride": 18.2,
+          "flyRide": 20.2
         }
       }
     },
@@ -2758,22 +2758,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.13,
-          "fly": 0.33,
-          "ride": 0.33,
-          "flyRide": 0.58
+          "noPotion": 0.11,
+          "fly": 0.31,
+          "ride": 0.31,
+          "flyRide": 0.56
         },
         "neon": {
-          "noPotion": 0.85,
-          "fly": 1.13,
-          "ride": 1.13,
-          "flyRide": 1.4
+          "noPotion": 0.75,
+          "fly": 1.03,
+          "ride": 1.03,
+          "flyRide": 1.3
         },
         "mega": {
-          "noPotion": 3.65,
-          "fly": 4.58,
-          "ride": 4.58,
-          "flyRide": 5.5
+          "noPotion": 3.25,
+          "fly": 4.13,
+          "ride": 4.13,
+          "flyRide": 5
         }
       }
     },
@@ -3150,22 +3150,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 3.75,
-          "fly": 4.1,
-          "ride": 4.05,
-          "flyRide": 4.5
+          "noPotion": 3,
+          "fly": 3.35,
+          "ride": 3.3,
+          "flyRide": 3.75
         },
         "neon": {
-          "noPotion": 16,
-          "fly": 17,
-          "ride": 17,
-          "flyRide": 18
+          "noPotion": 13,
+          "fly": 14,
+          "ride": 14,
+          "flyRide": 15
         },
         "mega": {
-          "noPotion": 71,
-          "fly": 72.9,
-          "ride": 72,
-          "flyRide": 74
+          "noPotion": 59,
+          "fly": 60.9,
+          "ride": 60,
+          "flyRide": 62
         }
       }
     },
@@ -3850,22 +3850,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 1.5,
-          "fly": 1.8,
-          "ride": 1.8,
-          "flyRide": 2.2
+          "noPotion": 1.25,
+          "fly": 1.55,
+          "ride": 1.55,
+          "flyRide": 1.95
         },
         "neon": {
-          "noPotion": 7.25,
-          "fly": 8.2,
-          "ride": 8.2,
-          "flyRide": 9
+          "noPotion": 6.25,
+          "fly": 7.2,
+          "ride": 7.2,
+          "flyRide": 8
         },
         "mega": {
-          "noPotion": 35,
-          "fly": 36.9,
-          "ride": 36,
-          "flyRide": 38
+          "noPotion": 31,
+          "fly": 32.9,
+          "ride": 32,
+          "flyRide": 34
         }
       }
     },
@@ -4130,22 +4130,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 1.5,
-          "fly": 1.8,
-          "ride": 1.8,
-          "flyRide": 2.2
+          "noPotion": 1.85,
+          "fly": 2.15,
+          "ride": 2.15,
+          "flyRide": 2.55
         },
         "neon": {
-          "noPotion": 7.25,
-          "fly": 8.2,
-          "ride": 8.2,
-          "flyRide": 9
+          "noPotion": 8.75,
+          "fly": 9.7,
+          "ride": 9.7,
+          "flyRide": 10.5
         },
         "mega": {
-          "noPotion": 35,
-          "fly": 36.9,
-          "ride": 36,
-          "flyRide": 38
+          "noPotion": 41,
+          "fly": 42.9,
+          "ride": 42,
+          "flyRide": 44
         }
       }
     },
@@ -7266,22 +7266,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 1.25,
-          "fly": 1.55,
-          "ride": 1.55,
-          "flyRide": 1.95
+          "noPotion": 1.15,
+          "fly": 1.45,
+          "ride": 1.45,
+          "flyRide": 1.85
         },
         "neon": {
-          "noPotion": 6.25,
-          "fly": 7.2,
-          "ride": 7.2,
-          "flyRide": 8
+          "noPotion": 5.75,
+          "fly": 6.7,
+          "ride": 6.7,
+          "flyRide": 7.5
         },
         "mega": {
-          "noPotion": 30,
-          "fly": 31.9,
-          "ride": 31,
-          "flyRide": 33
+          "noPotion": 28,
+          "fly": 29.9,
+          "ride": 29,
+          "flyRide": 31
         }
       }
     },
@@ -7322,22 +7322,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 26,
-          "fly": 26.45,
-          "ride": 26.4,
-          "flyRide": 27
+          "noPotion": 20.5,
+          "fly": 21,
+          "ride": 21,
+          "flyRide": 22
         },
         "neon": {
-          "noPotion": 65,
-          "fly": 66,
-          "ride": 66,
-          "flyRide": 67
+          "noPotion": 57,
+          "fly": 58,
+          "ride": 58,
+          "flyRide": 59
         },
         "mega": {
-          "noPotion": 253,
-          "fly": 243.9,
-          "ride": 243,
-          "flyRide": 245
+          "noPotion": 238,
+          "fly": 228.9,
+          "ride": 228,
+          "flyRide": 230
         }
       }
     },
@@ -7518,22 +7518,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 3.75,
-          "fly": 4.1,
-          "ride": 4.05,
-          "flyRide": 4.5
+          "noPotion": 2.25,
+          "fly": 2.6,
+          "ride": 2.55,
+          "flyRide": 3
         },
         "neon": {
-          "noPotion": 16,
-          "fly": 17,
-          "ride": 17,
-          "flyRide": 18
+          "noPotion": 10,
+          "fly": 11,
+          "ride": 11,
+          "flyRide": 12
         },
         "mega": {
-          "noPotion": 71,
-          "fly": 72.9,
-          "ride": 72,
-          "flyRide": 74
+          "noPotion": 47,
+          "fly": 48.9,
+          "ride": 48,
+          "flyRide": 50
         }
       }
     },
@@ -7658,10 +7658,10 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 4.25,
-          "fly": 4.65,
-          "ride": 4.6,
-          "flyRide": 5.1
+          "noPotion": 4,
+          "fly": 4.4,
+          "ride": 4.35,
+          "flyRide": 4.85
         },
         "neon": {
           "noPotion": 16.25,
@@ -7994,10 +7994,10 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 4.25,
-          "fly": 4.6,
-          "ride": 4.55,
-          "flyRide": 5
+          "noPotion": 4.5,
+          "fly": 4.85,
+          "ride": 4.8,
+          "flyRide": 5.25
         },
         "neon": {
           "noPotion": 19.25,
@@ -10290,22 +10290,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 6.25,
-          "fly": 6.7,
-          "ride": 6.65,
-          "flyRide": 7.25
+          "noPotion": 5.75,
+          "fly": 6.2,
+          "ride": 6.15,
+          "flyRide": 6.75
         },
         "neon": {
-          "noPotion": 28.25,
-          "fly": 29.2,
-          "ride": 29.2,
-          "flyRide": 30
+          "noPotion": 25.25,
+          "fly": 26.2,
+          "ride": 26.2,
+          "flyRide": 27
         },
         "mega": {
-          "noPotion": 121,
-          "fly": 122.9,
-          "ride": 122,
-          "flyRide": 124
+          "noPotion": 109,
+          "fly": 110.9,
+          "ride": 110,
+          "flyRide": 112
         }
       }
     },
@@ -10376,7 +10376,7 @@
         "default": {
           "noPotion": 10,
           "fly": 10.45,
-          "ride": 10.4,
+          "ride": 10.35,
           "flyRide": 11
         },
         "neon": {
@@ -10878,22 +10878,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 12,
-          "fly": 12.45,
-          "ride": 12.4,
-          "flyRide": 13
+          "noPotion": 11.5,
+          "fly": 11.95,
+          "ride": 11.9,
+          "flyRide": 12.5
         },
         "neon": {
-          "noPotion": 50,
-          "fly": 51,
-          "ride": 51,
-          "flyRide": 52
+          "noPotion": 49,
+          "fly": 50,
+          "ride": 50,
+          "flyRide": 51
         },
         "mega": {
-          "noPotion": 209,
-          "fly": 210.9,
-          "ride": 210,
-          "flyRide": 212
+          "noPotion": 207,
+          "fly": 208.9,
+          "ride": 208,
+          "flyRide": 210
         }
       }
     },
@@ -11186,10 +11186,10 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 11.5,
-          "fly": 12.4,
-          "ride": 12,
-          "flyRide": 13.5
+          "noPotion": 12,
+          "fly": 12.9,
+          "ride": 12.5,
+          "flyRide": 14
         },
         "neon": {
           "noPotion": 36.5,
@@ -11494,10 +11494,10 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 1.35,
-          "fly": 1.65,
-          "ride": 1.65,
-          "flyRide": 2.05
+          "noPotion": 1.5,
+          "fly": 1.8,
+          "ride": 1.8,
+          "flyRide": 2.2
         },
         "neon": {
           "noPotion": 6.75,
@@ -12362,22 +12362,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 2.5,
-          "fly": 2.8,
-          "ride": 2.8,
-          "flyRide": 3.2
+          "noPotion": 2.75,
+          "fly": 3.05,
+          "ride": 3.05,
+          "flyRide": 3.45
         },
         "neon": {
-          "noPotion": 11.25,
-          "fly": 12.2,
-          "ride": 12.2,
-          "flyRide": 13
+          "noPotion": 12.25,
+          "fly": 13.2,
+          "ride": 13.2,
+          "flyRide": 14
         },
         "mega": {
-          "noPotion": 51,
-          "fly": 52.9,
-          "ride": 52,
-          "flyRide": 54
+          "noPotion": 55,
+          "fly": 56.9,
+          "ride": 56,
+          "flyRide": 58
         }
       }
     },
@@ -12950,10 +12950,10 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 1.2,
-          "fly": 1.5,
-          "ride": 1.5,
-          "flyRide": 1.9
+          "noPotion": 1.25,
+          "fly": 1.55,
+          "ride": 1.55,
+          "flyRide": 1.95
         },
         "neon": {
           "noPotion": 6,
@@ -13062,22 +13062,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 4,
-          "fly": 4.35,
-          "ride": 4.3,
-          "flyRide": 4.75
+          "noPotion": 3.75,
+          "fly": 4.1,
+          "ride": 4.05,
+          "flyRide": 4.5
         },
         "neon": {
-          "noPotion": 17,
-          "fly": 18,
-          "ride": 18,
-          "flyRide": 19
+          "noPotion": 16,
+          "fly": 17,
+          "ride": 17,
+          "flyRide": 18
         },
         "mega": {
-          "noPotion": 80,
-          "fly": 78.9,
-          "ride": 78,
-          "flyRide": 80
+          "noPotion": 74,
+          "fly": 72.9,
+          "ride": 72,
+          "flyRide": 74
         }
       }
     },
@@ -13426,22 +13426,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 1.85,
-          "fly": 2.15,
-          "ride": 2.15,
-          "flyRide": 2.55
+          "noPotion": 2.5,
+          "fly": 2.8,
+          "ride": 2.8,
+          "flyRide": 3.2
         },
         "neon": {
-          "noPotion": 8.75,
-          "fly": 9.7,
-          "ride": 9.7,
-          "flyRide": 10.5
+          "noPotion": 11.25,
+          "fly": 12.2,
+          "ride": 12.2,
+          "flyRide": 13
         },
         "mega": {
-          "noPotion": 41,
-          "fly": 42.9,
-          "ride": 42,
-          "flyRide": 44
+          "noPotion": 51,
+          "fly": 52.9,
+          "ride": 52,
+          "flyRide": 54
         }
       }
     },
@@ -13510,22 +13510,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.19,
-          "fly": 0.39,
-          "ride": 0.39,
-          "flyRide": 0.64
+          "noPotion": 0.2,
+          "fly": 0.4,
+          "ride": 0.4,
+          "flyRide": 0.65
         },
         "neon": {
-          "noPotion": 1.15,
-          "fly": 1.43,
-          "ride": 1.43,
-          "flyRide": 1.7
+          "noPotion": 1.2,
+          "fly": 1.48,
+          "ride": 1.48,
+          "flyRide": 1.75
         },
         "mega": {
-          "noPotion": 4.9,
-          "fly": 5.95,
-          "ride": 5.95,
-          "flyRide": 7
+          "noPotion": 5.15,
+          "fly": 6.2,
+          "ride": 6.2,
+          "flyRide": 7.25
         }
       }
     },
@@ -13874,22 +13874,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.2,
-          "fly": 0.4,
-          "ride": 0.4,
-          "flyRide": 0.65
+          "noPotion": 0.18,
+          "fly": 0.38,
+          "ride": 0.38,
+          "flyRide": 0.63
         },
         "neon": {
-          "noPotion": 1.25,
-          "fly": 1.53,
-          "ride": 1.53,
-          "flyRide": 1.8
+          "noPotion": 1.15,
+          "fly": 1.43,
+          "ride": 1.43,
+          "flyRide": 1.7
         },
         "mega": {
-          "noPotion": 5.4,
-          "fly": 6.45,
-          "ride": 6.45,
-          "flyRide": 7.5
+          "noPotion": 4.9,
+          "fly": 5.95,
+          "ride": 5.95,
+          "flyRide": 7
         }
       }
     },
@@ -14182,22 +14182,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 3.75,
-          "fly": 4.1,
-          "ride": 4.05,
-          "flyRide": 4.5
+          "noPotion": 4,
+          "fly": 4.35,
+          "ride": 4.3,
+          "flyRide": 4.75
         },
         "neon": {
-          "noPotion": 16.25,
-          "fly": 17.2,
-          "ride": 17.2,
-          "flyRide": 18
+          "noPotion": 17.25,
+          "fly": 18.2,
+          "ride": 18.2,
+          "flyRide": 19
         },
         "mega": {
-          "noPotion": 71,
-          "fly": 72.9,
-          "ride": 72,
-          "flyRide": 74
+          "noPotion": 75,
+          "fly": 76.9,
+          "ride": 76,
+          "flyRide": 78
         }
       }
     },
@@ -14294,22 +14294,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 16.25,
-          "fly": 16.7,
-          "ride": 16.65,
-          "flyRide": 17.25
+          "noPotion": 13,
+          "fly": 13.45,
+          "ride": 13.4,
+          "flyRide": 14
         },
         "neon": {
-          "noPotion": 67,
-          "fly": 68,
-          "ride": 68,
-          "flyRide": 69
+          "noPotion": 54,
+          "fly": 55,
+          "ride": 55,
+          "flyRide": 56
         },
         "mega": {
-          "noPotion": 285,
-          "fly": 278.9,
-          "ride": 278,
-          "flyRide": 280
+          "noPotion": 233,
+          "fly": 226.9,
+          "ride": 226,
+          "flyRide": 228
         }
       }
     },
@@ -14574,22 +14574,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 1.05,
-          "fly": 1.35,
-          "ride": 1.35,
-          "flyRide": 1.75
+          "noPotion": 0.9,
+          "fly": 1.2,
+          "ride": 1.2,
+          "flyRide": 1.6
         },
         "neon": {
-          "noPotion": 4.75,
-          "fly": 6.45,
-          "ride": 6.45,
-          "flyRide": 7.25
+          "noPotion": 4.05,
+          "fly": 5.5,
+          "ride": 5.5,
+          "flyRide": 6.3
         },
         "mega": {
-          "noPotion": 27,
-          "fly": 28.9,
-          "ride": 28,
-          "flyRide": 30
+          "noPotion": 22.35,
+          "fly": 24.25,
+          "ride": 23.35,
+          "flyRide": 25.35
         }
       }
     },
@@ -14770,22 +14770,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 2.85,
-          "fly": 3.15,
-          "ride": 3.15,
-          "flyRide": 3.55
+          "noPotion": 2.75,
+          "fly": 3.05,
+          "ride": 3.05,
+          "flyRide": 3.45
         },
         "neon": {
-          "noPotion": 12.75,
-          "fly": 13.7,
-          "ride": 13.7,
-          "flyRide": 14.5
+          "noPotion": 12.25,
+          "fly": 13.2,
+          "ride": 13.2,
+          "flyRide": 14
         },
         "mega": {
-          "noPotion": 57,
-          "fly": 58.9,
-          "ride": 58,
-          "flyRide": 60
+          "noPotion": 55,
+          "fly": 56.9,
+          "ride": 56,
+          "flyRide": 58
         }
       }
     },
@@ -16282,22 +16282,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.2,
-          "fly": 0.4,
-          "ride": 0.4,
-          "flyRide": 0.65
+          "noPotion": 0.17,
+          "fly": 0.37,
+          "ride": 0.37,
+          "flyRide": 0.62
         },
         "neon": {
-          "noPotion": 1.2,
-          "fly": 1.48,
-          "ride": 1.48,
-          "flyRide": 1.75
+          "noPotion": 1.05,
+          "fly": 1.33,
+          "ride": 1.33,
+          "flyRide": 1.6
         },
         "mega": {
-          "noPotion": 5.15,
-          "fly": 6.2,
-          "ride": 6.2,
-          "flyRide": 7.25
+          "noPotion": 4.5,
+          "fly": 5.5,
+          "ride": 5.5,
+          "flyRide": 6.5
         }
       }
     },
@@ -16758,22 +16758,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.02,
+          "noPotion": 0.01,
           "fly": 0.21,
           "ride": 0.21,
           "flyRide": 0.46
         },
         "neon": {
-          "noPotion": 0.08,
-          "fly": 0.36,
-          "ride": 0.36,
-          "flyRide": 0.63
+          "noPotion": 0.07,
+          "fly": 0.35,
+          "ride": 0.35,
+          "flyRide": 0.62
         },
         "mega": {
-          "noPotion": 0.4,
-          "fly": 1.13,
-          "ride": 1.13,
-          "flyRide": 1.85
+          "noPotion": 0.35,
+          "fly": 1.08,
+          "ride": 1.08,
+          "flyRide": 1.8
         }
       }
     },
@@ -16926,22 +16926,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 13,
-          "fly": 13.45,
-          "ride": 13.4,
-          "flyRide": 14
+          "noPotion": 11,
+          "fly": 11.45,
+          "ride": 11.4,
+          "flyRide": 12
         },
         "neon": {
-          "noPotion": 54,
-          "fly": 55,
-          "ride": 55,
-          "flyRide": 56
+          "noPotion": 46,
+          "fly": 47,
+          "ride": 47,
+          "flyRide": 48
         },
         "mega": {
-          "noPotion": 231,
-          "fly": 224.9,
-          "ride": 224,
-          "flyRide": 226
+          "noPotion": 201,
+          "fly": 194.9,
+          "ride": 194,
+          "flyRide": 196
         }
       }
     },
@@ -17542,22 +17542,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 1.75,
-          "fly": 2.05,
-          "ride": 2.05,
-          "flyRide": 2.45
+          "noPotion": 1.65,
+          "fly": 1.95,
+          "ride": 1.95,
+          "flyRide": 2.35
         },
         "neon": {
-          "noPotion": 8.4,
-          "fly": 9.2,
-          "ride": 9.2,
-          "flyRide": 10
+          "noPotion": 7.95,
+          "fly": 8.7,
+          "ride": 8.7,
+          "flyRide": 9.5
         },
         "mega": {
-          "noPotion": 39,
-          "fly": 40.9,
-          "ride": 40,
-          "flyRide": 42
+          "noPotion": 37,
+          "fly": 38.9,
+          "ride": 38,
+          "flyRide": 40
         }
       }
     },
@@ -17654,22 +17654,22 @@
       "sourceType": "tracker",
       "values": {
         "default": {
-          "noPotion": 0.09,
-          "fly": 0.29,
-          "ride": 0.29,
-          "flyRide": 0.54
+          "noPotion": 0.1,
+          "fly": 0.3,
+          "ride": 0.3,
+          "flyRide": 0.55
         },
         "neon": {
-          "noPotion": 0.7,
-          "fly": 0.98,
-          "ride": 0.98,
-          "flyRide": 1.25
+          "noPotion": 0.75,
+          "fly": 1.03,
+          "ride": 1.03,
+          "flyRide": 1.3
         },
         "mega": {
-          "noPotion": 3,
-          "fly": 3.88,
-          "ride": 3.88,
-          "flyRide": 4.75
+          "noPotion": 3.25,
+          "fly": 4.13,
+          "ride": 4.13,
+          "flyRide": 5
         }
       }
     },

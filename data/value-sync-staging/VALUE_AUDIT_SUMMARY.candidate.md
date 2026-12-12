@@ -1,6 +1,6 @@
 # Value Audit Summary
 
-- Date: 2026-12-08
+- Date: 2026-12-12
 - Source refresh: fresh
 - Mode: audit-only
 - Scope: Adopt Me trade calculator long-tail pet values
@@ -27,14 +27,14 @@ These benchmark pets still deserve human review before any editorial benchmark c
 
 | Pet | Patch default | Tracker FR | Delta % |
 | --- | ---: | ---: | ---: |
-| Frostbite Bear | 34 | 13.5 | 151.9% |
-| Velocirooster | 10 | 4.5 | 122.2% |
-| Alpaca | 12 | 39.5 | -69.6% |
-| Siamese Cat | 12.5 | 26.5 | -52.8% |
-| Bush Elephant | 10.5 | 22 | -52.3% |
+| Frostbite Bear | 34 | 11.5 | 195.7% |
+| Velocirooster | 10 | 3.5 | 185.7% |
+| Alpaca | 12 | 43.5 | -72.4% |
+| Siamese Cat | 12.5 | 27.5 | -54.5% |
+| Frost Unicorn | 26 | 17 | 52.9% |
+| Bush Elephant | 10.5 | 20.5 | -48.8% |
 | Orchid Butterfly | 59 | 110 | -46.4% |
-| Field Mouse | 8.25 | 5.75 | 43.5% |
-| Balloon Unicorn | 125 | 210 | -40.5% |
+| Dragonfruit Fox | 3.2 | 2.2 | 45.5% |
 
 ## Recommendation
 

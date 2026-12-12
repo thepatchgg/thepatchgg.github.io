@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "entries": [
+    {
+      "slug": "reindeer-dragon",
+      "name": "Reindeer Dragon",
+      "rarity": "l",
+      "image": "/assets/pets/reindeer-dragon.png",
+      "benchmark": false
+    },
+    {
+      "slug": "snowshoe-hare",
+      "name": "Snowshoe Hare",
+      "rarity": "r",
+      "image": "/assets/pets/snowshoe-hare.png",
+      "benchmark": false
+    },
+    {
+      "slug": "pom-pom-lemming",
+      "name": "Pom Pom Lemming",
+      "rarity": "u",
+      "image": "/assets/pets/pom-pom-lemming.png",
+      "benchmark": false
+    },
     {
       "slug": "pupcicle",
       "name": "Pupcicle",
@@ -5463,8 +5484,8 @@
     }
   ],
   "counts": {
-    "total": 780,
-    "verifiedRarity": 780,
+    "total": 783,
+    "verifiedRarity": 783,
     "review": 0,
     "benchmark": 18
   }

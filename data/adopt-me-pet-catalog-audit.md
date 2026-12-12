@@ -2,8 +2,8 @@
 
 - Date: 2026-11-12
 - Tracker pet rows parsed: 806
-- Catalog entries: 780
-- Entries with verified rarity: 780
+- Catalog entries: 783
+- Entries with verified rarity: 783
 - Entries still marked for review: 0
 
 ## Notes

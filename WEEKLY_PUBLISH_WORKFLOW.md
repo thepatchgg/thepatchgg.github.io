@@ -1,5 +1,13 @@
 # Weekly Adopt Me publication
 
+## December 12 reliability repair
+
+The December 11 check fired at 10:04 Eastern and deferred. Its 11:10 follow-up ran but was projectless with cwd `~`, so the release checkout was outside its writable project. Official notes also lagged the countdown announcement. Neither run published or completed the value/egg maintenance.
+
+The recurring publisher now uses a plain device-local Friday 15:00 rule. A separate Saturday 09:00 recovery job verifies actual public coverage and performs the full workflow when Friday is incomplete. Both are bound to project `e8a01603-3d84-4723-892f-9b5fbb545bcf`. Verify saved target/cwds for every dated follow-up; never use projectless defaults. Pause completed/failed superseded follow-ups. If the release is live but official notes are delayed, schedule one deduplicated project-bound retry in 60 minutes. Do not silently abandon the release.
+
+The Saturday job must check live content, fresh-source maintenance evidence, QA and Pages deployment, not merely whether Friday started. It does no duplicate publication when the release is already complete. These are device-local jobs and require this computer to be available.
+
 Owner authorization on December 8, 2026 consolidates the report-only jobs into the Friday 3 p.m. America/New_York publisher. Scoped content, pet and egg coverage, reviewed fresh-source long-tail values, normal main pushes, and public deployment verification are authorized.
 
 Use the independent `_weekly_release` clone beneath the configured project. Require the expected GitHub remote, clean main, fetch and fast-forward. Preserve the parent feature checkout and all unrelated work. If the release clone is dirty, create a fresh dated independent clone; never reset user work or publish from old sibling worktrees.
