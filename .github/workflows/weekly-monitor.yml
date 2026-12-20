@@ -61,7 +61,7 @@ jobs:
           exit 1
       - name: Simulate stale data only after the actual checks pass
         id: simulate
-        if: inputs.drill || (github.event_name == 'push' && contains(github.event.head_commit.message, '[test-alert]'))
+        if: github.event_name == 'workflow_dispatch' && inputs.drill
         run: |
           echo "drill=true" >> "$GITHUB_OUTPUT"
           node scripts/monitor-weekly-release.cjs --drill

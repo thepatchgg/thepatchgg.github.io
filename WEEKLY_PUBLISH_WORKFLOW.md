@@ -1,5 +1,27 @@
 # Weekly Adopt Me publication
 
+## Independent publication monitor
+
+[GitHub Actions](https://github.com/thepatchgg/thepatchgg.github.io/actions/workflows/weekly-monitor.yml) checks main every day at 7:17 p.m. Eastern and again on Saturday at 11:23 a.m. Eastern. The hosted runner needs no local machine or Codex session. The Friday publisher and Saturday recovery task still need the local computer. Only those tasks publish content.
+
+The monitor checks official notes, dated review evidence and the public deployment. It runs the calculator and egg checks and compares the live homepage, hub, guides, sitemap, featured script, calculator and egg data, and linked pet pages and images with main. It cannot establish market accuracy or discover an unmentioned pet solely from the calculator. Continue the source review every week.
+
+The weekly deadline starts Friday at 6 p.m. Eastern. A confirmed later release in the current cycle allows three hours for publication. Missing countdown text does not suspend the checks. An unconfirmed release, missing fresh review, failed coverage test or mismatched deployment needs investigation. The live check makes three attempts before reporting failure.
+
+For each cycle, include the direct official news URL in the guide, update both hero links and cards plus the first featured entry and sitemap, and commit these records even in a week with no price changes.
+
+- `data/value-sync-staging/VALUE_AUDIT_SUMMARY.candidate.md` from a fresh tracker download
+- `data/weekly-market-review.json` with an ISO timestamp in `checkedAt`, `sourceStatus` set to `fresh` only after review, and `promoted` and `deferred` arrays
+- `data/new-egg-coverage-audit.md` from the egg coverage script
+
+Run `node scripts/test-weekly-release.cjs` to check the rules offline. Run `node scripts/monitor-weekly-release.cjs` against the public site after Pages deploys.
+
+### Responding to alerts
+
+The alert job assigns one public GitHub issue to the repository owner, updates it on repeat failures and closes it after a successful check. See the linked job log for the failing step. A failure of the alert job itself appears in Actions. GitHub notification settings determine email and mobile delivery. Keep private data out of public issues.
+
+After repairing a release, use **Run workflow** on main with the test option off to check recovery immediately. To test the alert path, enable the test option for one manual run. After the real checks pass, a simulated stale review causes an intentional failure and opens a separate test issue. Run again with the option off to close it. Neither check can change release files.
+
 ## December 12 reliability repair
 
 The December 11 check fired at 10:04 Eastern and deferred. Its 11:10 follow-up ran but was projectless with cwd `~`, so the release checkout was outside its writable project. Official notes also lagged the countdown announcement. Neither run published or completed the value/egg maintenance.
