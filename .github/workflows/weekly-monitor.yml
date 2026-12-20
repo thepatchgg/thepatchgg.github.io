@@ -1,0 +1,122 @@
+name: Weekly publication monitor
+
+on:
+  schedule:
+    - cron: '17 19 * * *'
+      timezone: America/New_York
+    - cron: '23 11 * * 6'
+      timezone: America/New_York
+  workflow_dispatch:
+    inputs:
+      drill:
+        description: 'Test the alert with an intentionally failed run. Run again without this option to close the test issue.'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/weekly-monitor.yml'
+      - 'scripts/*weekly-release.cjs'
+      - 'scripts/check-adopt-release.cjs'
+      - 'WEEKLY_PUBLISH_WORKFLOW.md'
+
+permissions: {}
+concurrency:
+  group: patch-weekly-monitor
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    outputs:
+      drill: ${{ steps.simulate.outputs.drill }}
+      stage: ${{ steps.stage.outputs.name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Test the monitor and official release parser
+        run: |
+          node scripts/test-adopt-release.cjs
+          node scripts/test-weekly-release.cjs
+      - name: Verify egg and calculator coverage
+        id: catalog
+        run: |
+          node scripts/test-egg-data.cjs
+          node scripts/test-calculator-catalog.cjs
+      - name: Check official posts, dated reviews and deployed files
+        id: live
+        run: |
+          for delay in 0 30 90; do
+            sleep "$delay"
+            if node scripts/monitor-weekly-release.cjs; then exit 0; fi
+          done
+          exit 1
+      - name: Simulate stale data only after the actual checks pass
+        id: simulate
+        if: inputs.drill || (github.event_name == 'push' && contains(github.event.head_commit.message, '[test-alert]'))
+        run: |
+          echo "drill=true" >> "$GITHUB_OUTPUT"
+          node scripts/monitor-weekly-release.cjs --drill
+      - name: Identify the failing stage
+        id: stage
+        if: failure()
+        run: |
+          echo "name=${{ steps.simulate.outcome == 'failure' && 'Alert test' || steps.live.outcome == 'failure' && 'Official posts, weekly freshness or public deployment' || steps.catalog.outcome == 'failure' && 'Calculator or egg coverage' || 'Monitor setup or self-tests' }}" >> "$GITHUB_OUTPUT"
+
+  alert:
+    needs: check
+    if: always() && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      issues: write
+    steps:
+      # This job never checks out or executes repository or downloaded site code.
+      - name: Assign one issue per incident and close it after recovery
+        uses: actions/github-script@v8
+        env:
+          RESULT: ${{ needs.check.result }}
+          DRILL: ${{ needs.check.outputs.drill }}
+          STAGE: ${{ needs.check.outputs.stage }}
+        with:
+          retries: 2
+          script: |
+            const {owner, repo} = context.repo;
+            const run = process.env.GITHUB_SERVER_URL + '/' + owner + '/' + repo + '/actions/runs/' + context.runId;
+            const drill = process.env.DRILL === 'true';
+            const failed = process.env.RESULT !== 'success';
+            const marker = '<!-- patch-weekly-monitor:v1 -->';
+            const prefix = drill ? '[TEST] ' : '';
+            const title = prefix + 'The Patch weekly publication check failed';
+            const list = await github.paginate(github.rest.issues.listForRepo, {owner,repo,state:'open',per_page:100});
+            const incidents = list.filter(i => !i.pull_request && i.user.login === 'github-actions[bot]' && i.body?.startsWith(marker));
+            if (failed) {
+              const body = [
+                marker,
+                drill ? '**Alert test only.** The real checks passed. A simulated stale review triggered this alert.' :
+                  '**Check the weekly release.** ' + (process.env.STAGE || 'The monitor did not complete.') + '.',
+                '[Inspect the failed run](' + run + ')',
+                'Compare [official news](https://www.playadopt.me/news) with [the live site](https://thepatchgg.github.io/). Check the dated market and egg audits, calculator coverage and Pages deployment.',
+                'The next successful monitor run closes this issue.'
+              ].join('\n\n');
+              const previous = incidents.find(i => i.title === title);
+              const {data: issue} = previous
+                ? await github.rest.issues.update({owner, repo, issue_number:previous.number, body, assignees:[owner]})
+                : await github.rest.issues.create({owner, repo, title, body, assignees:[owner]});
+              core.info('Alert ' + issue.html_url);
+              if (!issue.assignees.some(u => u.login === owner)) core.setFailed('Owner assignment failed');
+            } else {
+              for (const issue of incidents) {
+                await github.rest.issues.createComment({owner,repo,issue_number:issue.number,body:'[Verified recovery](' + run + '). All publication checks passed.'});
+                await github.rest.issues.update({owner,repo,issue_number:issue.number,state:'closed',state_reason:'completed'});
+                core.info('Resolved ' + issue.html_url);
+              }
+            }
