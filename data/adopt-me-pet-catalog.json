@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-20",
   "entries": [
+    {
+      "slug": "snowy-fox",
+      "name": "Snowy Fox",
+      "rarity": "l",
+      "image": "/assets/pets/snowy-fox.png",
+      "benchmark": false
+    },
+    {
+      "slug": "snowy-cookie",
+      "name": "Snowy Cookie",
+      "rarity": "l",
+      "image": "/assets/pets/snowy-cookie.png",
+      "benchmark": false
+    },
+    {
+      "slug": "snowy-walrus",
+      "name": "Snowy Walrus",
+      "rarity": "ur",
+      "image": "/assets/pets/snowy-walrus.png",
+      "benchmark": false
+    },
+    {
+      "slug": "snowy-bear",
+      "name": "Snowy Bear",
+      "rarity": "u",
+      "image": "/assets/pets/snowy-bear.png",
+      "benchmark": false
+    },
+    {
+      "slug": "lebkuchilla",
+      "name": "Lebkuchilla",
+      "rarity": "ur",
+      "image": "/assets/pets/lebkuchilla.png",
+      "benchmark": false
+    },
+    {
+      "slug": "gingerbread-friend",
+      "name": "Gingerbread Friend",
+      "rarity": "r",
+      "image": "/assets/pets/gingerbread-friend.png",
+      "benchmark": false
+    },
     {
       "slug": "reindeer-dragon",
       "name": "Reindeer Dragon",
@@ -5756,8 +5798,8 @@
     }
   ],
   "counts": {
-    "total": 821,
-    "verifiedRarity": 821,
+    "total": 827,
+    "verifiedRarity": 827,
     "review": 0,
     "benchmark": 101
   }

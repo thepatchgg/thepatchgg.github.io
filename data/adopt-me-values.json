@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-20",
   "version": "phase1",
   "methodology": {
     "summary": "The Patch combines reviewed benchmark anchors with tracker-backed calculator lanes. Per-pet review dates identify the anchors checked most recently.",
@@ -29,20 +29,20 @@
       "confidence": "High",
       "notes": "Compare the same potion and Neon status on both sides of the trade.",
       "values": {
-        "default": 1005,
-        "fly": 1005,
-        "ride": 1005,
-        "noPotion": 1017,
-        "neon": 2312,
-        "neonFly": 2376,
-        "neonRide": 2376,
-        "neonNoPotion": 2485,
-        "mega": 6590,
-        "megaFly": 6654,
-        "megaRide": 6686,
-        "megaNoPotion": 7447
+        "default": 1006,
+        "fly": 1006,
+        "ride": 1006,
+        "noPotion": 1018,
+        "neon": 2300,
+        "neonFly": 2364,
+        "neonRide": 2364,
+        "neonNoPotion": 2473,
+        "mega": 6540,
+        "megaFly": 6604,
+        "megaRide": 6636,
+        "megaNoPotion": 7390
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "shadow-dragon",
@@ -54,20 +54,20 @@
       "confidence": "High",
       "notes": "Compare the same potion and Neon status on both sides of the trade.",
       "values": {
-        "default": 690,
-        "fly": 693,
-        "ride": 696,
-        "noPotion": 863,
-        "neon": 1362,
-        "neonFly": 1462,
-        "neonRide": 1512,
-        "neonNoPotion": 1975,
+        "default": 694,
+        "fly": 697,
+        "ride": 700,
+        "noPotion": 868,
+        "neon": 1368,
+        "neonFly": 1468,
+        "neonRide": 1518,
+        "neonNoPotion": 1984,
         "mega": 3320,
         "megaFly": 3620,
         "megaRide": 3720,
         "megaNoPotion": 5312
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "giraffe",
@@ -79,20 +79,20 @@
       "confidence": "High",
       "notes": "Reviewed November 12, 2026 using Adopt Me Values; the flyRide reference matches Elvebredd. Other variant lanes follow Adopt Me Values. Values can change.",
       "values": {
-        "default": 463,
-        "fly": 463,
-        "ride": 463,
-        "noPotion": 475,
-        "neon": 918,
-        "neonFly": 926,
-        "neonRide": 926,
-        "neonNoPotion": 1116,
+        "default": 476,
+        "fly": 476,
+        "ride": 476,
+        "noPotion": 488,
+        "neon": 928,
+        "neonFly": 936,
+        "neonRide": 936,
+        "neonNoPotion": 1126,
         "mega": 2880,
-        "megaFly": 2974.8,
-        "megaRide": 2943.2,
+        "megaFly": 2976,
+        "megaRide": 2944,
         "megaNoPotion": 4464
       },
-      "reviewedAt": "2026-11-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "frost-dragon",
@@ -104,20 +104,20 @@
       "confidence": "High",
       "notes": "Compare the same potion and Neon status on both sides of the trade.",
       "values": {
-        "default": 327,
-        "fly": 327,
-        "ride": 327,
-        "noPotion": 339,
-        "neon": 564,
-        "neonFly": 570,
-        "neonRide": 570,
-        "neonNoPotion": 701,
-        "mega": 1558,
-        "megaFly": 1858,
-        "megaRide": 1958,
-        "megaNoPotion": 2765
+        "default": 335,
+        "fly": 335,
+        "ride": 335,
+        "noPotion": 347,
+        "neon": 567,
+        "neonFly": 573,
+        "neonRide": 573,
+        "neonNoPotion": 698,
+        "mega": 1550,
+        "megaFly": 1850,
+        "megaRide": 1950,
+        "megaNoPotion": 2751
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "owl",
@@ -129,20 +129,20 @@
       "confidence": "High",
       "notes": "Compare the same potion and Neon status on both sides of the trade.",
       "values": {
-        "default": 248,
-        "fly": 247.5,
-        "ride": 247.5,
-        "noPotion": 251,
-        "neon": 601,
-        "neonFly": 605,
-        "neonRide": 605,
-        "neonNoPotion": 643,
-        "mega": 1823,
-        "megaFly": 1951,
-        "megaRide": 1919,
-        "megaNoPotion": 2370
+        "default": 251,
+        "fly": 250.5,
+        "ride": 250.5,
+        "noPotion": 254,
+        "neon": 603,
+        "neonFly": 607,
+        "neonRide": 607,
+        "neonNoPotion": 638,
+        "mega": 1808,
+        "megaFly": 1936,
+        "megaRide": 1904,
+        "megaNoPotion": 2350
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "parrot",
@@ -154,20 +154,20 @@
       "confidence": "High",
       "notes": "Reviewed November 12, 2026 using Adopt Me Values; the flyRide reference matches Elvebredd. Other variant lanes follow Adopt Me Values. Values can change.",
       "values": {
-        "default": 195.5,
-        "fly": 195,
-        "ride": 195,
-        "noPotion": 197.5,
-        "neon": 395,
-        "neonFly": 397,
-        "neonRide": 397,
-        "neonNoPotion": 483.5,
-        "mega": 1018,
-        "megaFly": 1112.8,
-        "megaRide": 1081.2,
-        "megaNoPotion": 1934
+        "default": 202,
+        "fly": 201.5,
+        "ride": 201.5,
+        "noPotion": 204,
+        "neon": 399,
+        "neonFly": 401,
+        "neonRide": 401,
+        "neonNoPotion": 485,
+        "mega": 1020,
+        "megaFly": 1116,
+        "megaRide": 1084,
+        "megaNoPotion": 1938
       },
-      "reviewedAt": "2026-11-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "crow",
@@ -179,20 +179,20 @@
       "confidence": "High",
       "notes": "Reviewed November 12, 2026 using Adopt Me Values; the flyRide reference matches Elvebredd. Other variant lanes follow Adopt Me Values. Values can change.",
       "values": {
-        "default": 178,
-        "fly": 177.5,
-        "ride": 177.5,
-        "noPotion": 179,
-        "neon": 401,
-        "neonFly": 403,
-        "neonRide": 403,
-        "neonNoPotion": 427,
-        "mega": 1220,
-        "megaFly": 1314.8,
-        "megaRide": 1283.2,
-        "megaNoPotion": 1708
+        "default": 187,
+        "fly": 186.5,
+        "ride": 186.5,
+        "noPotion": 188,
+        "neon": 410,
+        "neonFly": 412,
+        "neonRide": 412,
+        "neonNoPotion": 446,
+        "mega": 1230,
+        "megaFly": 1326,
+        "megaRide": 1294,
+        "megaNoPotion": 1784
       },
-      "reviewedAt": "2026-11-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "evil-unicorn",
@@ -229,19 +229,20 @@
       "confidence": "Medium",
       "notes": "Revalidated on 2026-05-09 against the live Adopt Me Values feed so this benchmark anchor matches the public tracker lanes used by the calculator.",
       "values": {
-        "default": 59,
-        "fly": 57.85,
-        "ride": 57.75,
-        "noPotion": 57.5,
-        "neon": 188,
-        "neonFly": 189,
-        "neonRide": 189,
-        "neonNoPotion": 193,
-        "mega": 728,
-        "megaFly": 742,
-        "megaRide": 742,
-        "megaNoPotion": 768
-      }
+        "default": 88.5,
+        "fly": 87.4,
+        "ride": 87.25,
+        "noPotion": 87,
+        "neon": 240,
+        "neonFly": 241,
+        "neonRide": 241,
+        "neonNoPotion": 252,
+        "mega": 900,
+        "megaFly": 910,
+        "megaRide": 910,
+        "megaNoPotion": 987
+      },
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "blazing-lion",
@@ -278,10 +279,10 @@
       "confidence": "High",
       "notes": "Compare the same potion and Neon status on both sides of the trade.",
       "values": {
-        "default": 66.5,
-        "fly": 65.4,
-        "ride": 65.25,
-        "noPotion": 65,
+        "default": 69.5,
+        "fly": 68.4,
+        "ride": 68.25,
+        "noPotion": 68,
         "neon": 178,
         "neonFly": 177.5,
         "neonRide": 177.5,
@@ -289,9 +290,9 @@
         "mega": 670,
         "megaFly": 678,
         "megaRide": 678,
-        "megaNoPotion": 735
+        "megaNoPotion": 738
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "arctic-reindeer",
@@ -303,20 +304,20 @@
       "confidence": "High",
       "notes": "Reviewed November 12, 2026 using Adopt Me Values; the noPotion reference matches Elvebredd. Other variant lanes follow Adopt Me Values. Values can change.",
       "values": {
-        "default": 73.5,
-        "fly": 72.35,
-        "ride": 72.25,
-        "noPotion": 74,
-        "neon": 146,
-        "neonFly": 146,
-        "neonRide": 146,
-        "neonNoPotion": 195,
-        "mega": 490,
-        "megaFly": 500,
-        "megaRide": 500,
-        "megaNoPotion": 819
+        "default": 61.5,
+        "fly": 60.35,
+        "ride": 60.25,
+        "noPotion": 62,
+        "neon": 118,
+        "neonFly": 118,
+        "neonRide": 118,
+        "neonNoPotion": 149,
+        "mega": 360,
+        "megaFly": 370,
+        "megaRide": 370,
+        "megaNoPotion": 625.8
       },
-      "reviewedAt": "2026-11-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "cow",
@@ -328,20 +329,20 @@
       "confidence": "High",
       "notes": "Compare the same potion and Neon status on both sides of the trade.",
       "values": {
-        "default": 42,
-        "fly": 40.9,
-        "ride": 40.1,
-        "noPotion": 39.5,
-        "neon": 88,
-        "neonFly": 87,
-        "neonRide": 87,
-        "neonNoPotion": 87,
-        "mega": 266,
-        "megaFly": 264.9,
-        "megaRide": 264,
-        "megaNoPotion": 296
+        "default": 43,
+        "fly": 41.9,
+        "ride": 41.1,
+        "noPotion": 40.5,
+        "neon": 91,
+        "neonFly": 90,
+        "neonRide": 90,
+        "neonNoPotion": 90,
+        "mega": 270,
+        "megaFly": 268.9,
+        "megaRide": 268,
+        "megaNoPotion": 300
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "turtle",
@@ -353,20 +354,20 @@
       "confidence": "High",
       "notes": "Compare the same potion and Neon status on both sides of the trade.",
       "values": {
-        "default": 30,
-        "fly": 29,
-        "ride": 28.1,
-        "noPotion": 27.5,
-        "neon": 58,
-        "neonFly": 57,
-        "neonRide": 57,
-        "neonNoPotion": 58.5,
+        "default": 31,
+        "fly": 30,
+        "ride": 29.1,
+        "noPotion": 28.5,
+        "neon": 60,
+        "neonFly": 59,
+        "neonRide": 59,
+        "neonNoPotion": 60.5,
         "mega": 125,
         "megaFly": 123.9,
         "megaRide": 123,
         "megaNoPotion": 218.75
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "chocolate-chip-bat-dragon",
@@ -403,20 +404,20 @@
       "confidence": "High",
       "notes": "Compare the same potion and Neon status on both sides of the trade.",
       "values": {
-        "default": 22.5,
-        "fly": 21.35,
-        "ride": 20.75,
-        "noPotion": 20.25,
-        "neon": 43,
-        "neonFly": 42,
-        "neonRide": 42,
-        "neonNoPotion": 42.5,
+        "default": 23.5,
+        "fly": 22.35,
+        "ride": 21.75,
+        "noPotion": 21.25,
+        "neon": 45,
+        "neonFly": 44,
+        "neonRide": 44,
+        "neonNoPotion": 44.5,
         "mega": 100,
         "megaFly": 98.9,
         "megaRide": 98,
         "megaNoPotion": 125
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "unicorn",
@@ -441,7 +442,7 @@
         "megaRide": 13,
         "megaNoPotion": 12
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "dragon",
@@ -466,7 +467,7 @@
         "megaRide": 4,
         "megaNoPotion": 3
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "frost-fury-pet",
@@ -502,20 +503,20 @@
       "rarity": "Legendary",
       "segment": "Mid tier",
       "values": {
-        "default": 20,
-        "fly": 19,
-        "ride": 19,
-        "noPotion": 18.5,
+        "default": 20.5,
+        "fly": 19.5,
+        "ride": 19.5,
+        "noPotion": 19,
         "neon": 49,
         "neonFly": 48,
         "neonRide": 48,
         "neonNoPotion": 47,
-        "mega": 149,
-        "megaFly": 147.9,
-        "megaRide": 147,
-        "megaNoPotion": 146
+        "mega": 150,
+        "megaFly": 148.9,
+        "megaRide": 148,
+        "megaNoPotion": 147
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "arctic-fox",
@@ -527,20 +528,20 @@
       "rarity": "Ultra-Rare",
       "segment": "Mid tier",
       "values": {
-        "default": 10,
-        "fly": 8.9,
-        "ride": 8.75,
-        "noPotion": 8.5,
-        "neon": 31,
-        "neonFly": 30,
-        "neonRide": 30,
-        "neonNoPotion": 30,
-        "mega": 110,
-        "megaFly": 108.9,
-        "megaRide": 108,
-        "megaNoPotion": 113
+        "default": 10.5,
+        "fly": 9.4,
+        "ride": 9.25,
+        "noPotion": 9,
+        "neon": 26,
+        "neonFly": 25,
+        "neonRide": 25,
+        "neonNoPotion": 25,
+        "mega": 92,
+        "megaFly": 90.9,
+        "megaRide": 90,
+        "megaNoPotion": 95
       },
-      "reviewedAt": "2026-11-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "lavender-dragon",
@@ -565,7 +566,7 @@
         "megaRide": 46,
         "megaNoPotion": 49
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "queen-bee",
@@ -577,20 +578,20 @@
       "rarity": "Legendary",
       "segment": "Lower mid tier",
       "values": {
-        "default": 2.7,
-        "fly": 2.3,
-        "ride": 2.3,
-        "noPotion": 2,
-        "neon": 11,
-        "neonFly": 10.2,
-        "neonRide": 10.2,
-        "neonNoPotion": 9.25,
-        "mega": 46,
-        "megaFly": 44.9,
-        "megaRide": 44,
-        "megaNoPotion": 43
+        "default": 2.55,
+        "fly": 2.15,
+        "ride": 2.15,
+        "noPotion": 1.85,
+        "neon": 10.5,
+        "neonFly": 9.7,
+        "neonRide": 9.7,
+        "neonNoPotion": 8.75,
+        "mega": 44,
+        "megaFly": 42.9,
+        "megaRide": 42,
+        "megaNoPotion": 41
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "phoenix-pet",
@@ -639,7 +640,7 @@
         "megaRide": 26.5,
         "megaNoPotion": 25.5
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "shark",
@@ -688,7 +689,7 @@
         "megaRide": 22.4,
         "megaNoPotion": 21.4
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "cerberus",
@@ -713,7 +714,7 @@
         "megaRide": 32,
         "megaNoPotion": 31
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "king-bee",
@@ -725,19 +726,20 @@
       "rarity": "Legendary",
       "segment": "Lower mid tier",
       "values": {
-        "default": 1.4,
-        "fly": 1,
-        "ride": 1,
-        "noPotion": 0.7,
-        "neon": 4.9,
-        "neonFly": 4.1,
-        "neonRide": 4.1,
-        "neonNoPotion": 3.15,
-        "mega": 21,
-        "megaFly": 19.85,
-        "megaRide": 19,
-        "megaNoPotion": 18
-      }
+        "default": 1.2,
+        "fly": 0.8,
+        "ride": 0.8,
+        "noPotion": 0.5,
+        "neon": 3.5,
+        "neonFly": 2.7,
+        "neonRide": 2.7,
+        "neonNoPotion": 2.25,
+        "mega": 13.65,
+        "megaFly": 12.55,
+        "megaRide": 11.65,
+        "megaNoPotion": 10.65
+      },
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "capybara",
@@ -810,7 +812,7 @@
         "megaRide": 13,
         "megaNoPotion": 12
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "alicorn",
@@ -835,7 +837,7 @@
         "megaRide": 3.25,
         "megaNoPotion": 2.25
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "griffin",
@@ -860,7 +862,7 @@
         "megaRide": 9.9,
         "megaNoPotion": 8.9
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "horse",
@@ -909,7 +911,7 @@
         "megaRide": 8,
         "megaNoPotion": 7
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "mini-pig",
@@ -921,19 +923,20 @@
       "confidence": "Medium",
       "notes": "Revalidated on 2026-05-09 against the live Adopt Me Values feed so this benchmark anchor matches the public tracker lanes used by the calculator.",
       "values": {
-        "default": 31,
-        "fly": 30.1,
-        "ride": 30,
-        "noPotion": 29.5,
-        "neon": 106,
-        "neonFly": 105,
-        "neonRide": 105,
-        "neonNoPotion": 104,
-        "mega": 418,
-        "megaFly": 416.85,
-        "megaRide": 416,
-        "megaNoPotion": 421
-      }
+        "default": 59,
+        "fly": 57.9,
+        "ride": 57.5,
+        "noPotion": 57,
+        "neon": 140,
+        "neonFly": 139,
+        "neonRide": 139,
+        "neonNoPotion": 138,
+        "mega": 480,
+        "megaFly": 478.9,
+        "megaRide": 478,
+        "megaNoPotion": 490
+      },
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "monkey-king-pet",
@@ -969,19 +972,20 @@
       "confidence": "Medium",
       "notes": "Revalidated on 2026-05-09 against the live Adopt Me Values feed so this benchmark anchor matches the public tracker lanes used by the calculator.",
       "values": {
-        "default": 20,
-        "fly": 18.85,
-        "ride": 18.75,
-        "noPotion": 18.5,
-        "neon": 76,
-        "neonFly": 75,
-        "neonRide": 75,
-        "neonNoPotion": 75,
-        "mega": 302,
-        "megaFly": 300.85,
-        "megaRide": 300,
-        "megaNoPotion": 322
-      }
+        "default": 24,
+        "fly": 22.9,
+        "ride": 22.75,
+        "noPotion": 22.5,
+        "neon": 74,
+        "neonFly": 73,
+        "neonRide": 73,
+        "neonNoPotion": 73,
+        "mega": 290,
+        "megaFly": 288.9,
+        "megaRide": 288,
+        "megaNoPotion": 315
+      },
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "elephant",
@@ -993,20 +997,20 @@
       "confidence": "Medium",
       "notes": "Reviewed November 12, 2026 using Adopt Me Values; the noPotion reference matches Elvebredd. Other variant lanes follow Adopt Me Values. Values can change.",
       "values": {
-        "default": 18,
-        "fly": 16.9,
-        "ride": 16.75,
-        "noPotion": 16.5,
-        "neon": 53,
-        "neonFly": 52,
-        "neonRide": 52,
-        "neonNoPotion": 52,
+        "default": 20,
+        "fly": 18.9,
+        "ride": 18.75,
+        "noPotion": 18.5,
+        "neon": 52,
+        "neonFly": 51,
+        "neonRide": 51,
+        "neonNoPotion": 51,
         "mega": 190,
         "megaFly": 188.9,
         "megaRide": 188,
         "megaNoPotion": 200
       },
-      "reviewedAt": "2026-11-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "albino-monkey",
@@ -1018,19 +1022,20 @@
       "confidence": "Medium",
       "notes": "Revalidated on 2026-05-09 against the live Adopt Me Values feed so this benchmark anchor matches the public tracker lanes used by the calculator.",
       "values": {
-        "default": 17,
-        "fly": 15.85,
-        "ride": 15.75,
-        "noPotion": 15.5,
-        "neon": 51.5,
-        "neonFly": 51.5,
-        "neonRide": 51.5,
-        "neonNoPotion": 59.25,
-        "mega": 190,
-        "megaFly": 188.85,
-        "megaRide": 188,
-        "megaNoPotion": 251.81
-      }
+        "default": 20,
+        "fly": 19.25,
+        "ride": 19,
+        "noPotion": 19,
+        "neon": 52,
+        "neonFly": 52,
+        "neonRide": 52,
+        "neonNoPotion": 80,
+        "mega": 200,
+        "megaFly": 198.9,
+        "megaRide": 198,
+        "megaNoPotion": 340
+      },
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "crocodile",
@@ -1042,10 +1047,10 @@
       "confidence": "Medium",
       "notes": "Compare the same potion and Neon status on both sides of the trade.",
       "values": {
-        "default": 16.25,
-        "fly": 15.15,
-        "ride": 15,
-        "noPotion": 14.75,
+        "default": 17,
+        "fly": 15.9,
+        "ride": 15.75,
+        "noPotion": 15.5,
         "neon": 44,
         "neonFly": 43,
         "neonRide": 43,
@@ -1055,7 +1060,7 @@
         "megaRide": 166,
         "megaNoPotion": 184
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "lion",
@@ -1067,10 +1072,10 @@
       "confidence": "Medium",
       "notes": "Compare the same potion and Neon status on both sides of the trade.",
       "values": {
-        "default": 16.25,
-        "fly": 15.15,
-        "ride": 15,
-        "noPotion": 14.75,
+        "default": 17,
+        "fly": 15.9,
+        "ride": 15.75,
+        "noPotion": 15.5,
         "neon": 47,
         "neonFly": 46,
         "neonRide": 46,
@@ -1080,7 +1085,7 @@
         "megaRide": 184,
         "megaNoPotion": 202
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "blue-dog",
@@ -1092,19 +1097,20 @@
       "confidence": "Medium",
       "notes": "Revalidated on 2026-05-09 against the live Adopt Me Values feed so this benchmark anchor matches the public tracker lanes used by the calculator.",
       "values": {
-        "default": 12.5,
-        "fly": 12,
-        "ride": 12,
-        "noPotion": 11.75,
-        "neon": 43,
-        "neonFly": 42,
-        "neonRide": 42,
-        "neonNoPotion": 44,
-        "mega": 162,
-        "megaFly": 160.85,
-        "megaRide": 160,
-        "megaNoPotion": 177
-      }
+        "default": 14.5,
+        "fly": 13.75,
+        "ride": 13.75,
+        "noPotion": 13.5,
+        "neon": 56,
+        "neonFly": 55,
+        "neonRide": 55,
+        "neonNoPotion": 57,
+        "mega": 220,
+        "megaFly": 218.9,
+        "megaRide": 218,
+        "megaNoPotion": 235
+      },
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "pig",
@@ -1116,20 +1122,20 @@
       "confidence": "Medium",
       "notes": "Compare the same potion and Neon status on both sides of the trade.",
       "values": {
-        "default": 12.5,
-        "fly": 11.4,
-        "ride": 11.25,
-        "noPotion": 11,
-        "neon": 25.5,
-        "neonFly": 24.5,
-        "neonRide": 24.5,
-        "neonNoPotion": 24.5,
+        "default": 13,
+        "fly": 11.9,
+        "ride": 11.75,
+        "noPotion": 11.5,
+        "neon": 26,
+        "neonFly": 25,
+        "neonRide": 25,
+        "neonNoPotion": 25,
         "mega": 85,
         "megaFly": 83.9,
         "megaRide": 83,
         "megaNoPotion": 90
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "pink-cat",
@@ -1154,7 +1160,7 @@
         "megaRide": 122,
         "megaNoPotion": 129
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "hyena",
@@ -1179,7 +1185,7 @@
         "megaRide": 72,
         "megaNoPotion": 79
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "brown-bear",
@@ -1204,7 +1210,7 @@
         "megaRide": 64,
         "megaNoPotion": 66
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "polar-bear",
@@ -1229,7 +1235,7 @@
         "megaRide": 62,
         "megaNoPotion": 64
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "platypus",
@@ -1278,7 +1284,7 @@
         "megaRide": 40,
         "megaNoPotion": 39
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "rhino",
@@ -1327,7 +1333,7 @@
         "megaRide": 26.5,
         "megaNoPotion": 25.5
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "black-panther",
@@ -1376,7 +1382,7 @@
         "megaRide": 23,
         "megaNoPotion": 22
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "snow-owl",
@@ -1401,7 +1407,7 @@
         "megaRide": 18.8,
         "megaNoPotion": 17.8
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "african-wild-dog",
@@ -1537,19 +1543,20 @@
       "confidence": "Medium",
       "notes": "Revalidated on 2026-05-09 against the live Adopt Me Values feed so this benchmark anchor matches the public tracker lanes used by the calculator.",
       "values": {
-        "default": 31.5,
-        "fly": 30.6,
-        "ride": 30.5,
-        "noPotion": 30,
-        "neon": 126,
-        "neonFly": 125,
-        "neonRide": 125,
+        "default": 32,
+        "fly": 31.25,
+        "ride": 31,
+        "noPotion": 31.5,
+        "neon": 128,
+        "neonFly": 127,
+        "neonRide": 127,
         "neonNoPotion": 131,
-        "mega": 504,
-        "megaFly": 502.85,
-        "megaRide": 502,
-        "megaNoPotion": 524
-      }
+        "mega": 512,
+        "megaFly": 510.9,
+        "megaRide": 510,
+        "megaNoPotion": 527
+      },
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "strawberry-shortcake-bat-dragon",
@@ -1561,20 +1568,20 @@
       "confidence": "Medium",
       "notes": "Compare the same potion and Neon status on both sides of the trade.",
       "values": {
-        "default": 59,
-        "fly": 57.85,
-        "ride": 57.5,
-        "noPotion": 57,
-        "neon": 138,
-        "neonFly": 137,
-        "neonRide": 137,
-        "neonNoPotion": 138,
-        "mega": 435,
-        "megaFly": 433.9,
-        "megaRide": 433,
-        "megaNoPotion": 448
+        "default": 46.5,
+        "fly": 45.35,
+        "ride": 45,
+        "noPotion": 44.5,
+        "neon": 117,
+        "neonFly": 116,
+        "neonRide": 116,
+        "neonNoPotion": 117,
+        "mega": 386,
+        "megaFly": 384.9,
+        "megaRide": 384,
+        "megaNoPotion": 399
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "peppermint-penguin",
@@ -1586,10 +1593,10 @@
       "confidence": "Medium",
       "notes": "Compare the same potion and Neon status on both sides of the trade.",
       "values": {
-        "default": 40,
-        "fly": 38.9,
-        "ride": 38.5,
-        "noPotion": 38,
+        "default": 40.5,
+        "fly": 39.4,
+        "ride": 39,
+        "noPotion": 38.5,
         "neon": 140,
         "neonFly": 139,
         "neonRide": 139,
@@ -1599,7 +1606,7 @@
         "megaRide": 453,
         "megaNoPotion": 470
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "hot-doggo",
@@ -1635,20 +1642,20 @@
       "confidence": "Medium",
       "notes": "Reviewed November 12, 2026 using Adopt Me Values; the noPotion reference matches Elvebredd. Other variant lanes follow Adopt Me Values. Values can change.",
       "values": {
-        "default": 40,
-        "fly": 39.1,
-        "ride": 39,
-        "noPotion": 38.5,
-        "neon": 101,
-        "neonFly": 100.25,
-        "neonRide": 100.25,
-        "neonNoPotion": 99.5,
-        "mega": 344,
-        "megaFly": 342.9,
-        "megaRide": 342,
-        "megaNoPotion": 342
+        "default": 54,
+        "fly": 52.9,
+        "ride": 52.5,
+        "noPotion": 52,
+        "neon": 125,
+        "neonFly": 124.25,
+        "neonRide": 124.25,
+        "neonNoPotion": 123.5,
+        "mega": 406,
+        "megaFly": 404.9,
+        "megaRide": 404,
+        "megaNoPotion": 404
       },
-      "reviewedAt": "2026-11-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "caterpillar",
@@ -1673,7 +1680,7 @@
         "megaRide": 218,
         "megaNoPotion": 223
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "candyfloss-chick",
@@ -1717,12 +1724,12 @@
         "neonFly": 49.25,
         "neonRide": 49.25,
         "neonNoPotion": 48.5,
-        "mega": 196,
-        "megaFly": 194.9,
-        "megaRide": 194,
-        "megaNoPotion": 194
+        "mega": 200,
+        "megaFly": 198.9,
+        "megaRide": 198,
+        "megaNoPotion": 198
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "fairy-bat-dragon",
@@ -1738,16 +1745,16 @@
         "fly": 29.85,
         "ride": 29.5,
         "noPotion": 29,
-        "neon": 78,
-        "neonFly": 77,
-        "neonRide": 77,
-        "neonNoPotion": 76,
-        "mega": 222,
-        "megaFly": 220.9,
-        "megaRide": 220,
-        "megaNoPotion": 225
+        "neon": 74,
+        "neonFly": 73,
+        "neonRide": 73,
+        "neonNoPotion": 72,
+        "mega": 202,
+        "megaFly": 200.9,
+        "megaRide": 200,
+        "megaNoPotion": 205
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "undead-jousting-horse",
@@ -1784,20 +1791,20 @@
       "confidence": "Medium",
       "notes": "Reviewed November 8, 2026 using Adopt Me Values; the No Potion reference was cross-checked against Elvebredd. Other variant lanes follow Adopt Me Values. Values can change.",
       "values": {
-        "default": 26,
-        "fly": 25.45,
-        "ride": 25.4,
-        "noPotion": 25,
-        "neon": 100,
-        "neonFly": 99,
-        "neonRide": 99,
-        "neonNoPotion": 98,
-        "mega": 400,
-        "megaFly": 398.9,
-        "megaRide": 398,
-        "megaNoPotion": 405
+        "default": 13.5,
+        "fly": 12.5,
+        "ride": 12.5,
+        "noPotion": 12,
+        "neon": 40,
+        "neonFly": 39,
+        "neonRide": 39,
+        "neonNoPotion": 38,
+        "mega": 158,
+        "megaFly": 156.9,
+        "megaRide": 156,
+        "megaNoPotion": 163
       },
-      "reviewedAt": "2026-11-08"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "goat",
@@ -1834,19 +1841,20 @@
       "confidence": "Medium",
       "notes": "Revalidated on 2026-05-09 against the live Adopt Me Values feed so this benchmark anchor matches the public tracker lanes used by the calculator.",
       "values": {
-        "default": 12,
-        "fly": 11.45,
-        "ride": 11.4,
-        "noPotion": 11,
-        "neon": 48,
-        "neonFly": 47,
-        "neonRide": 47,
-        "neonNoPotion": 46,
-        "mega": 200,
-        "megaFly": 198.85,
-        "megaRide": 198,
-        "megaNoPotion": 198
-      }
+        "default": 49,
+        "fly": 47.9,
+        "ride": 47.5,
+        "noPotion": 47,
+        "neon": 157,
+        "neonFly": 156,
+        "neonRide": 156,
+        "neonNoPotion": 155,
+        "mega": 508,
+        "megaFly": 506.9,
+        "megaRide": 506,
+        "megaNoPotion": 506
+      },
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "bush-elephant",
@@ -1895,7 +1903,7 @@
         "megaRide": 94,
         "megaNoPotion": 93
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "cactus-friend",
@@ -1920,7 +1928,7 @@
         "megaRide": 21.8,
         "megaNoPotion": 20.8
       },
-      "reviewedAt": "2026-11-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "cryptid",
@@ -1981,20 +1989,20 @@
       "confidence": "Medium",
       "notes": "Reviewed November 12, 2026 using Adopt Me Values; the noPotion reference matches Elvebredd. Other variant lanes follow Adopt Me Values. Values can change.",
       "values": {
-        "default": 32,
-        "fly": 30.85,
-        "ride": 30.5,
-        "noPotion": 30,
-        "neon": 88,
-        "neonFly": 87,
-        "neonRide": 87,
-        "neonNoPotion": 86,
-        "mega": 350,
-        "megaFly": 348.9,
-        "megaRide": 348,
-        "megaNoPotion": 348
+        "default": 48,
+        "fly": 46.9,
+        "ride": 46.5,
+        "noPotion": 46,
+        "neon": 125,
+        "neonFly": 124,
+        "neonRide": 124,
+        "neonNoPotion": 123,
+        "mega": 450,
+        "megaFly": 448.9,
+        "megaRide": 448,
+        "megaNoPotion": 448
       },
-      "reviewedAt": "2026-11-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "velocirooster",
@@ -2006,19 +2014,20 @@
       "confidence": "Medium",
       "notes": "Revalidated on 2026-05-09 against the live Adopt Me Values feed so this benchmark anchor matches the public tracker lanes used by the calculator.",
       "values": {
-        "default": 10,
-        "fly": 9.45,
-        "ride": 9.4,
-        "noPotion": 9,
-        "neon": 40,
-        "neonFly": 39,
-        "neonRide": 39,
-        "neonNoPotion": 38,
-        "mega": 166,
-        "megaFly": 164.85,
-        "megaRide": 164,
-        "megaNoPotion": 163
-      }
+        "default": 3,
+        "fly": 2.6,
+        "ride": 2.55,
+        "noPotion": 2.25,
+        "neon": 12,
+        "neonFly": 11,
+        "neonRide": 11,
+        "neonNoPotion": 10,
+        "mega": 50,
+        "megaFly": 48.9,
+        "megaRide": 48,
+        "megaNoPotion": 47
+      },
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "mermicorn",
@@ -2054,20 +2063,20 @@
       "confidence": "Medium",
       "notes": "Reviewed November 12, 2026 using Adopt Me Values; the noPotion reference matches Elvebredd. Other variant lanes follow Adopt Me Values. Values can change.",
       "values": {
-        "default": 45,
-        "fly": 44.25,
-        "ride": 44.25,
-        "noPotion": 44,
-        "neon": 144,
-        "neonFly": 143,
-        "neonRide": 143,
-        "neonNoPotion": 142,
-        "mega": 550,
-        "megaFly": 548.9,
-        "megaRide": 548,
-        "megaNoPotion": 580
+        "default": 29,
+        "fly": 28,
+        "ride": 28,
+        "noPotion": 27.5,
+        "neon": 108,
+        "neonFly": 107,
+        "neonRide": 107,
+        "neonNoPotion": 106,
+        "mega": 450,
+        "megaFly": 448.9,
+        "megaRide": 448,
+        "megaNoPotion": 480
       },
-      "reviewedAt": "2026-11-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "sugar-glider",
@@ -2079,20 +2088,20 @@
       "confidence": "Medium",
       "notes": "Compare the same potion and Neon status on both sides of the trade.",
       "values": {
-        "default": 36,
-        "fly": 35,
-        "ride": 35,
-        "noPotion": 34.5,
-        "neon": 103,
-        "neonFly": 102,
-        "neonRide": 102,
-        "neonNoPotion": 101,
-        "mega": 395,
-        "megaFly": 393.9,
-        "megaRide": 393,
-        "megaNoPotion": 400
+        "default": 42.5,
+        "fly": 41.5,
+        "ride": 41.5,
+        "noPotion": 41,
+        "neon": 110,
+        "neonFly": 109,
+        "neonRide": 109,
+        "neonNoPotion": 108,
+        "mega": 410,
+        "megaFly": 408.9,
+        "megaRide": 408,
+        "megaNoPotion": 415
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "silverback-gorilla",
@@ -2108,16 +2117,16 @@
         "fly": 7.45,
         "ride": 7.4,
         "noPotion": 7,
-        "neon": 32,
-        "neonFly": 31,
-        "neonRide": 31,
-        "neonNoPotion": 30,
-        "mega": 130,
-        "megaFly": 128.9,
-        "megaRide": 128,
-        "megaNoPotion": 127
+        "neon": 31,
+        "neonFly": 30,
+        "neonRide": 30,
+        "neonNoPotion": 29,
+        "mega": 122,
+        "megaFly": 120.9,
+        "megaRide": 120,
+        "megaNoPotion": 119
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "winged-tiger",
@@ -2129,20 +2138,20 @@
       "confidence": "Medium",
       "notes": "Compare the same potion and Neon status on both sides of the trade.",
       "values": {
-        "default": 14,
-        "fly": 13.45,
-        "ride": 13.35,
-        "noPotion": 13,
-        "neon": 55,
-        "neonFly": 54,
-        "neonRide": 54,
-        "neonNoPotion": 53,
-        "mega": 218,
-        "megaFly": 216.9,
-        "megaRide": 216,
-        "megaNoPotion": 223
+        "default": 13.5,
+        "fly": 12.95,
+        "ride": 12.85,
+        "noPotion": 12.5,
+        "neon": 53,
+        "neonFly": 52,
+        "neonRide": 52,
+        "neonNoPotion": 51,
+        "mega": 212,
+        "megaFly": 210.9,
+        "megaRide": 210,
+        "megaNoPotion": 217
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "frostbite-bear",
@@ -2154,20 +2163,20 @@
       "confidence": "Medium",
       "notes": "Reviewed November 12, 2026 using Adopt Me Values; the noPotion reference matches Elvebredd. Other variant lanes follow Adopt Me Values. Values can change.",
       "values": {
-        "default": 34,
-        "fly": 33,
-        "ride": 33,
-        "noPotion": 32.5,
-        "neon": 115,
-        "neonFly": 114,
-        "neonRide": 114,
-        "neonNoPotion": 113,
-        "mega": 400,
-        "megaFly": 398.9,
-        "megaRide": 398,
-        "megaNoPotion": 397
+        "default": 11.5,
+        "fly": 10.95,
+        "ride": 10.9,
+        "noPotion": 10.5,
+        "neon": 45,
+        "neonFly": 44,
+        "neonRide": 44,
+        "neonNoPotion": 43,
+        "mega": 180,
+        "megaFly": 178.9,
+        "megaRide": 178,
+        "megaNoPotion": 177
       },
-      "reviewedAt": "2026-11-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "siamese-cat",
@@ -2179,20 +2188,20 @@
       "confidence": "Medium",
       "notes": "Compare the same potion and Neon status on both sides of the trade.",
       "values": {
-        "default": 27.5,
-        "fly": 26.5,
-        "ride": 26.25,
-        "noPotion": 25.5,
-        "neon": 65,
-        "neonFly": 64,
-        "neonRide": 64,
-        "neonNoPotion": 63,
-        "mega": 184,
-        "megaFly": 182.9,
-        "megaRide": 182,
-        "megaNoPotion": 181
+        "default": 29,
+        "fly": 28,
+        "ride": 27.75,
+        "noPotion": 27,
+        "neon": 66,
+        "neonFly": 65,
+        "neonRide": 65,
+        "neonNoPotion": 64,
+        "mega": 190,
+        "megaFly": 188.9,
+        "megaRide": 188,
+        "megaNoPotion": 187
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "dragonfruit-fox-pet",
@@ -2231,18 +2240,18 @@
       "values": {
         "default": 10,
         "fly": 9.45,
-        "ride": 9.4,
+        "ride": 9.35,
         "noPotion": 9,
-        "neon": 39,
-        "neonFly": 38,
-        "neonRide": 38,
-        "neonNoPotion": 37,
-        "mega": 158,
-        "megaFly": 156.9,
-        "megaRide": 156,
-        "megaNoPotion": 161
+        "neon": 36,
+        "neonFly": 35,
+        "neonRide": 35,
+        "neonNoPotion": 34,
+        "mega": 142,
+        "megaFly": 140.9,
+        "megaRide": 140,
+        "megaNoPotion": 145
       },
-      "reviewedAt": "2026-11-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "lion-cub",
@@ -2267,7 +2276,7 @@
         "megaRide": 132,
         "megaNoPotion": 132
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "shark-puppy",
@@ -2279,19 +2288,20 @@
       "confidence": "Medium",
       "notes": "Revalidated on 2026-05-09 against the live Adopt Me Values feed so this benchmark anchor matches the public tracker lanes used by the calculator.",
       "values": {
-        "default": 11,
-        "fly": 10.45,
-        "ride": 10.4,
-        "noPotion": 10,
-        "neon": 44,
-        "neonFly": 43,
-        "neonRide": 43,
-        "neonNoPotion": 42,
-        "mega": 180,
-        "megaFly": 178.85,
-        "megaRide": 178,
-        "megaNoPotion": 185
-      }
+        "default": 14,
+        "fly": 13.45,
+        "ride": 13.35,
+        "noPotion": 13,
+        "neon": 48,
+        "neonFly": 47,
+        "neonRide": 47,
+        "neonNoPotion": 46,
+        "mega": 164,
+        "megaFly": 162.9,
+        "megaRide": 162,
+        "megaNoPotion": 169
+      },
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "irish-water-spaniel",
@@ -2378,10 +2388,10 @@
       "confidence": "Medium",
       "notes": "Compare the same potion and Neon status on both sides of the trade.",
       "values": {
-        "default": 12.5,
-        "fly": 11.95,
-        "ride": 11.9,
-        "noPotion": 11.5,
+        "default": 13,
+        "fly": 12.45,
+        "ride": 12.4,
+        "noPotion": 12,
         "neon": 41,
         "neonFly": 40,
         "neonRide": 40,
@@ -2391,7 +2401,7 @@
         "megaRide": 160,
         "megaNoPotion": 160
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "sheeeeep",
@@ -2403,19 +2413,20 @@
       "confidence": "Medium",
       "notes": "Revalidated on 2026-05-09 against the live Adopt Me Values feed so this benchmark anchor matches the public tracker lanes used by the calculator.",
       "values": {
-        "default": 6.75,
-        "fly": 6.35,
-        "ride": 6.3,
-        "noPotion": 6,
-        "neon": 27,
-        "neonFly": 26,
-        "neonRide": 26,
-        "neonNoPotion": 25,
-        "mega": 113,
-        "megaFly": 111.85,
-        "megaRide": 111,
-        "megaNoPotion": 113
-      }
+        "default": 6.5,
+        "fly": 6.1,
+        "ride": 6.05,
+        "noPotion": 5.75,
+        "neon": 26,
+        "neonFly": 25,
+        "neonRide": 25,
+        "neonNoPotion": 24,
+        "mega": 108,
+        "megaFly": 106.9,
+        "megaRide": 106,
+        "megaNoPotion": 108
+      },
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "owlbear",
@@ -2427,20 +2438,20 @@
       "confidence": "Medium",
       "notes": "Compare the same potion and Neon status on both sides of the trade.",
       "values": {
-        "default": 6.25,
-        "fly": 5.7,
-        "ride": 5.65,
-        "noPotion": 5.25,
-        "neon": 24,
-        "neonFly": 23,
-        "neonRide": 23,
-        "neonNoPotion": 22,
-        "mega": 100,
-        "megaFly": 98.9,
-        "megaRide": 98,
-        "megaNoPotion": 97
+        "default": 5.5,
+        "fly": 5.1,
+        "ride": 5.05,
+        "noPotion": 4.75,
+        "neon": 22,
+        "neonFly": 21,
+        "neonRide": 21,
+        "neonNoPotion": 20,
+        "mega": 90,
+        "megaFly": 88.9,
+        "megaRide": 88,
+        "megaNoPotion": 87
       },
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-20"
     },
     {
       "slug": "papa-moose",
@@ -2500,19 +2511,20 @@
       "confidence": "Medium",
       "notes": "Revalidated on 2026-05-09 against the live Adopt Me Values feed so this benchmark anchor matches the public tracker lanes used by the calculator.",
       "values": {
-        "default": 6.5,
-        "fly": 5.35,
-        "ride": 5.25,
-        "noPotion": 5,
-        "neon": 22.5,
-        "neonFly": 21.5,
-        "neonRide": 21.5,
-        "neonNoPotion": 21,
-        "mega": 90,
-        "megaFly": 88.85,
-        "megaRide": 88,
-        "megaNoPotion": 95
-      }
+        "default": 7,
+        "fly": 5.9,
+        "ride": 5.75,
+        "noPotion": 5.5,
+        "neon": 25,
+        "neonFly": 24,
+        "neonRide": 24,
+        "neonNoPotion": 23.5,
+        "mega": 100,
+        "megaFly": 98.9,
+        "megaRide": 98,
+        "megaNoPotion": 105
+      },
+      "reviewedAt": "2026-12-20"
     }
   ]
 }

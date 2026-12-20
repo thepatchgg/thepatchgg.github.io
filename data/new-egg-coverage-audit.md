@@ -1,6 +1,6 @@
 # New Egg Coverage Audit
 
-- Date: 2026-12-12
+- Date: 2026-12-20
 - Main egg records: 42
 - Verified egg records: 42
 - Shared egg IDs: 42

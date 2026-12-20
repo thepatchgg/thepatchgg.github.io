@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-20",
   "source": "Curated Adopt Me Wiki pet-origin overrides from the main Pets index and select pet pages.",
   "pets": [
     {
@@ -8504,6 +8504,90 @@
           "petRarity": "Ultra-Rare",
           "status": "release",
           "released": "Dec 5, 2026"
+        }
+      ]
+    },
+    {
+      "slug": "gingerbread-friend",
+      "sources": [
+        {
+          "sourceName": "The Bakery",
+          "sourceType": "Christmas event",
+          "notes": "Available for 32,000 Gingerbread at the Bakery.",
+          "petRarity": "Rare",
+          "status": "release",
+          "released": "Dec 18, 2026",
+          "cost": "32,000 Gingerbread"
+        }
+      ]
+    },
+    {
+      "slug": "lebkuchilla",
+      "sources": [
+        {
+          "sourceName": "The Bakery",
+          "sourceType": "Christmas event",
+          "notes": "Available for 99 Robux at the Bakery.",
+          "petRarity": "Ultra-Rare",
+          "status": "release",
+          "released": "Dec 18, 2026",
+          "cost": "99 Robux"
+        }
+      ]
+    },
+    {
+      "slug": "snowy-bear",
+      "sources": [
+        {
+          "sourceName": "Snow Globe Box",
+          "sourceType": "Christmas event",
+          "notes": "70% chance per Snow Globe Box. Each box costs 15,000 Gingerbread.",
+          "petRarity": "Uncommon",
+          "status": "release",
+          "released": "Dec 18, 2026",
+          "cost": "15,000 Gingerbread per box"
+        }
+      ]
+    },
+    {
+      "slug": "snowy-walrus",
+      "sources": [
+        {
+          "sourceName": "Snow Globe Box",
+          "sourceType": "Christmas event",
+          "notes": "24% chance per Snow Globe Box. Each box costs 15,000 Gingerbread.",
+          "petRarity": "Ultra-Rare",
+          "status": "release",
+          "released": "Dec 18, 2026",
+          "cost": "15,000 Gingerbread per box"
+        }
+      ]
+    },
+    {
+      "slug": "snowy-cookie",
+      "sources": [
+        {
+          "sourceName": "Snow Globe Box",
+          "sourceType": "Christmas event",
+          "notes": "5% chance per Snow Globe Box. Each box costs 15,000 Gingerbread.",
+          "petRarity": "Legendary",
+          "status": "release",
+          "released": "Dec 18, 2026",
+          "cost": "15,000 Gingerbread per box"
+        }
+      ]
+    },
+    {
+      "slug": "snowy-fox",
+      "sources": [
+        {
+          "sourceName": "Snow Globe Box",
+          "sourceType": "Christmas event",
+          "notes": "1% chance per Snow Globe Box. Each box costs 15,000 Gingerbread.",
+          "petRarity": "Legendary",
+          "status": "release",
+          "released": "Dec 18, 2026",
+          "cost": "15,000 Gingerbread per box"
         }
       ]
     }

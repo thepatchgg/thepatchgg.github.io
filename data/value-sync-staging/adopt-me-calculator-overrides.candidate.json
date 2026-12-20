@@ -1,7 +1,7 @@
 {
-    "updatedAt":  "2026-12-12",
+    "updatedAt":  "2026-12-20",
     "notes":  "Bulk calculator override audit generated from the public Adopt Me Values values index source, with manual resolutions for edge-case pets. Benchmark pets remain on The Patch\u0027s shared benchmark layer.",
-    "trackerMatchedCount":  714,
+    "trackerMatchedCount":  720,
     "manualResolvedCount":  5,
     "remainingUnmatchedCount":  0,
     "pets":  [
@@ -210,22 +210,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  2.5,
-                                                    "fly":  2.9,
-                                                    "ride":  2.85,
-                                                    "flyRide":  3.35
+                                                    "noPotion":  2,
+                                                    "fly":  2.4,
+                                                    "ride":  2.35,
+                                                    "flyRide":  2.85
                                                 },
                                     "neon":  {
-                                                 "noPotion":  11,
-                                                 "fly":  12,
-                                                 "ride":  12,
-                                                 "flyRide":  13
+                                                 "noPotion":  9,
+                                                 "fly":  10,
+                                                 "ride":  10,
+                                                 "flyRide":  11
                                              },
                                     "mega":  {
-                                                 "noPotion":  51,
-                                                 "fly":  52.9,
-                                                 "ride":  52,
-                                                 "flyRide":  54
+                                                 "noPotion":  43,
+                                                 "fly":  44.9,
+                                                 "ride":  44,
+                                                 "flyRide":  46
                                              }
                                 }
                  },
@@ -406,22 +406,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  103,
-                                                    "fly":  104,
-                                                    "ride":  104,
-                                                    "flyRide":  105
+                                                    "noPotion":  94,
+                                                    "fly":  95,
+                                                    "ride":  95,
+                                                    "flyRide":  96
                                                 },
                                     "neon":  {
-                                                 "noPotion":  423,
-                                                 "fly":  424,
-                                                 "ride":  424,
-                                                 "flyRide":  425
+                                                 "noPotion":  390,
+                                                 "fly":  391,
+                                                 "ride":  391,
+                                                 "flyRide":  392
                                              },
                                     "mega":  {
-                                                 "noPotion":  1717,
-                                                 "fly":  1718.9,
-                                                 "ride":  1718,
-                                                 "flyRide":  1720
+                                                 "noPotion":  1583,
+                                                 "fly":  1584.9,
+                                                 "ride":  1584,
+                                                 "flyRide":  1586
                                              }
                                 }
                  },
@@ -686,22 +686,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  3.25,
-                                                    "fly":  3.65,
-                                                    "ride":  3.6,
-                                                    "flyRide":  4.1
+                                                    "noPotion":  3,
+                                                    "fly":  3.4,
+                                                    "ride":  3.35,
+                                                    "flyRide":  3.85
                                                 },
                                     "neon":  {
-                                                 "noPotion":  13.75,
-                                                 "fly":  14.7,
-                                                 "ride":  14.7,
-                                                 "flyRide":  15.5
+                                                 "noPotion":  13.25,
+                                                 "fly":  14.2,
+                                                 "ride":  14.2,
+                                                 "flyRide":  15
                                              },
                                     "mega":  {
-                                                 "noPotion":  59,
-                                                 "fly":  60.9,
-                                                 "ride":  60,
-                                                 "flyRide":  62
+                                                 "noPotion":  57,
+                                                 "fly":  58.9,
+                                                 "ride":  58,
+                                                 "flyRide":  60
                                              }
                                 }
                  },
@@ -854,22 +854,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  4.75,
-                                                    "fly":  5.1,
-                                                    "ride":  5.05,
-                                                    "flyRide":  5.5
+                                                    "noPotion":  4.25,
+                                                    "fly":  4.6,
+                                                    "ride":  4.55,
+                                                    "flyRide":  5
                                                 },
                                     "neon":  {
-                                                 "noPotion":  20.25,
-                                                 "fly":  21.2,
-                                                 "ride":  21.2,
-                                                 "flyRide":  22
+                                                 "noPotion":  18.25,
+                                                 "fly":  19.2,
+                                                 "ride":  19.2,
+                                                 "flyRide":  20
                                              },
                                     "mega":  {
-                                                 "noPotion":  87,
-                                                 "fly":  88.9,
-                                                 "ride":  88,
-                                                 "flyRide":  90
+                                                 "noPotion":  79,
+                                                 "fly":  80.9,
+                                                 "ride":  80,
+                                                 "flyRide":  82
                                              }
                                 }
                  },
@@ -1106,22 +1106,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  5,
-                                                    "fly":  5.35,
-                                                    "ride":  5.3,
-                                                    "flyRide":  5.75
+                                                    "noPotion":  3.25,
+                                                    "fly":  3.6,
+                                                    "ride":  3.55,
+                                                    "flyRide":  4
                                                 },
                                     "neon":  {
-                                                 "noPotion":  21.25,
-                                                 "fly":  22.2,
-                                                 "ride":  22.2,
-                                                 "flyRide":  23
+                                                 "noPotion":  14.25,
+                                                 "fly":  15.2,
+                                                 "ride":  15.2,
+                                                 "flyRide":  16
                                              },
                                     "mega":  {
-                                                 "noPotion":  93,
-                                                 "fly":  94.9,
-                                                 "ride":  94,
-                                                 "flyRide":  96
+                                                 "noPotion":  63,
+                                                 "fly":  64.9,
+                                                 "ride":  64,
+                                                 "flyRide":  66
                                              }
                                 }
                  },
@@ -2282,22 +2282,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  0.18,
-                                                    "fly":  0.48,
-                                                    "ride":  0.48,
-                                                    "flyRide":  0.88
+                                                    "noPotion":  0.17,
+                                                    "fly":  0.47,
+                                                    "ride":  0.47,
+                                                    "flyRide":  0.87
                                                 },
                                     "neon":  {
-                                                 "noPotion":  0.85,
-                                                 "fly":  1.1,
-                                                 "ride":  1.1,
-                                                 "flyRide":  1.9
+                                                 "noPotion":  0.8,
+                                                 "fly":  1.05,
+                                                 "ride":  1.05,
+                                                 "flyRide":  1.85
                                              },
                                     "mega":  {
-                                                 "noPotion":  4.25,
-                                                 "fly":  6.15,
-                                                 "ride":  5.25,
-                                                 "flyRide":  7.25
+                                                 "noPotion":  3.75,
+                                                 "fly":  5.65,
+                                                 "ride":  4.75,
+                                                 "flyRide":  6.75
                                              }
                                 }
                  },
@@ -3374,22 +3374,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  1.7,
-                                                    "fly":  1.95,
-                                                    "ride":  1.95,
-                                                    "flyRide":  2.25
+                                                    "noPotion":  1.6,
+                                                    "fly":  1.85,
+                                                    "ride":  1.85,
+                                                    "flyRide":  2.15
                                                 },
                                     "neon":  {
-                                                 "noPotion":  8.25,
-                                                 "fly":  8.8,
-                                                 "ride":  8.8,
-                                                 "flyRide":  9.35
+                                                 "noPotion":  7.75,
+                                                 "fly":  8.3,
+                                                 "ride":  8.3,
+                                                 "flyRide":  8.85
                                              },
                                     "mega":  {
-                                                 "noPotion":  35.4,
-                                                 "fly":  37.3,
-                                                 "ride":  36.4,
-                                                 "flyRide":  38.4
+                                                 "noPotion":  33.4,
+                                                 "fly":  35.3,
+                                                 "ride":  34.4,
+                                                 "flyRide":  36.4
                                              }
                                 }
                  },
@@ -3430,22 +3430,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  3,
-                                                    "fly":  3.35,
-                                                    "ride":  3.3,
-                                                    "flyRide":  3.75
+                                                    "noPotion":  4,
+                                                    "fly":  4.35,
+                                                    "ride":  4.3,
+                                                    "flyRide":  4.75
                                                 },
                                     "neon":  {
-                                                 "noPotion":  13,
-                                                 "fly":  14,
-                                                 "ride":  14,
-                                                 "flyRide":  15
+                                                 "noPotion":  14,
+                                                 "fly":  15,
+                                                 "ride":  15,
+                                                 "flyRide":  16
                                              },
                                     "mega":  {
-                                                 "noPotion":  59,
-                                                 "fly":  60.9,
-                                                 "ride":  60,
-                                                 "flyRide":  62
+                                                 "noPotion":  63,
+                                                 "fly":  64.9,
+                                                 "ride":  64,
+                                                 "flyRide":  66
                                              }
                                 }
                  },
@@ -3470,10 +3470,10 @@
                                                  "flyRide":  1.9
                                              },
                                     "mega":  {
-                                                 "noPotion":  4.25,
-                                                 "fly":  6.15,
-                                                 "ride":  5.25,
-                                                 "flyRide":  7.25
+                                                 "noPotion":  4,
+                                                 "fly":  5.9,
+                                                 "ride":  5,
+                                                 "flyRide":  7
                                              }
                                 }
                  },
@@ -4186,22 +4186,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  1.25,
-                                                    "fly":  1.55,
-                                                    "ride":  1.55,
-                                                    "flyRide":  1.95
+                                                    "noPotion":  1,
+                                                    "fly":  1.3,
+                                                    "ride":  1.3,
+                                                    "flyRide":  1.7
                                                 },
                                     "neon":  {
-                                                 "noPotion":  6.25,
-                                                 "fly":  7.2,
-                                                 "ride":  7.2,
-                                                 "flyRide":  8
+                                                 "noPotion":  5.25,
+                                                 "fly":  6.2,
+                                                 "ride":  6.2,
+                                                 "flyRide":  7
                                              },
                                     "mega":  {
-                                                 "noPotion":  31,
-                                                 "fly":  32.9,
-                                                 "ride":  32,
-                                                 "flyRide":  34
+                                                 "noPotion":  27,
+                                                 "fly":  28.9,
+                                                 "ride":  28,
+                                                 "flyRide":  30
                                              }
                                 }
                  },
@@ -4298,22 +4298,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  4.75,
-                                                    "fly":  5.1,
-                                                    "ride":  5.05,
-                                                    "flyRide":  5.5
+                                                    "noPotion":  4.5,
+                                                    "fly":  4.85,
+                                                    "ride":  4.8,
+                                                    "flyRide":  5.25
                                                 },
                                     "neon":  {
-                                                 "noPotion":  20.25,
-                                                 "fly":  21.2,
-                                                 "ride":  21.2,
-                                                 "flyRide":  22
+                                                 "noPotion":  19.25,
+                                                 "fly":  20.2,
+                                                 "ride":  20.2,
+                                                 "flyRide":  21
                                              },
                                     "mega":  {
-                                                 "noPotion":  89,
-                                                 "fly":  90.9,
-                                                 "ride":  90,
-                                                 "flyRide":  92
+                                                 "noPotion":  85,
+                                                 "fly":  86.9,
+                                                 "ride":  86,
+                                                 "flyRide":  88
                                              }
                                 }
                  },
@@ -4326,22 +4326,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  7,
-                                                    "fly":  7.45,
-                                                    "ride":  7.4,
-                                                    "flyRide":  8
+                                                    "noPotion":  7.25,
+                                                    "fly":  7.7,
+                                                    "ride":  7.65,
+                                                    "flyRide":  8.25
                                                 },
                                     "neon":  {
-                                                 "noPotion":  30.25,
-                                                 "fly":  31.2,
-                                                 "ride":  31.2,
-                                                 "flyRide":  32
+                                                 "noPotion":  31.25,
+                                                 "fly":  32.2,
+                                                 "ride":  32.2,
+                                                 "flyRide":  33
                                              },
                                     "mega":  {
-                                                 "noPotion":  129,
-                                                 "fly":  130.9,
-                                                 "ride":  130,
-                                                 "flyRide":  132
+                                                 "noPotion":  133,
+                                                 "fly":  134.9,
+                                                 "ride":  134,
+                                                 "flyRide":  136
                                              }
                                 }
                  },
@@ -4466,22 +4466,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  1.85,
-                                                    "fly":  2.15,
-                                                    "ride":  2.15,
-                                                    "flyRide":  2.55
+                                                    "noPotion":  2,
+                                                    "fly":  2.3,
+                                                    "ride":  2.3,
+                                                    "flyRide":  2.7
                                                 },
                                     "neon":  {
-                                                 "noPotion":  8.75,
-                                                 "fly":  9.7,
-                                                 "ride":  9.7,
-                                                 "flyRide":  10.5
+                                                 "noPotion":  9.75,
+                                                 "fly":  10.7,
+                                                 "ride":  10.7,
+                                                 "flyRide":  11.5
                                              },
                                     "mega":  {
-                                                 "noPotion":  41,
-                                                 "fly":  42.9,
-                                                 "ride":  42,
-                                                 "flyRide":  44
+                                                 "noPotion":  45,
+                                                 "fly":  46.9,
+                                                 "ride":  46,
+                                                 "flyRide":  48
                                              }
                                 }
                  },
@@ -5558,22 +5558,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  0.08,
-                                                    "fly":  0.28,
-                                                    "ride":  0.28,
-                                                    "flyRide":  0.53
+                                                    "noPotion":  0.06,
+                                                    "fly":  0.26,
+                                                    "ride":  0.26,
+                                                    "flyRide":  0.51
                                                 },
                                     "neon":  {
-                                                 "noPotion":  0.6,
-                                                 "fly":  0.88,
-                                                 "ride":  0.88,
-                                                 "flyRide":  1.15
+                                                 "noPotion":  0.35,
+                                                 "fly":  0.63,
+                                                 "ride":  0.63,
+                                                 "flyRide":  0.9
                                              },
                                     "mega":  {
-                                                 "noPotion":  2.6,
-                                                 "fly":  3.43,
-                                                 "ride":  3.43,
-                                                 "flyRide":  4.25
+                                                 "noPotion":  1.5,
+                                                 "fly":  2.25,
+                                                 "ride":  2.25,
+                                                 "flyRide":  3
                                              }
                                 }
                  },
@@ -5586,22 +5586,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  5.5,
-                                                    "fly":  5.85,
-                                                    "ride":  5.8,
-                                                    "flyRide":  6.25
+                                                    "noPotion":  5.75,
+                                                    "fly":  6.2,
+                                                    "ride":  6.15,
+                                                    "flyRide":  6.75
                                                 },
                                     "neon":  {
-                                                 "noPotion":  23.25,
-                                                 "fly":  24.2,
-                                                 "ride":  24.2,
-                                                 "flyRide":  25
+                                                 "noPotion":  24.25,
+                                                 "fly":  25.2,
+                                                 "ride":  25.2,
+                                                 "flyRide":  26
                                              },
                                     "mega":  {
-                                                 "noPotion":  101,
-                                                 "fly":  102.9,
-                                                 "ride":  102,
-                                                 "flyRide":  104
+                                                 "noPotion":  103,
+                                                 "fly":  104.9,
+                                                 "ride":  104,
+                                                 "flyRide":  106
                                              }
                                 }
                  },
@@ -5894,22 +5894,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  2.15,
-                                                    "fly":  2.5,
-                                                    "ride":  2.45,
-                                                    "flyRide":  2.9
+                                                    "noPotion":  1.75,
+                                                    "fly":  2.1,
+                                                    "ride":  2.05,
+                                                    "flyRide":  2.5
                                                 },
                                     "neon":  {
-                                                 "noPotion":  9.5,
-                                                 "fly":  10.5,
-                                                 "ride":  10.5,
-                                                 "flyRide":  11.5
+                                                 "noPotion":  8,
+                                                 "fly":  9,
+                                                 "ride":  9,
+                                                 "flyRide":  10
                                              },
                                     "mega":  {
-                                                 "noPotion":  45,
-                                                 "fly":  46.9,
-                                                 "ride":  46,
-                                                 "flyRide":  48
+                                                 "noPotion":  39,
+                                                 "fly":  40.9,
+                                                 "ride":  40,
+                                                 "flyRide":  42
                                              }
                                 }
                  },
@@ -6202,22 +6202,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  2.15,
-                                                    "fly":  2.45,
-                                                    "ride":  2.45,
-                                                    "flyRide":  2.85
+                                                    "noPotion":  2,
+                                                    "fly":  2.3,
+                                                    "ride":  2.3,
+                                                    "flyRide":  2.7
                                                 },
                                     "neon":  {
-                                                 "noPotion":  9.75,
-                                                 "fly":  10.7,
-                                                 "ride":  10.7,
-                                                 "flyRide":  11.5
+                                                 "noPotion":  9.25,
+                                                 "fly":  10.2,
+                                                 "ride":  10.2,
+                                                 "flyRide":  11
                                              },
                                     "mega":  {
-                                                 "noPotion":  45,
-                                                 "fly":  46.9,
-                                                 "ride":  46,
-                                                 "flyRide":  48
+                                                 "noPotion":  43,
+                                                 "fly":  44.9,
+                                                 "ride":  44,
+                                                 "flyRide":  46
                                              }
                                 }
                  },
@@ -6706,10 +6706,10 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  9.25,
-                                                    "fly":  9.6,
-                                                    "ride":  9.55,
-                                                    "flyRide":  10
+                                                    "noPotion":  9,
+                                                    "fly":  9.35,
+                                                    "ride":  9.3,
+                                                    "flyRide":  9.75
                                                 },
                                     "neon":  {
                                                  "noPotion":  38.5,
@@ -6922,6 +6922,34 @@
                                 }
                  },
                  {
+                     "slug":  "gingerbread-friend",
+                     "name":  "Gingerbread Friend",
+                     "rarity":  "r",
+                     "image":  "/assets/pets/gingerbread-friend.png",
+                     "sourceUrl":  "https://adoptmevalues.app/values/gingerbread-friend",
+                     "sourceType":  "tracker",
+                     "values":  {
+                                    "default":  {
+                                                    "noPotion":  0.04,
+                                                    "fly":  0.24,
+                                                    "ride":  0.24,
+                                                    "flyRide":  0.49
+                                                },
+                                    "neon":  {
+                                                 "noPotion":  0.3,
+                                                 "fly":  0.58,
+                                                 "ride":  0.58,
+                                                 "flyRide":  0.85
+                                             },
+                                    "mega":  {
+                                                 "noPotion":  1.3,
+                                                 "fly":  2.05,
+                                                 "ride":  2.05,
+                                                 "flyRide":  2.8
+                                             }
+                                }
+                 },
+                 {
                      "slug":  "gingerbread-hare",
                      "name":  "Gingerbread Hare",
                      "rarity":  "ur",
@@ -7042,22 +7070,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  5,
-                                                    "fly":  5.35,
-                                                    "ride":  5.3,
-                                                    "flyRide":  5.75
+                                                    "noPotion":  4.75,
+                                                    "fly":  5.1,
+                                                    "ride":  5.05,
+                                                    "flyRide":  5.5
                                                 },
                                     "neon":  {
-                                                 "noPotion":  21,
-                                                 "fly":  22,
-                                                 "ride":  22,
-                                                 "flyRide":  23
+                                                 "noPotion":  20,
+                                                 "fly":  21,
+                                                 "ride":  21,
+                                                 "flyRide":  22
                                              },
                                     "mega":  {
-                                                 "noPotion":  91,
-                                                 "fly":  92.9,
-                                                 "ride":  92,
-                                                 "flyRide":  94
+                                                 "noPotion":  87,
+                                                 "fly":  88.9,
+                                                 "ride":  88,
+                                                 "flyRide":  90
                                              }
                                 }
                  },
@@ -7882,22 +7910,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  20.5,
-                                                    "fly":  21,
-                                                    "ride":  21,
-                                                    "flyRide":  22
+                                                    "noPotion":  14,
+                                                    "fly":  14.5,
+                                                    "ride":  14.5,
+                                                    "flyRide":  15.5
                                                 },
                                     "neon":  {
-                                                 "noPotion":  57,
-                                                 "fly":  58,
-                                                 "ride":  58,
-                                                 "flyRide":  59
+                                                 "noPotion":  43,
+                                                 "fly":  44,
+                                                 "ride":  44,
+                                                 "flyRide":  45
                                              },
                                     "mega":  {
-                                                 "noPotion":  238,
-                                                 "fly":  228.9,
-                                                 "ride":  228,
-                                                 "flyRide":  230
+                                                 "noPotion":  188,
+                                                 "fly":  178.9,
+                                                 "ride":  178,
+                                                 "flyRide":  180
                                              }
                                 }
                  },
@@ -8022,22 +8050,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  0.11,
-                                                    "fly":  0.31,
-                                                    "ride":  0.31,
-                                                    "flyRide":  0.56
+                                                    "noPotion":  0.08,
+                                                    "fly":  0.28,
+                                                    "ride":  0.28,
+                                                    "flyRide":  0.53
                                                 },
                                     "neon":  {
-                                                 "noPotion":  0.8,
-                                                 "fly":  1.08,
-                                                 "ride":  1.08,
-                                                 "flyRide":  1.35
+                                                 "noPotion":  0.6,
+                                                 "fly":  0.88,
+                                                 "ride":  0.88,
+                                                 "flyRide":  1.15
                                              },
                                     "mega":  {
-                                                 "noPotion":  3.4,
-                                                 "fly":  4.33,
-                                                 "ride":  4.33,
-                                                 "flyRide":  5.25
+                                                 "noPotion":  2.6,
+                                                 "fly":  3.43,
+                                                 "ride":  3.43,
+                                                 "flyRide":  4.25
                                              }
                                 }
                  },
@@ -8078,22 +8106,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  2.25,
-                                                    "fly":  2.6,
-                                                    "ride":  2.55,
-                                                    "flyRide":  3
+                                                    "noPotion":  1.85,
+                                                    "fly":  2.2,
+                                                    "ride":  2.15,
+                                                    "flyRide":  2.6
                                                 },
                                     "neon":  {
-                                                 "noPotion":  10,
-                                                 "fly":  11,
-                                                 "ride":  11,
-                                                 "flyRide":  12
+                                                 "noPotion":  8.5,
+                                                 "fly":  9.5,
+                                                 "ride":  9.5,
+                                                 "flyRide":  10.5
                                              },
                                     "mega":  {
-                                                 "noPotion":  47,
-                                                 "fly":  48.9,
-                                                 "ride":  48,
-                                                 "flyRide":  50
+                                                 "noPotion":  41,
+                                                 "fly":  42.9,
+                                                 "ride":  42,
+                                                 "flyRide":  44
                                              }
                                 }
                  },
@@ -8358,22 +8386,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  4.25,
-                                                    "fly":  4.6,
-                                                    "ride":  4.55,
-                                                    "flyRide":  5
+                                                    "noPotion":  4,
+                                                    "fly":  4.35,
+                                                    "ride":  4.3,
+                                                    "flyRide":  4.75
                                                 },
                                     "neon":  {
-                                                 "noPotion":  18,
-                                                 "fly":  19,
-                                                 "ride":  19,
-                                                 "flyRide":  20
+                                                 "noPotion":  17,
+                                                 "fly":  18,
+                                                 "ride":  18,
+                                                 "flyRide":  19
                                              },
                                     "mega":  {
-                                                 "noPotion":  80,
-                                                 "fly":  81.9,
-                                                 "ride":  81,
-                                                 "flyRide":  83
+                                                 "noPotion":  75,
+                                                 "fly":  76.9,
+                                                 "ride":  76,
+                                                 "flyRide":  78
                                              }
                                 }
                  },
@@ -10198,6 +10226,34 @@
                                 }
                  },
                  {
+                     "slug":  "lebkuchilla",
+                     "name":  "Lebkuchilla",
+                     "rarity":  "ur",
+                     "image":  "/assets/pets/lebkuchilla.png",
+                     "sourceUrl":  "https://adoptmevalues.app/values/lebkuchilla",
+                     "sourceType":  "tracker",
+                     "values":  {
+                                    "default":  {
+                                                    "noPotion":  1,
+                                                    "fly":  1.25,
+                                                    "ride":  1.25,
+                                                    "flyRide":  1.55
+                                                },
+                                    "neon":  {
+                                                 "noPotion":  4.75,
+                                                 "fly":  5.3,
+                                                 "ride":  5.3,
+                                                 "flyRide":  5.85
+                                             },
+                                    "mega":  {
+                                                 "noPotion":  21.4,
+                                                 "fly":  23.3,
+                                                 "ride":  22.4,
+                                                 "flyRide":  24.4
+                                             }
+                                }
+                 },
+                 {
                      "slug":  "leopard-cat",
                      "name":  "Leopard Cat",
                      "rarity":  "r",
@@ -10990,22 +11046,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  5.75,
-                                                    "fly":  6.2,
-                                                    "ride":  6.15,
-                                                    "flyRide":  6.75
+                                                    "noPotion":  5.5,
+                                                    "fly":  5.95,
+                                                    "ride":  5.9,
+                                                    "flyRide":  6.5
                                                 },
                                     "neon":  {
-                                                 "noPotion":  25.25,
-                                                 "fly":  26.2,
-                                                 "ride":  26.2,
-                                                 "flyRide":  27
+                                                 "noPotion":  24.25,
+                                                 "fly":  25.2,
+                                                 "ride":  25.2,
+                                                 "flyRide":  26
                                              },
                                     "mega":  {
-                                                 "noPotion":  109,
-                                                 "fly":  110.9,
-                                                 "ride":  110,
-                                                 "flyRide":  112
+                                                 "noPotion":  105,
+                                                 "fly":  106.9,
+                                                 "ride":  106,
+                                                 "flyRide":  108
                                              }
                                 }
                  },
@@ -11886,10 +11942,10 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  12,
-                                                    "fly":  12.9,
-                                                    "ride":  12.5,
-                                                    "flyRide":  14
+                                                    "noPotion":  13,
+                                                    "fly":  13.9,
+                                                    "ride":  13.5,
+                                                    "flyRide":  15
                                                 },
                                     "neon":  {
                                                  "noPotion":  36.5,
@@ -11898,10 +11954,10 @@
                                                  "flyRide":  38
                                              },
                                     "mega":  {
-                                                 "noPotion":  99,
-                                                 "fly":  100.9,
-                                                 "ride":  100,
-                                                 "flyRide":  102
+                                                 "noPotion":  103,
+                                                 "fly":  104.9,
+                                                 "ride":  104,
+                                                 "flyRide":  106
                                              }
                                 }
                  },
@@ -13370,22 +13426,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  8.75,
-                                                    "fly":  9.1,
-                                                    "ride":  9.05,
-                                                    "flyRide":  9.5
+                                                    "noPotion":  8.5,
+                                                    "fly":  8.85,
+                                                    "ride":  8.8,
+                                                    "flyRide":  9.25
                                                 },
                                     "neon":  {
-                                                 "noPotion":  38,
-                                                 "fly":  37,
-                                                 "ride":  37,
-                                                 "flyRide":  38
+                                                 "noPotion":  37,
+                                                 "fly":  36,
+                                                 "ride":  36,
+                                                 "flyRide":  37
                                              },
                                     "mega":  {
-                                                 "noPotion":  169,
-                                                 "fly":  152.9,
-                                                 "ride":  152,
-                                                 "flyRide":  154
+                                                 "noPotion":  165,
+                                                 "fly":  148.9,
+                                                 "ride":  148,
+                                                 "flyRide":  150
                                              }
                                 }
                  },
@@ -13482,22 +13538,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  0.035,
-                                                    "fly":  0.23,
-                                                    "ride":  0.23,
-                                                    "flyRide":  0.485
+                                                    "noPotion":  0.02,
+                                                    "fly":  0.22,
+                                                    "ride":  0.22,
+                                                    "flyRide":  0.47
                                                 },
                                     "neon":  {
-                                                 "noPotion":  0.275,
-                                                 "fly":  0.55,
-                                                 "ride":  0.55,
-                                                 "flyRide":  0.825
+                                                 "noPotion":  0.15,
+                                                 "fly":  0.43,
+                                                 "ride":  0.43,
+                                                 "flyRide":  0.7
                                              },
                                     "mega":  {
-                                                 "noPotion":  1.2,
-                                                 "fly":  1.95,
-                                                 "ride":  1.95,
-                                                 "flyRide":  2.7
+                                                 "noPotion":  0.7,
+                                                 "fly":  1.45,
+                                                 "ride":  1.45,
+                                                 "flyRide":  2.2
                                              }
                                 }
                  },
@@ -13958,22 +14014,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  3.75,
-                                                    "fly":  4.1,
-                                                    "ride":  4.05,
-                                                    "flyRide":  4.5
+                                                    "noPotion":  3.5,
+                                                    "fly":  3.85,
+                                                    "ride":  3.8,
+                                                    "flyRide":  4.25
                                                 },
                                     "neon":  {
-                                                 "noPotion":  16,
-                                                 "fly":  17,
-                                                 "ride":  17,
-                                                 "flyRide":  18
+                                                 "noPotion":  15,
+                                                 "fly":  16,
+                                                 "ride":  16,
+                                                 "flyRide":  17
                                              },
                                     "mega":  {
-                                                 "noPotion":  74,
-                                                 "fly":  72.9,
-                                                 "ride":  72,
-                                                 "flyRide":  74
+                                                 "noPotion":  70,
+                                                 "fly":  68.9,
+                                                 "ride":  68,
+                                                 "flyRide":  70
                                              }
                                 }
                  },
@@ -14350,22 +14406,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  2.5,
-                                                    "fly":  2.8,
-                                                    "ride":  2.8,
-                                                    "flyRide":  3.2
+                                                    "noPotion":  2.75,
+                                                    "fly":  3.05,
+                                                    "ride":  3.05,
+                                                    "flyRide":  3.45
                                                 },
                                     "neon":  {
-                                                 "noPotion":  11.25,
-                                                 "fly":  12.2,
-                                                 "ride":  12.2,
-                                                 "flyRide":  13
+                                                 "noPotion":  12.25,
+                                                 "fly":  13.2,
+                                                 "ride":  13.2,
+                                                 "flyRide":  14
                                              },
                                     "mega":  {
-                                                 "noPotion":  51,
-                                                 "fly":  52.9,
-                                                 "ride":  52,
-                                                 "flyRide":  54
+                                                 "noPotion":  55,
+                                                 "fly":  56.9,
+                                                 "ride":  56,
+                                                 "flyRide":  58
                                              }
                                 }
                  },
@@ -14798,22 +14854,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  0.5,
-                                                    "fly":  0.8,
-                                                    "ride":  0.8,
-                                                    "flyRide":  1.2
+                                                    "noPotion":  0.14,
+                                                    "fly":  0.44,
+                                                    "ride":  0.44,
+                                                    "flyRide":  0.84
                                                 },
                                     "neon":  {
-                                                 "noPotion":  2.25,
-                                                 "fly":  2.7,
-                                                 "ride":  2.7,
-                                                 "flyRide":  3.5
+                                                 "noPotion":  0.65,
+                                                 "fly":  0.9,
+                                                 "ride":  0.9,
+                                                 "flyRide":  1.7
                                              },
                                     "mega":  {
-                                                 "noPotion":  10.65,
-                                                 "fly":  12.55,
-                                                 "ride":  11.65,
-                                                 "flyRide":  13.65
+                                                 "noPotion":  3,
+                                                 "fly":  4.9,
+                                                 "ride":  4,
+                                                 "flyRide":  6
                                              }
                                 }
                  },
@@ -14938,22 +14994,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  5,
-                                                    "fly":  5.35,
-                                                    "ride":  5.3,
-                                                    "flyRide":  5.75
+                                                    "noPotion":  5.5,
+                                                    "fly":  5.85,
+                                                    "ride":  5.8,
+                                                    "flyRide":  6.25
                                                 },
                                     "neon":  {
-                                                 "noPotion":  21.5,
-                                                 "fly":  22.25,
-                                                 "ride":  22.25,
-                                                 "flyRide":  23
+                                                 "noPotion":  23.5,
+                                                 "fly":  24.25,
+                                                 "ride":  24.25,
+                                                 "flyRide":  25
                                              },
                                     "mega":  {
-                                                 "noPotion":  93,
-                                                 "fly":  94.9,
-                                                 "ride":  94,
-                                                 "flyRide":  96
+                                                 "noPotion":  101,
+                                                 "fly":  102.9,
+                                                 "ride":  102,
+                                                 "flyRide":  104
                                              }
                                 }
                  },
@@ -15246,22 +15302,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  4,
-                                                    "fly":  4.35,
-                                                    "ride":  4.3,
-                                                    "flyRide":  4.75
+                                                    "noPotion":  4.25,
+                                                    "fly":  4.6,
+                                                    "ride":  4.55,
+                                                    "flyRide":  5
                                                 },
                                     "neon":  {
-                                                 "noPotion":  17.25,
-                                                 "fly":  18.2,
-                                                 "ride":  18.2,
-                                                 "flyRide":  19
+                                                 "noPotion":  18.25,
+                                                 "fly":  19.2,
+                                                 "ride":  19.2,
+                                                 "flyRide":  20
                                              },
                                     "mega":  {
-                                                 "noPotion":  75,
-                                                 "fly":  76.9,
-                                                 "ride":  76,
-                                                 "flyRide":  78
+                                                 "noPotion":  79,
+                                                 "fly":  80.9,
+                                                 "ride":  80,
+                                                 "flyRide":  82
                                              }
                                 }
                  },
@@ -15358,22 +15414,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  13,
-                                                    "fly":  13.45,
-                                                    "ride":  13.4,
-                                                    "flyRide":  14
+                                                    "noPotion":  10,
+                                                    "fly":  10.45,
+                                                    "ride":  10.4,
+                                                    "flyRide":  11
                                                 },
                                     "neon":  {
-                                                 "noPotion":  54,
-                                                 "fly":  55,
-                                                 "ride":  55,
-                                                 "flyRide":  56
+                                                 "noPotion":  41,
+                                                 "fly":  42,
+                                                 "ride":  42,
+                                                 "flyRide":  43
                                              },
                                     "mega":  {
-                                                 "noPotion":  233,
-                                                 "fly":  226.9,
-                                                 "ride":  226,
-                                                 "flyRide":  228
+                                                 "noPotion":  179,
+                                                 "fly":  172.9,
+                                                 "ride":  172,
+                                                 "flyRide":  174
                                              }
                                 }
                  },
@@ -15526,22 +15582,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  5.5,
-                                                    "fly":  5.95,
-                                                    "ride":  5.9,
-                                                    "flyRide":  6.5
+                                                    "noPotion":  6,
+                                                    "fly":  6.45,
+                                                    "ride":  6.4,
+                                                    "flyRide":  7
                                                 },
                                     "neon":  {
-                                                 "noPotion":  23.25,
-                                                 "fly":  24.2,
-                                                 "ride":  24.2,
-                                                 "flyRide":  25
+                                                 "noPotion":  25.25,
+                                                 "fly":  26.2,
+                                                 "ride":  26.2,
+                                                 "flyRide":  27
                                              },
                                     "mega":  {
-                                                 "noPotion":  99,
-                                                 "fly":  100.9,
-                                                 "ride":  100,
-                                                 "flyRide":  102
+                                                 "noPotion":  107,
+                                                 "fly":  108.9,
+                                                 "ride":  108,
+                                                 "flyRide":  110
                                              }
                                 }
                  },
@@ -15946,22 +16002,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  10.5,
-                                                    "fly":  10.95,
-                                                    "ride":  10.9,
-                                                    "flyRide":  11.5
+                                                    "noPotion":  11.5,
+                                                    "fly":  11.95,
+                                                    "ride":  11.9,
+                                                    "flyRide":  12.5
                                                 },
                                     "neon":  {
-                                                 "noPotion":  44,
-                                                 "fly":  45,
-                                                 "ride":  45,
-                                                 "flyRide":  46
+                                                 "noPotion":  48,
+                                                 "fly":  49,
+                                                 "ride":  49,
+                                                 "flyRide":  50
                                              },
                                     "mega":  {
-                                                 "noPotion":  181,
-                                                 "fly":  182.9,
-                                                 "ride":  182,
-                                                 "flyRide":  184
+                                                 "noPotion":  199,
+                                                 "fly":  200.9,
+                                                 "ride":  200,
+                                                 "flyRide":  202
                                              }
                                 }
                  },
@@ -16674,22 +16730,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  0.97,
-                                                    "fly":  1.19,
-                                                    "ride":  1.19,
-                                                    "flyRide":  1.47
+                                                    "noPotion":  0.99,
+                                                    "fly":  1.21,
+                                                    "ride":  1.21,
+                                                    "flyRide":  1.49
                                                 },
                                     "neon":  {
-                                                 "noPotion":  4.65,
-                                                 "fly":  5.15,
-                                                 "ride":  5.15,
-                                                 "flyRide":  5.65
+                                                 "noPotion":  4.75,
+                                                 "fly":  5.25,
+                                                 "ride":  5.25,
+                                                 "flyRide":  5.75
                                              },
                                     "mega":  {
-                                                 "noPotion":  20.6,
-                                                 "fly":  22.5,
-                                                 "ride":  21.6,
-                                                 "flyRide":  23.6
+                                                 "noPotion":  21,
+                                                 "fly":  22.9,
+                                                 "ride":  22,
+                                                 "flyRide":  24
                                              }
                                 }
                  },
@@ -16954,22 +17010,106 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  0.05,
-                                                    "fly":  0.25,
-                                                    "ride":  0.25,
-                                                    "flyRide":  0.5
+                                                    "noPotion":  0.025,
+                                                    "fly":  0.22,
+                                                    "ride":  0.22,
+                                                    "flyRide":  0.475
                                                 },
                                     "neon":  {
-                                                 "noPotion":  0.45,
-                                                 "fly":  0.73,
-                                                 "ride":  0.73,
-                                                 "flyRide":  1
+                                                 "noPotion":  0.225,
+                                                 "fly":  0.5,
+                                                 "ride":  0.5,
+                                                 "flyRide":  0.775
                                              },
                                     "mega":  {
-                                                 "noPotion":  2,
-                                                 "fly":  2.75,
-                                                 "ride":  2.75,
-                                                 "flyRide":  3.5
+                                                 "noPotion":  1,
+                                                 "fly":  1.75,
+                                                 "ride":  1.75,
+                                                 "flyRide":  2.5
+                                             }
+                                }
+                 },
+                 {
+                     "slug":  "snowy-bear",
+                     "name":  "Snowy Bear",
+                     "rarity":  "u",
+                     "image":  "/assets/pets/snowy-bear.png",
+                     "sourceUrl":  "https://adoptmevalues.app/values/snowy-bear",
+                     "sourceType":  "tracker",
+                     "values":  {
+                                    "default":  {
+                                                    "noPotion":  0.03,
+                                                    "fly":  0.23,
+                                                    "ride":  0.23,
+                                                    "flyRide":  0.48
+                                                },
+                                    "neon":  {
+                                                 "noPotion":  0.3,
+                                                 "fly":  0.58,
+                                                 "ride":  0.58,
+                                                 "flyRide":  0.85
+                                             },
+                                    "mega":  {
+                                                 "noPotion":  1.3,
+                                                 "fly":  2.05,
+                                                 "ride":  2.05,
+                                                 "flyRide":  2.8
+                                             }
+                                }
+                 },
+                 {
+                     "slug":  "snowy-cookie",
+                     "name":  "Snowy Cookie",
+                     "rarity":  "l",
+                     "image":  "/assets/pets/snowy-cookie.png",
+                     "sourceUrl":  "https://adoptmevalues.app/values/snowy-cookie",
+                     "sourceType":  "tracker",
+                     "values":  {
+                                    "default":  {
+                                                    "noPotion":  0.25,
+                                                    "fly":  0.55,
+                                                    "ride":  0.55,
+                                                    "flyRide":  0.95
+                                                },
+                                    "neon":  {
+                                                 "noPotion":  1.15,
+                                                 "fly":  1.45,
+                                                 "ride":  1.45,
+                                                 "flyRide":  2.25
+                                             },
+                                    "mega":  {
+                                                 "noPotion":  5.95,
+                                                 "fly":  7.85,
+                                                 "ride":  6.95,
+                                                 "flyRide":  8.95
+                                             }
+                                }
+                 },
+                 {
+                     "slug":  "snowy-fox",
+                     "name":  "Snowy Fox",
+                     "rarity":  "l",
+                     "image":  "/assets/pets/snowy-fox.png",
+                     "sourceUrl":  "https://adoptmevalues.app/values/snowy-fox",
+                     "sourceType":  "tracker",
+                     "values":  {
+                                    "default":  {
+                                                    "noPotion":  0.525,
+                                                    "fly":  0.825,
+                                                    "ride":  0.825,
+                                                    "flyRide":  1.225
+                                                },
+                                    "neon":  {
+                                                 "noPotion":  2.4,
+                                                 "fly":  2.875,
+                                                 "ride":  2.875,
+                                                 "flyRide":  3.675
+                                             },
+                                    "mega":  {
+                                                 "noPotion":  11.3,
+                                                 "fly":  13.2,
+                                                 "ride":  12.3,
+                                                 "flyRide":  14.3
                                              }
                                 }
                  },
@@ -17002,6 +17142,34 @@
                                 }
                  },
                  {
+                     "slug":  "snowy-walrus",
+                     "name":  "Snowy Walrus",
+                     "rarity":  "ur",
+                     "image":  "/assets/pets/snowy-walrus.png",
+                     "sourceUrl":  "https://adoptmevalues.app/values/snowy-walrus",
+                     "sourceType":  "tracker",
+                     "values":  {
+                                    "default":  {
+                                                    "noPotion":  0.09,
+                                                    "fly":  0.29,
+                                                    "ride":  0.29,
+                                                    "flyRide":  0.54
+                                                },
+                                    "neon":  {
+                                                 "noPotion":  0.65,
+                                                 "fly":  0.93,
+                                                 "ride":  0.93,
+                                                 "flyRide":  1.2
+                                             },
+                                    "mega":  {
+                                                 "noPotion":  2.75,
+                                                 "fly":  3.63,
+                                                 "ride":  3.63,
+                                                 "flyRide":  4.5
+                                             }
+                                }
+                 },
+                 {
                      "slug":  "solaris",
                      "name":  "Solaris",
                      "rarity":  "l",
@@ -17010,22 +17178,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  2.25,
-                                                    "fly":  2.65,
-                                                    "ride":  2.6,
-                                                    "flyRide":  3.1
+                                                    "noPotion":  1.75,
+                                                    "fly":  2.15,
+                                                    "ride":  2.1,
+                                                    "flyRide":  2.6
                                                 },
                                     "neon":  {
-                                                 "noPotion":  10,
-                                                 "fly":  11,
-                                                 "ride":  11,
-                                                 "flyRide":  12
+                                                 "noPotion":  8,
+                                                 "fly":  9,
+                                                 "ride":  9,
+                                                 "flyRide":  10
                                              },
                                     "mega":  {
-                                                 "noPotion":  47,
-                                                 "fly":  48.9,
-                                                 "ride":  48,
-                                                 "flyRide":  50
+                                                 "noPotion":  39,
+                                                 "fly":  40.9,
+                                                 "ride":  40,
+                                                 "flyRide":  42
                                              }
                                 }
                  },
@@ -17430,22 +17598,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  12.75,
-                                                    "fly":  13.2,
-                                                    "ride":  13.15,
-                                                    "flyRide":  13.75
+                                                    "noPotion":  10.5,
+                                                    "fly":  10.95,
+                                                    "ride":  10.9,
+                                                    "flyRide":  11.5
                                                 },
                                     "neon":  {
-                                                 "noPotion":  53,
-                                                 "fly":  54,
-                                                 "ride":  54,
-                                                 "flyRide":  55
+                                                 "noPotion":  42,
+                                                 "fly":  43,
+                                                 "ride":  43,
+                                                 "flyRide":  44
                                              },
                                     "mega":  {
-                                                 "noPotion":  223,
-                                                 "fly":  224.9,
-                                                 "ride":  224,
-                                                 "flyRide":  226
+                                                 "noPotion":  179,
+                                                 "fly":  180.9,
+                                                 "ride":  180,
+                                                 "flyRide":  182
                                              }
                                 }
                  },
@@ -17526,10 +17694,10 @@
                                                  "flyRide":  65
                                              },
                                     "mega":  {
-                                                 "noPotion":  259,
-                                                 "fly":  260.9,
-                                                 "ride":  260,
-                                                 "flyRide":  262
+                                                 "noPotion":  261,
+                                                 "fly":  262.9,
+                                                 "ride":  262,
+                                                 "flyRide":  264
                                              }
                                 }
                  },
@@ -18382,22 +18550,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  11,
-                                                    "fly":  11.45,
-                                                    "ride":  11.4,
-                                                    "flyRide":  12
+                                                    "noPotion":  9,
+                                                    "fly":  9.45,
+                                                    "ride":  9.4,
+                                                    "flyRide":  10
                                                 },
                                     "neon":  {
-                                                 "noPotion":  46,
-                                                 "fly":  47,
-                                                 "ride":  47,
-                                                 "flyRide":  48
+                                                 "noPotion":  37,
+                                                 "fly":  38,
+                                                 "ride":  38,
+                                                 "flyRide":  39
                                              },
                                     "mega":  {
-                                                 "noPotion":  201,
-                                                 "fly":  194.9,
-                                                 "ride":  194,
-                                                 "flyRide":  196
+                                                 "noPotion":  165,
+                                                 "fly":  158.9,
+                                                 "ride":  158,
+                                                 "flyRide":  160
                                              }
                                 }
                  },
@@ -18410,22 +18578,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  17,
-                                                    "fly":  17.45,
-                                                    "ride":  17.4,
-                                                    "flyRide":  18
+                                                    "noPotion":  14,
+                                                    "fly":  14.45,
+                                                    "ride":  14.4,
+                                                    "flyRide":  15
                                                 },
                                     "neon":  {
-                                                 "noPotion":  73,
-                                                 "fly":  74,
-                                                 "ride":  74,
-                                                 "flyRide":  75
+                                                 "noPotion":  60,
+                                                 "fly":  61,
+                                                 "ride":  61,
+                                                 "flyRide":  62
                                              },
                                     "mega":  {
-                                                 "noPotion":  310,
-                                                 "fly":  311.9,
-                                                 "ride":  311,
-                                                 "flyRide":  313
+                                                 "noPotion":  257,
+                                                 "fly":  258.9,
+                                                 "ride":  258,
+                                                 "flyRide":  260
                                              }
                                 }
                  },
@@ -18494,10 +18662,10 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  6.75,
-                                                    "fly":  7.1,
-                                                    "ride":  7.05,
-                                                    "flyRide":  7.5
+                                                    "noPotion":  7,
+                                                    "fly":  7.35,
+                                                    "ride":  7.3,
+                                                    "flyRide":  7.75
                                                 },
                                     "neon":  {
                                                  "noPotion":  28,
@@ -18578,22 +18746,22 @@
                      "sourceType":  "tracker",
                      "values":  {
                                     "default":  {
-                                                    "noPotion":  0.99,
-                                                    "fly":  1.21,
-                                                    "ride":  1.21,
-                                                    "flyRide":  1.49
+                                                    "noPotion":  0.98,
+                                                    "fly":  1.2,
+                                                    "ride":  1.2,
+                                                    "flyRide":  1.48
                                                 },
                                     "neon":  {
-                                                 "noPotion":  4.75,
-                                                 "fly":  5.25,
-                                                 "ride":  5.25,
-                                                 "flyRide":  5.75
+                                                 "noPotion":  4.7,
+                                                 "fly":  5.2,
+                                                 "ride":  5.2,
+                                                 "flyRide":  5.7
                                              },
                                     "mega":  {
-                                                 "noPotion":  21,
-                                                 "fly":  22.9,
-                                                 "ride":  22,
-                                                 "flyRide":  24
+                                                 "noPotion":  20.8,
+                                                 "fly":  22.7,
+                                                 "ride":  21.8,
+                                                 "flyRide":  23.8
                                              }
                                 }
                  },

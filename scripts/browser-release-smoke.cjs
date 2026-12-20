@@ -6,13 +6,13 @@ const { chromium } = require(process.env.PATCH_PLAYWRIGHT_MODULE || 'playwright'
 const root = path.resolve(__dirname, '..');
 const out = path.resolve(root, '_release-evidence');
 fs.mkdirSync(out, { recursive: true });
-const article = process.env.PATCH_RELEASE_ARTICLE || '/articles/adopt-me-christmas-holiday-pix-guide.html';
+const article = process.env.PATCH_RELEASE_ARTICLE || '/articles/adopt-me-christmas-frosting-frenzy-guide.html';
 const eggCount = require("../data/adopt-me-eggs.json").eggs.length;
 const routes = ['/', '/adopt-me.html', article, '/pets/thunderfisher.html', '/pets/electric-hornet.html', '/pets/haetyphoon.html', '/pets/flash-weasel.html', '/articles/adopt-me-pet-encyclopedia.html', '/pet-value-calculator.html', '/neon-calculator.html', '/articles/adopt-me-egg-guide.html', '/egg-value-calculator.html', '/articles/adopt-me-pet-value-list-2026.html', '/market-movers.html', '/inventory-planner.html'];
 let server, testBrowser;
 routes.push('/articles/adopt-me-gingerbread-mansion-guide.html', '/articles/adopt-me-slushie-party-guide.html');
 routes.push('/pets/', '/articles/adopt-me-basic-egg-guide.html', '/articles/adopt-me-crystal-egg-guide.html', '/pets/dylan.html', '/pets/bee.html', '/pets/sushi-penguin.html');
-const releasePets = ['Reindeer Dragon','Snowshoe Hare','Pom Pom Lemming','Pupcicle','Tilcayo','Hooray','Strawberry Hatchlings','Clockwork Mouse','Teddy Bear Friend','Ezo Flying Squirrel'];
+const releasePets = ['Gingerbread Friend','Lebkuchilla','Snowy Bear','Snowy Walrus','Snowy Cookie','Snowy Fox','Reindeer Dragon','Snowshoe Hare','Pom Pom Lemming','Pupcicle','Tilcayo','Hooray','Strawberry Hatchlings','Clockwork Mouse','Teddy Bear Friend','Ezo Flying Squirrel'];
 for (const name of releasePets) routes.push('/pets/'+name.toLowerCase().replaceAll(' ','-')+'.html');
 async function main() {
   let base = process.argv[2];
