@@ -1,17 +1,17 @@
 # Value Audit Summary
 
-- Date: 2026-12-20
+- Date: 2026-12-25
 - Source refresh: fresh
 - Mode: audit-only
 - Scope: Adopt Me trade calculator long-tail pet values
 - Reference source: adoptmevalues.app values index
 - Legacy calculator catalog: 738 pets
 - Benchmark/editorial pets currently handled outside the override layer: 101
-- Comparable non-benchmark pet coverage in this run: 725
-- Non-benchmark pets matched to public tracker feed: 720
+- Comparable non-benchmark pet coverage in this run: 728
+- Non-benchmark pets matched to public tracker feed: 723
 - Non-benchmark pets manually resolved: 5
 - Non-benchmark pets still unmatched: 0
-- Current production comparable non-benchmark coverage: 719
+- Current production comparable non-benchmark coverage: 725
 
 ## What Changed
 
@@ -27,14 +27,14 @@ These benchmark pets still deserve human review before any editorial benchmark c
 
 | Pet | Patch default | Tracker FR | Delta % |
 | --- | ---: | ---: | ---: |
-| Velocirooster | 10 | 3 | 233.3% |
-| Frostbite Bear | 34 | 11.5 | 195.7% |
-| Frost Unicorn | 26 | 13.5 | 92.6% |
-| Werewolf | 25.5 | 13.5 | 88.9% |
-| Alpaca | 12 | 49 | -75.5% |
-| Jekyll Hydra | 45 | 29 | 55.2% |
+| Werewolf | 25.5 | 13 | 96.2% |
 | Undead Jousting Horse | 49 | 32 | 53.1% |
 | Bush Elephant | 10.5 | 20 | -47.5% |
+| Hot Doggo | 27.5 | 48.5 | -43.3% |
+| Monkey King | 21.5 | 35 | -38.6% |
+| Black-Chested Pheasant | 8 | 13 | -38.5% |
+| Orchid Butterfly | 110 | 80 | 37.5% |
+| Candyfloss Chick | 16.25 | 26 | -37.5% |
 
 ## Recommendation
 

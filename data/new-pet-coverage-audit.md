@@ -1,34 +1,26 @@
 # New Pet Coverage Audit
 
-- Date: 2026-12-20
-- Pets checked: Gingerbread Friend, Lebkuchilla, Snowy Bear, Snowy Walrus, Snowy Cookie, Snowy Fox
+- Date: 2026-12-25
+- Pets checked: Holly Moth, Angelic Mistletroll, Aurelicorn, Tiny Whiskerpips
 
 | Pet | Article | Home | Hub | Catalog | Legacy Calc | Benchmark | Override | Pet Page Data | Pet Page | Image |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Gingerbread Friend | Yes | Yes | Yes | Yes | No | No | Yes | Yes | Yes | Yes |
-| Lebkuchilla | Yes | Yes | Yes | Yes | No | No | Yes | Yes | Yes | Yes |
-| Snowy Bear | Yes | Yes | Yes | Yes | No | No | Yes | Yes | Yes | Yes |
-| Snowy Walrus | Yes | Yes | Yes | Yes | No | No | Yes | Yes | Yes | Yes |
-| Snowy Cookie | Yes | Yes | Yes | Yes | No | No | Yes | Yes | Yes | Yes |
-| Snowy Fox | Yes | Yes | Yes | Yes | No | No | Yes | Yes | Yes | Yes |
+| Holly Moth | Yes | Yes | Yes | Yes | No | No | Yes | Yes | Yes | Yes |
+| Angelic Mistletroll | Yes | Yes | Yes | Yes | No | No | Yes | Yes | Yes | Yes |
+| Aurelicorn | Yes | Yes | Yes | Yes | No | No | Yes | Yes | Yes | Yes |
+| Tiny Whiskerpips | Yes | Yes | Yes | Yes | No | No | No | Yes | Yes | Yes |
 
 ## Notes
 
-- **Gingerbread Friend**
-  - Article hits: adopt-me-christmas-frosting-frenzy-guide.html
+- **Holly Moth**
+  - Article hits: adopt-me-christmas-celebrations-guide.html
   - Missing: legacy calculator dataset, benchmark layer
-- **Lebkuchilla**
-  - Article hits: adopt-me-christmas-frosting-frenzy-guide.html
+- **Angelic Mistletroll**
+  - Article hits: adopt-me-christmas-celebrations-guide.html
   - Missing: legacy calculator dataset, benchmark layer
-- **Snowy Bear**
-  - Article hits: adopt-me-christmas-frosting-frenzy-guide.html
+- **Aurelicorn**
+  - Article hits: adopt-me-christmas-celebrations-guide.html
   - Missing: legacy calculator dataset, benchmark layer
-- **Snowy Walrus**
-  - Article hits: adopt-me-christmas-frosting-frenzy-guide.html
-  - Missing: legacy calculator dataset, benchmark layer
-- **Snowy Cookie**
-  - Article hits: adopt-me-christmas-frosting-frenzy-guide.html
-  - Missing: legacy calculator dataset, benchmark layer
-- **Snowy Fox**
-  - Article hits: adopt-me-christmas-frosting-frenzy-guide.html
-  - Missing: legacy calculator dataset, benchmark layer
+- **Tiny Whiskerpips**
+  - Article hits: adopt-me-christmas-celebrations-guide.html
+  - Missing: legacy calculator dataset, benchmark layer, override layer

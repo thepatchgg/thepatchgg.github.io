@@ -30,6 +30,12 @@ assert.equal(audit(f => read(f).replaceAll('fresh','cached'), friday, now).lengt
 assert.equal(audit(read, '2026-12-25', time('2026-12-26T15:00Z')).length, 3);
 const check = rows => routes(rows, friday, read, ['articles/current.html']).problems;
 assert.deepEqual(check([post]), []);
+const christmas = { ...post, published: '2026-12-24T16:00:00Z' };
+const christmasFriday = cycle(time('2026-12-26T00:17Z'), null, christmas);
+assert.equal(christmasFriday, '2026-12-25');
+assert.deepEqual(routes([christmas], christmasFriday, read, ['articles/current.html']).problems, []);
+assert.equal(routes([post], christmasFriday, read, ['articles/current.html']).problems.length, 1);
+assert.equal(audit(read, christmasFriday, time('2026-12-26T00:17Z')).length, 3);
 assert.equal(check([]).length, 1);
 assert.equal(check([post, {...post, url:post.url + '-missed'}]).length, 1);
 files['index.html'] = files['index.html'].replace('current','old');

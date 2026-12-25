@@ -6,7 +6,7 @@
 
 The monitor checks official notes, dated review evidence and the public deployment. It runs the calculator and egg checks and compares the live homepage, hub, guides, sitemap, featured script, calculator and egg data, and linked pet pages and images with main. It cannot establish market accuracy or discover an unmentioned pet solely from the calculator. Continue the source review every week.
 
-The weekly deadline starts Friday at 6 p.m. Eastern. A confirmed later release in the current cycle allows three hours for publication. Missing countdown text does not suspend the checks. An unconfirmed release, missing fresh review, failed coverage test or mismatched deployment needs investigation. The live check makes three attempts before reporting failure.
+The weekly deadline starts Friday at 6 p.m. Eastern. A Thursday release counts for the following Friday, including holiday weeks. Market and egg reviews still need Friday or later dates. A confirmed later release in the current cycle allows three hours for publication. Missing countdown text does not suspend the checks. An unconfirmed release, missing fresh review, failed coverage test or mismatched deployment needs investigation. The live check makes three attempts before reporting failure.
 
 For each cycle, include the direct official news URL in the guide, update both hero links and cards plus the first featured entry and sitemap, and commit these records even in a week with no price changes.
 

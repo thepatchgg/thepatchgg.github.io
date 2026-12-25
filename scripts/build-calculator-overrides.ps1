@@ -189,6 +189,7 @@ $slugAliases = @{
 
 $overridePets = New-Object System.Collections.Generic.List[object]
 $unmatched = New-Object System.Collections.Generic.List[string]
+$awaitingMarket = New-Object System.Collections.Generic.List[string]
 $benchmarkComparisons = New-Object System.Collections.Generic.List[object]
 $trackerMatchedCount = 0
 $manualResolvedCount = 0
@@ -243,7 +244,15 @@ foreach ($pet in $syncPets) {
     }
 
     if (-not $benchmarkIndex.ContainsKey($pet.slug)) {
-      $unmatched.Add($pet.name)
+      # Keep officially released pets searchable while waiting for their first listing.
+      # Never classify an existing production price as an unpriced launch.
+      if ($pet.PSObject.Properties["marketStatus"] -and $pet.marketStatus -eq "official-pending" -and
+          $pet.officialSource -match '^https://www\.playadopt\.me/news/[a-z0-9-]+$' -and
+          $pet.slug -notin $production.pets.slug) {
+        $awaitingMarket.Add($pet.name)
+      } else {
+        $unmatched.Add($pet.name)
+      }
     }
     continue
   }
@@ -310,7 +319,10 @@ $report += ""
 $report += "- Date: $(Get-Date -Format 'yyyy-MM-dd')"
 $report += "- Tracker pet rows parsed: $($trackerItems.Count)"
 $report += "- Local calculator pets considered: $($syncPets.Count)"
-$report += "- Non-benchmark local pets: $nonBenchmarkCount"
+$report += "- Non-benchmark local pets: $($nonBenchmarkCount - $awaitingMarket.Count)"
+if ($awaitingMarket.Count) {
+  $report += "- Additional releases awaiting first market listing: $($awaitingMarket -join ', ')"
+}
 $report += "- Non-benchmark pets matched to tracker feed: $trackerMatchedCount"
 $report += "- Non-benchmark pets manually resolved: $manualResolvedCount"
 $report += "- Non-benchmark pets still unmatched: $unmatchedCount"
@@ -341,7 +353,7 @@ $report += "## Unmatched Local Pets"
 $report += ""
 if ($unmatchedCount -eq 0) {
   if ($manualResolvedCount -gt 0) {
-    $report += "All non-benchmark local pets were resolved through either the tracker feed or documented manual mappings."
+    $report += "All pets in the active non-benchmark price layer were resolved through the tracker feed or documented manual mappings."
   } else {
     $report += "All non-benchmark local pets matched the tracker feed."
   }

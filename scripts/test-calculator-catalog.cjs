@@ -40,6 +40,10 @@ assert.deepEqual(staleMerged.find(pet => pet.slug === example.slug).matrix, exam
 
 vm.runInNewContext(html.slice(html.indexOf("function resolveBenchmarkValue"),html.indexOf("function loadLegacyCatalog")), context);
 const tradable = catalog.entries.filter(p => p.tradable !== false);
+const launches = tradable.filter(item => item.marketStatus === "official-pending");
+const audit = fs.readFileSync(path.join(root,"data/adopt-me-calculator-audit-report.md"),"utf8");
+const waiting = audit.match(/^- Additional releases awaiting first market listing: (.+)$/m)?.[1].trim().split(", ") || [];
+assert.deepEqual(launches.map(item => item.name).sort(), waiting.sort(), "Reconcile the release queue with the fresh audit");
 assert.equal(bySlug.size, tradable.length);
 for (const item of tradable) {
   const pet = bySlug.get(item.slug);
@@ -48,6 +52,18 @@ for (const item of tradable) {
   assert.equal(page.image, item.image);
   assert(fs.existsSync(path.join(root, item.image.slice(1))),item.image);
   assert(fs.readFileSync(path.join(root,page.pageUrl.slice(1)),"utf8").includes(item.image),item.slug);
+  if (item.marketStatus === "official-pending") {
+    // A documented launch must never replace a priced pet or insert zeroes in a trade.
+    assert.match(item.officialSource, /^https:\/\/www\.playadopt\.me\/news\/[a-z0-9-]+$/);
+    assert(fs.readFileSync(path.join(root,page.pageUrl.slice(1)),"utf8").includes(item.officialSource));
+    assert(![legacy, benchmark, launch, overrides].some(layer => layer.pets.some(p => p.slug === item.slug)));
+    assert.equal(pet.source, "official-pending");
+    assert.equal(page.source, "official-pending");
+    assert.equal(page.values, null);
+    assert.equal(pet.values, null);
+    assert(!pet.matrix);
+    continue;
+  }
   for(const stage of ["default","neon","mega"]) for(const potion of ["noPotion","fly","ride","flyRide"]) {
     if (["dylan","pistachio","river"].includes(item.slug) && (stage !== "default" || potion !== "noPotion")) continue;
     const actual = context.resolveValue({pet,stage:{key:stage},potion:{key:potion}});
@@ -58,4 +74,4 @@ for (const item of tradable) {
 }
 assert.equal(overrides.remainingUnmatchedCount, 0);
 assert.equal(overrides.pets.length, overrides.trackerMatchedCount + overrides.manualResolvedCount);
-console.log(tradable.length+" tradable pets, all supported variants and page images verified.");
+console.log((tradable.length-launches.length)+" priced pets, "+launches.length+" unpriced launches, all supported variants and page images verified.");

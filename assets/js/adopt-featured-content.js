@@ -1,5 +1,6 @@
 (function () {
   const updates = [
+{"href":"/articles/adopt-me-christmas-celebrations-guide.html","featured":true,"contexts":{"home":{"tag":"Christmas Celebrations","badgeLabel":"Latest","badgeTone":"new","title":"Christmas Celebrations guide and Door 25 rewards","excerpt":"Find Tiny Whiskerpips on the Advent Calendar and compare the costs of Holly Moth, Angelic Mistletroll and Aurelicorn.","meta":["December 24, 2026","Christmas Week 4"]},"hub":{"tag":"Christmas Celebrations","badgeLabel":"Latest","badgeTone":"new","title":"Christmas Celebrations guide and Door 25 rewards","excerpt":"Find Tiny Whiskerpips on the Advent Calendar and compare the costs of Holly Moth, Angelic Mistletroll and Aurelicorn.","meta":["December 24, 2026","Christmas Week 4"]}}},
 {"href":"/articles/adopt-me-christmas-frosting-frenzy-guide.html","featured":true,"contexts":{"home":{"tag":"Christmas: Frosting Frenzy","badgeLabel":"Latest","badgeTone":"new","title":"Frosting Frenzy guide and Snow Globe Box odds","excerpt":"Find Gingerbread Friend and Lebkuchilla at the Bakery. Check the odds for Snowy Bear, Snowy Walrus, Snowy Cookie and Snowy Fox.","meta":["December 18, 2026","Christmas Week 3"]},"hub":{"tag":"Christmas: Frosting Frenzy","badgeLabel":"Latest","badgeTone":"new","title":"Frosting Frenzy guide and Snow Globe Box odds","excerpt":"Find Gingerbread Friend and Lebkuchilla at the Bakery. Check the odds for Snowy Bear, Snowy Walrus, Snowy Cookie and Snowy Fox.","meta":["December 18, 2026","Christmas Week 3"]}}},
 {"href":"/articles/adopt-me-christmas-holiday-pix-guide.html","featured":true,"contexts":{"home":{"tag":"Christmas: Holiday Pix","badgeLabel":"Latest","badgeTone":"new","title":"Holiday Pix guide - three pets and photography rewards","excerpt":"Reindeer Dragon, Snowshoe Hare, Pom Pom Lemming, confirmed prices, and Frostclaw's photography tour.","meta":["December 11, 2026","Christmas Week 2"]},"hub":{"tag":"Christmas: Holiday Pix","badgeLabel":"Latest","badgeTone":"new","title":"Holiday Pix guide - three pets and photography rewards","excerpt":"Reindeer Dragon, Snowshoe Hare, Pom Pom Lemming, confirmed prices, and Frostclaw's photography tour.","meta":["December 11, 2026","Christmas Week 2"]}}},
 {"href":"/articles/adopt-me-christmas-mistletoe-mimics-guide.html","featured":true,"contexts":{"home":{"tag":"Christmas: Mistletoe Mimics","badgeLabel":"Latest","badgeTone":"new","title":"Christmas: Mistletoe Mimics guide","excerpt":"Winter pets, Gingerbread prices, and the Toy Store hide-and-seek minigame. Strawberry Hatchlings, Clockwork Mouse, Teddy Bear Friend, Ezo Flying Squirrel.","meta":["December 5, 2026","Update guide"]},"hub":{"tag":"Christmas: Mistletoe Mimics","badgeLabel":"Latest","badgeTone":"new","title":"Christmas: Mistletoe Mimics guide","excerpt":"Winter pets, Gingerbread prices, and the Toy Store hide-and-seek minigame. Strawberry Hatchlings, Clockwork Mouse, Teddy Bear Friend, Ezo Flying Squirrel.","meta":["December 5, 2026","Update guide"]}}},
@@ -604,11 +605,11 @@
   const heroCtas = {
     home: {
       href: updates[0].href,
-      labelHtml: "Read the Frosting Frenzy guide &#8594;"
+      labelHtml: "Read the Christmas Celebrations guide &#8594;"
     },
     hub: {
       href: updates[0].href,
-      labelHtml: "Open Frosting Frenzy guide &#8594;"
+      labelHtml: "Open Christmas Celebrations guide &#8594;"
     }
   };
 

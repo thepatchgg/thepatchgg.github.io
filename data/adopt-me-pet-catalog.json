@@ -1,6 +1,37 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-25",
   "entries": [
+    {
+      "slug": "tiny-whiskerpips",
+      "name": "Tiny Whiskerpips",
+      "rarity": "ur",
+      "image": "/assets/pets/tiny-whiskerpips.png",
+      "benchmark": false,
+      "marketStatus": "official-pending",
+      "officialSource": "https://www.playadopt.me/news/christmas-celebrations-notes",
+      "releasedAt": "2026-12-25"
+    },
+    {
+      "slug": "aurelicorn",
+      "name": "Aurelicorn",
+      "rarity": "l",
+      "image": "/assets/pets/aurelicorn.png",
+      "benchmark": false
+    },
+    {
+      "slug": "angelic-mistletroll",
+      "name": "Angelic Mistletroll",
+      "rarity": "ur",
+      "image": "/assets/pets/angelic-mistletroll.png",
+      "benchmark": false
+    },
+    {
+      "slug": "holly-moth",
+      "name": "Holly Moth",
+      "rarity": "r",
+      "image": "/assets/pets/holly-moth.png",
+      "benchmark": false
+    },
     {
       "slug": "snowy-fox",
       "name": "Snowy Fox",
@@ -5798,8 +5829,8 @@
     }
   ],
   "counts": {
-    "total": 827,
-    "verifiedRarity": 827,
+    "total": 831,
+    "verifiedRarity": 831,
     "review": 0,
     "benchmark": 101
   }

@@ -23,7 +23,7 @@ function cycle(now, timing, latest) {
   const announced = Number.isFinite(release) && dateET(release) >= iso(friday) &&
     dateET(release) < iso(friday + 7 * day);
   const delayed = announced && now < release + 3 * 3600000 &&
-    (!latest || dateET(Date.parse(latest.published)) < iso(friday));
+    (!latest || dateET(Date.parse(latest.published)) < iso(friday - day));
   const waiting = (today === friday && Number(eastern.format(now).slice(-2)) < 18) || delayed;
   return iso(friday - (waiting ? 7 * day : 0));
 }
@@ -50,7 +50,9 @@ function routes(articles, since, readFile, guides) {
   const problems = [];
   const newest = articles[0];
   if (!newest) return { problems: ['No dated official news available'], paths: [] };
-  if (dateET(Date.parse(newest.published)) < since) problems.push('No current official release confirmed since ' + since);
+  // Holiday updates can arrive on Thursday. Keep Friday's review deadline independent.
+  const earliestPost = iso(Date.parse(since) - day);
+  if (dateET(Date.parse(newest.published)) < earliestPost) problems.push('No current official release confirmed since ' + earliestPost);
   const paths = [];
   const recent = articles.filter(a => a === newest || Date.parse(a.published) >= Date.parse(since) - 7 * day);
   const sources = guides.map(file => [file, readFile(file)]);

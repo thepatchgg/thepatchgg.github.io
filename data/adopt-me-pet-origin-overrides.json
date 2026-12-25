@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-25",
   "source": "Curated Adopt Me Wiki pet-origin overrides from the main Pets index and select pet pages.",
   "pets": [
     {
@@ -8588,6 +8588,62 @@
           "status": "release",
           "released": "Dec 18, 2026",
           "cost": "15,000 Gingerbread per box"
+        }
+      ]
+    },
+    {
+      "slug": "holly-moth",
+      "sources": [
+        {
+          "sourceName": "Christmas Celebrations",
+          "sourceType": "Christmas event",
+          "notes": "Released during the final week of the 2026 Christmas event.",
+          "petRarity": "Rare",
+          "status": "release",
+          "released": "Dec 24, 2026",
+          "cost": "36,000 Gingerbread"
+        }
+      ]
+    },
+    {
+      "slug": "angelic-mistletroll",
+      "sources": [
+        {
+          "sourceName": "Christmas Celebrations",
+          "sourceType": "Christmas event",
+          "notes": "Released during the final week of the 2026 Christmas event.",
+          "petRarity": "Ultra-Rare",
+          "status": "release",
+          "released": "Dec 24, 2026",
+          "cost": "75,000 Gingerbread"
+        }
+      ]
+    },
+    {
+      "slug": "aurelicorn",
+      "sources": [
+        {
+          "sourceName": "Crashed meteorite",
+          "sourceType": "Christmas event",
+          "notes": "Released during the final week of the 2026 Christmas event.",
+          "petRarity": "Legendary",
+          "status": "release",
+          "released": "Dec 24, 2026",
+          "cost": "1,000 Robux"
+        }
+      ]
+    },
+    {
+      "slug": "tiny-whiskerpips",
+      "sources": [
+        {
+          "sourceName": "Advent Calendar Door 25",
+          "sourceType": "Christmas event",
+          "notes": "The Door 25 reward had a 24-hour claim window starting December 25.",
+          "petRarity": "Ultra-Rare",
+          "status": "release",
+          "released": "Dec 25, 2026",
+          "cost": "Free on December 25"
         }
       ]
     }
