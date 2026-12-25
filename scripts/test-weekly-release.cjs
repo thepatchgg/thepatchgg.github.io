@@ -1,10 +1,22 @@
 const assert = require('node:assert/strict');
 const { cycle, audit, routes, live } = require('./monitor-weekly-release.cjs');
+const { missingEntries } = require('./run-weekly-check.cjs');
+const pets = [{name:'Test Pet'}], eggs = [{name:'Test Egg'}];
+const directory = JSON.stringify([
+  {category:'pets',name:'Test Pet',is_egg:'No'},
+  {category:'pets',name:'Test Egg',is_egg:'Yes'},
+  {category:'pets',name:'Missing Pet',is_egg:'No'},
+  {category:'pets',name:'Missing Egg',is_egg:'Yes'}
+]);
+assert.deepEqual(missingEntries(directory,pets,eggs), ['Missing Pet','Missing Egg']);
+assert.throws(() => missingEntries('',pets,eggs), /incomplete/);
 const time = Date.parse;
 const friday = '2026-12-18';
 const post = { published: friday + 'T16:00:00Z', url: 'https://www.playadopt.me/news/test-notes' };
 const when = { utc: '2026-12-19T17:00:00Z' };
 assert.equal(cycle(time('2026-12-18T22:59Z')), '2026-12-11');
+assert.equal(cycle(time('2026-12-18T20:04Z'), null, post, true), friday);
+assert.equal(cycle(time('2026-12-18T20:04Z'), when, null, true), '2026-12-11');
 assert.equal(cycle(time('2026-12-18T23:00Z')), friday);
 assert.equal(cycle(time('2026-07-10T22:01Z')), '2026-07-10');
 assert.equal(cycle(time('2026-12-19T16:00Z'), when), '2026-12-11');

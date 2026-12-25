@@ -16,7 +16,7 @@ const auditDate = text => text.match(/^- Date: (\d{4}-\d{2}-\d{2})\s*$/m)?.[1];
 
 // Require a refresh from this Friday after the publisher has had time to work.
 // A confirmed delay can extend this cycle's deadline, never erase a missed prior week.
-function cycle(now, timing, latest) {
+function cycle(now, timing, latest, publisher = false) {
   const today = Date.parse(dateET(now));
   const friday = today - ((new Date(today).getUTCDay() + 2) % 7) * day;
   const release = Date.parse(timing?.utc);
@@ -24,7 +24,7 @@ function cycle(now, timing, latest) {
     dateET(release) < iso(friday + 7 * day);
   const delayed = announced && now < release + 3 * 3600000 &&
     (!latest || dateET(Date.parse(latest.published)) < iso(friday - day));
-  const waiting = (today === friday && Number(eastern.format(now).slice(-2)) < 18) || delayed;
+  const waiting = (!publisher && today === friday && Number(eastern.format(now).slice(-2)) < 18) || delayed;
   return iso(friday - (waiting ? 7 * day : 0));
 }
 
@@ -102,12 +102,12 @@ async function live(files, readFile, download = get) {
   return problems;
 }
 
-async function monitor() {
+async function monitor({ publisher = false } = {}) {
   const now = Date.now();
   const news = await inspect(get);
   console.log(JSON.stringify(news, null, 2));
   const published = news.articles.filter(a => Date.parse(a.published) <= now);
-  const since = cycle(now, news.timing, published[0]);
+  const since = cycle(now, news.timing, published[0], publisher);
   const problems = [];
   // Countdown alone is optional. An unreadable news index needs investigation.
   if (news.warnings.some(w => w.startsWith('/news '))) problems.push('Official news index unavailable');
@@ -142,4 +142,4 @@ if (require.main === module) {
     process.exitCode = 1;
   } else monitor().catch(error => { console.error(error); process.exitCode = 1; });
 }
-module.exports = { cycle, audit, routes, live };
+module.exports = { cycle, audit, routes, live, monitor };

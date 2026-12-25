@@ -1,5 +1,13 @@
 # Weekly Adopt Me publication
 
+## First check for the local jobs
+
+From the project directory, run `node _weekly_release/scripts/run-weekly-check.cjs` with network access. The command verifies the release checkout, current official posts, directory, weekly evidence, calculator and egg coverage, live routes and GitHub QA and Pages results. The Friday publisher requires current reviews at run time even before the evening monitor deadline.
+
+Exit 0 means the automated checks passed. Check the outstanding price list and any dated follow-ups. Exit 1 identifies gaps to fix during the run. Exit 2 indicates a checkout or execution problem. Retry network failures with network access. Stop for a wrong or dirty release path. Keep the release checkout clean until the path check passes.
+
+For an official launch without supported estimates, keep a dated catalog entry with `marketStatus` set to `official-pending`, its official source, a matching unpriced page and a null value. The audit still searches for it. When a reliable listing is reviewed and promoted, remove that status, regenerate the pages and rerun the audits. Never let a missing estimate produce a trade verdict.
+
 ## Independent publication monitor
 
 [GitHub Actions](https://github.com/thepatchgg/thepatchgg.github.io/actions/workflows/weekly-monitor.yml) checks main every day at 7:17 p.m. Eastern and again on Saturday at 11:23 a.m. Eastern. The hosted runner needs no local machine or Codex session. The Friday publisher and Saturday recovery task still need the local computer. Only those tasks publish content.
